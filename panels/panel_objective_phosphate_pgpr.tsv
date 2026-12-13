@@ -1,0 +1,188 @@
+# GROUP 2 — OBJECTIVE PANEL: phosphorus acquisition and plant-microbe interaction
+#
+# This is the swappable half of the system. Group 1 (panel_core_compatibility.tsv)
+# decides whether a set of strains can coexist; this file decides what the
+# consortium is being selected FOR, and it is expected to be replaced.
+#
+# To build your own objective panel for a different field, copy this file,
+# change the rows, and point the pipeline at it with --objective. Nothing else
+# in the pipeline has to change. See docs/WRITING_AN_OBJECTIVE_PANEL.md.
+#
+# The example implemented here is the one used in the accompanying study:
+# phosphate solubilisation and mineralisation, plus the colonisation and
+# plant-interaction traits a rhizosphere inoculant needs to deliver it.
+#
+# Columns are identical to the core panel so that both files parse the same way.
+# layer        O = objective
+# group_id     O1..O9, see the group column
+# role         function | cofactor | transport | regulator | biosynthesis |
+#              sensor | negative
+# weight       1 supporting, 2 informative, 3 diagnostic for the trait
+# system_class and counters are unused in this layer; leave them as -
+layer	group_id	group	submodule	gene	aliases	ec	ko	product_regex	role	weight	system_class	counters	notes
+O	O1	P_solubilization_inorganic	PQQ_glucose_dehydrogenase	gcd	gdhB,mgdh,pqqGDH	1.1.5.2	K00117	quinoprotein glucose dehydrogenase|PQQ-dependent glucose dehydrogenase|glucose dehydrogenase \(quinone\)	function	3	-	-	Main route to gluconic acid; the single strongest predictor of Ca-P solubilisation in calcareous soil The alias gdh is deliberately excluded: Bakta annotates the NAD-dependent glucose 1-dehydrogenase (EC 1.1.1.47) as gdh, which is a different, cytoplasmic enzyme that does not acidify the rhizosphere.
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqA	-	-	K06136	pyrroloquinoline quinone biosynthesis protein A	cofactor	2	-	-	PQQ cofactor is required for gcd activity; a gcd without pqq operon is often inactive
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqB	-	-	K06137	pyrroloquinoline quinone biosynthesis protein B	cofactor	2	-	-	
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqC	-	1.3.3.11	K06139	pyrroloquinoline-quinone synthase|pyrroloquinoline quinone biosynthesis protein C	cofactor	3	-	-	pqqC is the P-solubilisation marker quantified in the Moroccan niche-conserved consortium studies; report its copy number
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqD	-	-	K06138	pyrroloquinoline quinone biosynthesis protein D	cofactor	2	-	-	
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqE	-	1.21.98.4	K06135	pyrroloquinoline quinone biosynthesis protein E	cofactor	2	-	-	
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqF	pqqL	-	-	pyrroloquinoline quinone biosynthesis protein F|PqqF	cofactor	1	-	-	The partial EC 3.4.24.- is not used for matching: Bakta assigns it to whole enzyme families, so it matches unrelated hydrolases.
+O	O1	P_solubilization_inorganic	gluconate_pathway	gad	gadh,gnl	1.1.99.3	-	gluconate 2-dehydrogenase|gluconolactonase	function	2	-	-	2-ketogluconate is a stronger Ca-P chelator than gluconate
+O	O1	P_solubilization_inorganic	gluconate_pathway	kguD	ghrB	1.1.1.215	-	2-ketogluconate reductase|2-keto-D-gluconate dehydrogenase	function	2	-	-	
+O	O1	P_solubilization_inorganic	gluconate_pathway	kguK	gntK	2.7.1.13	-	2-dehydrogluconokinase|gluconokinase	function	1	-	-	
+O	O1	P_solubilization_inorganic	gluconate_pathway	kguE	-	-	-	2-keto-3-deoxygluconate epimerase	function	1	-	-	
+O	O1	P_solubilization_inorganic	gluconate_pathway	gntT	gntP,gntU	-	K06155	gluconate transporter|gluconate permease	transport	1	-	-	Re-uptake of gluconate; high re-uptake can cancel out net acidification
+O	O1	P_solubilization_inorganic	organic_acid_citrate	gltA	cs	2.3.3.1	K01647	citrate synthase	function	2	-	-	Citrate is the strongest Ca-chelating organic acid; central to Ca-P dissolution
+O	O1	P_solubilization_inorganic	organic_acid_citrate	acnA	acnB	4.2.1.3	K01681	aconitate hydratase	function	1	-	-	Low aconitase flux favours citrate accumulation and excretion
+O	O1	P_solubilization_inorganic	organic_acid_citrate	citT	citM,citH,tctA	-	K09693	citrate transporter|citrate-proton symporter	transport	2	-	-	Citrate efflux/uptake; efflux is the trait that matters in the rhizosphere
+O	O1	P_solubilization_inorganic	organic_acid_oxalate	oxc	-	4.1.1.8	K01577	oxalyl-CoA decarboxylase	function	2	-	-	Oxalate forms insoluble Ca-oxalate and liberates P from apatite
+O	O1	P_solubilization_inorganic	organic_acid_oxalate	frc	-	2.8.3.16	K07749	formyl-CoA transferase	function	1	-	-	
+O	O1	P_solubilization_inorganic	organic_acid_oxalate	oxdD	oxdC	4.1.1.2	-	oxalate decarboxylase|oxalate oxidase	function	1	-	-	
+O	O1	P_solubilization_inorganic	organic_acid_malate	mdh	-	1.1.1.37	K00024	malate dehydrogenase	function	1	-	-	
+O	O1	P_solubilization_inorganic	organic_acid_malate	maeB	mez,ytsJ	1.1.1.40	K00029	malate dehydrogenase \(oxaloacetate-decarboxylating\)	function	1	-	-	
+O	O1	P_solubilization_inorganic	organic_acid_malate	ppc	-	4.1.1.31	K01595	phosphoenolpyruvate carboxylase	function	1	-	-	Anaplerotic CO2 fixation feeding organic acid output
+O	O1	P_solubilization_inorganic	organic_acid_other	ldh	ldhA	1.1.1.27	K00016	L-lactate dehydrogenase	function	1	-	-	
+O	O1	P_solubilization_inorganic	organic_acid_other	ackA	-	2.7.2.1	K00925	acetate kinase	function	1	-	-	
+O	O1	P_solubilization_inorganic	organic_acid_other	pta	-	2.3.1.8	K13788	phosphate acetyltransferase	function	1	-	-	
+O	O1	P_solubilization_inorganic	organic_acid_other	fumC	fumA,fumB	4.2.1.2	K01679	fumarate hydratase	function	1	-	-	
+O	O1	P_solubilization_inorganic	organic_acid_other	ttdA	ttdB	4.2.1.32	-	L\(\+\)-tartrate dehydratase	function	1	-	-	
+O	O1	P_solubilization_inorganic	proton_and_CO2	can	cynT,cah,bca	4.2.1.1	K01673	carbonic anhydrase	function	2	-	-	Drives the CO2/HCO3- equilibrium at the cell surface; relevant at pH 8-9 where Ca-P dominates
+O	O1	P_solubilization_inorganic	proton_and_CO2	atpB	atpA,atpE,atpF	7.1.2.2	K02108	F0F1 ATP synthase subunit	transport	1	-	-	Proton extrusion contributes to local acidification
+O	O1	P_solubilization_inorganic	siderophore_mediated	-	-	-	-	siderophore-mediated P release	function	1	-	-	Siderophores liberate P from Fe-P; see M5, which is where these genes are listed
+O	O2	P_mineralization_organic	alkaline_phosphatase	phoD	-	-	K01113	alkaline phosphatase D|PhoD	function	3	-	-	phoD is the P-mineralisation marker quantified alongside pqqC in the local literature EC 3.1.3.1 and the bare word phosphodiesterase are excluded: that EC is shared with phoA and phoX, and most phosphodiesterase hits are c-di-GMP signalling enzymes.
+O	O2	P_mineralization_organic	alkaline_phosphatase	phoA	-	3.1.3.1	K01077	alkaline phosphatase	function	2	-	-	Active at the pH of a calcareous soil, unlike acid phosphatases
+O	O2	P_mineralization_organic	alkaline_phosphatase	phoX	-	-	K07093	alkaline phosphatase PhoX|PhoX	function	3	-	-	Ca-dependent; often the dominant alkaline phosphatase in high-Ca soils EC excluded for the same reason as phoD.
+O	O2	P_mineralization_organic	acid_phosphatase	phoN	aphA,olpA	3.1.3.2	K09474	acid phosphatase|non-specific acid phosphatase	function	2	-	-	
+O	O2	P_mineralization_organic	acid_phosphatase	appA	phyA,phy	3.1.3.26	K01093	phytase|[0-9]-phytase	function	3	-	-	Phytate is the largest organic P pool in agricultural soils; phytase is the trait that unlocks it The bare symbol appA is not matched: in Bacillus it also denotes an oligopeptide-binding protein.
+O	O2	P_mineralization_organic	phytase	phyC	bpp,bppA	3.1.3.8	-	beta-propeller phytase|myo-inositol-hexakisphosphate 3-phosphohydrolase	function	3	-	-	Beta-propeller phytases are Ca-dependent and alkaline-active; the right phytase class for your soil
+O	O2	P_mineralization_organic	phosphodiesterase	glpQ	ugpQ	3.1.4.46	K01126	glycerophosphodiester phosphodiesterase	function	2	-	-	
+O	O2	P_mineralization_organic	phosphodiesterase	pldA	plc,plcC	3.1.4.4	-	phospholipase D|phospholipase C	function	1	-	-	
+O	O2	P_mineralization_organic	nucleotidase	ushA	phoA-like,surE	3.1.3.5	K11751	5'-nucleotidase|UDP-sugar hydrolase	function	1	-	-	
+O	O2	P_mineralization_organic	phosphonate	phnJ	phnG,phnH,phnI,phnK,phnL,phnM	-	K06163	alpha-D-ribose-1-methylphosphonate 5-phosphate C-P lyase	function	2	-	-	C-P lyase pathway; access to phosphonate P that no other member may reach
+O	O2	P_mineralization_organic	phosphonate	phnX	phnW,phnA	3.11.1.1	-	phosphonoacetaldehyde hydrolase|2-aminoethylphosphonate	function	1	-	-	
+O	O2	P_mineralization_organic	Pi_transport	pstS	pstA,pstB,pstC	-	K02040	phosphate ABC transporter|phosphate-binding protein PstS	transport	2	-	-	High-affinity Pi uptake; a strain with only pstS and no release genes is a P competitor, not a supplier
+O	O2	P_mineralization_organic	Pi_transport	pitA	pitB	-	K03306	low-affinity inorganic phosphate transporter	transport	1	-	-	
+O	O2	P_mineralization_organic	Pi_regulation	phoB	phoP	-	K07657	phosphate regulon response regulator	regulator	2	-	-	PhoBR controls whether the solubilisation genes are expressed at all under the P level you apply
+O	O2	P_mineralization_organic	Pi_regulation	phoR	phoQ	2.7.13.3	K07636	phosphate regulon sensor kinase	sensor	2	-	-	
+O	O2	P_mineralization_organic	Pi_regulation	phoU	-	-	K02039	phosphate signaling complex protein PhoU	regulator	1	-	-	
+O	O2	P_mineralization_organic	polyphosphate	ppk	ppk1,ppk2	2.7.4.1	K00937	polyphosphate kinase	function	2	-	-	Polyphosphate storage and hydrolysis; relevant if you ever test polyphosphate instead of rock P
+O	O2	P_mineralization_organic	polyphosphate	ppx	-	3.6.1.11	K01524	exopolyphosphatase	function	1	-	-	
+O	O3	N_fixation	nitrogenase_core	nifH	-	1.18.6.1	K02588	nitrogenase iron protein|nitrogenase component II	function	3	-	-	The diagnostic diazotrophy marker; absence of nifH rules out N fixation whatever else is present
+O	O3	N_fixation	nitrogenase_core	nifD	-	1.18.6.1	K02586	nitrogenase molybdenum-iron protein alpha chain	function	3	-	-	
+O	O3	N_fixation	nitrogenase_core	nifK	-	1.18.6.1	K02591	nitrogenase molybdenum-iron protein beta chain	function	3	-	-	
+O	O3	N_fixation	nitrogenase_maturation	nifE	-	-	K02587	nitrogenase iron-molybdenum cofactor biosynthesis protein NifE	cofactor	2	-	-	nifEN are required to build FeMo-co; nifHDK without nifEN is usually non-functional
+O	O3	N_fixation	nitrogenase_maturation	nifN	-	-	K02592	nitrogenase iron-molybdenum cofactor biosynthesis protein NifN	cofactor	2	-	-	
+O	O3	N_fixation	nitrogenase_maturation	nifB	-	-	K02585	FeMo cofactor biosynthesis protein NifB	cofactor	2	-	-	
+O	O3	N_fixation	nitrogenase_maturation	nifV	-	2.3.3.14	K03783	homocitrate synthase	cofactor	1	-	-	
+O	O3	N_fixation	nitrogenase_maturation	nifQ	-	-	K15790	nitrogen fixation protein NifQ	cofactor	1	-	-	Molybdenum processing
+O	O3	N_fixation	nitrogenase_maturation	nifS	nifU	2.8.1.7	K04487	cysteine desulfurase|nitrogen fixation protein NifU	cofactor	1	-	-	
+O	O3	N_fixation	nitrogenase_maturation	nifM	nifW,nifZ,nifX	-	-	nitrogen fixation protein NifM|NifW|NifZ	cofactor	1	-	-	
+O	O3	N_fixation	nitrogenase_electron	fixA	fixB,fixC,fixX	-	K03521	electron transfer flavoprotein Fix	function	1	-	-	
+O	O3	N_fixation	nitrogenase_electron	rnfC	rnfA,rnfB,rnfD,rnfE,rnfG	-	K03615	Rnf electron transport complex	function	1	-	-	
+O	O3	N_fixation	alternative_nitrogenase	anfG	vnfD,vnfG,vnfK	-	K22899	nitrogenase iron-iron protein|vanadium nitrogenase	function	2	-	-	Mo-independent nitrogenases matter in soils where Mo is limiting
+O	O3	N_fixation	regulation	nifA	-	-	K02584	Nif-specific regulatory protein NifA	regulator	2	-	-	Fixed or fertiliser N represses nifA; test your consortium under the N level you will actually apply
+O	O3	N_fixation	regulation	nifL	-	-	K03832	nitrogen fixation negative regulator NifL	regulator	2	-	-	
+O	O3	N_fixation	regulation	glnB	glnK	-	K04751	nitrogen regulatory protein P-II	regulator	1	-	-	
+O	O3	N_fixation	Mo_transport	modA	modB,modC	-	K02020	molybdate ABC transporter|molybdate-binding protein	transport	2	-	-	Molybdate availability limits nitrogenase; in alkaline soils Mo is relatively available, unlike Fe
+O	O3	N_assimilation	ammonium	amtB	nrgA	-	K03320	ammonium transporter	transport	1	-	-	
+O	O3	N_assimilation	GS_GOGAT	glnA	-	6.3.1.2	K01915	glutamine synthetase	function	1	-	-	
+O	O3	N_assimilation	GS_GOGAT	gltB	gltD	1.4.1.13	K00265	glutamate synthase	function	1	-	-	
+O	O3	N_assimilation	nitrate	narG	narH,narI,nasA	1.7.5.1	K00370	nitrate reductase	function	1	-	-	
+O	O3	N_assimilation	nitrite	nirB	nirD	1.7.1.15	K00362	nitrite reductase \[NAD\(P\)H\]	function	1	-	-	
+O	O3	N_loss	denitrification	nirK	nirS	1.7.2.1	K00368	nitrite reductase \(NO-forming\)|copper-containing nitrite reductase	negative	2	-	-	Denitrification loses applied N as gas; a strong denitrifier is a liability in an N-focused inoculant
+O	O3	N_loss	denitrification	norB	norC	1.7.2.5	K04561	nitric oxide reductase	negative	2	-	-	
+O	O3	N_loss	denitrification	nosZ	-	1.7.2.4	K00376	nitrous-oxide reductase	negative	1	-	-	nosZ-positive strains at least reduce N2O rather than emit it; read this flag together with norB
+O	O3	N_loss	urea	ureC	ureA,ureB	3.5.1.5	K01428	urease	negative	2	-	-	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation
+O	O4	K_and_micronutrient_solubilization	K_solubilization	-	-	-	-	potassium solubilization	function	2	-	-	No dedicated K-solubilisation gene exists: the trait runs through the M1 organic acids and M5 siderophores
+O	O4	K_and_micronutrient_solubilization	K_transport	kdpA	kdpB,kdpC	-	K01546	potassium-transporting ATPase	transport	1	-	-	High-affinity K uptake; a K-hungry strain competes with the crop under low K
+O	O4	K_and_micronutrient_solubilization	K_transport	trkA	trkH,trkG	-	K03499	Trk system potassium uptake protein	transport	1	-	-	
+O	O4	K_and_micronutrient_solubilization	K_transport	kup	kimA	-	K03549	low affinity potassium transport system protein Kup	transport	1	-	-	
+O	O4	K_and_micronutrient_solubilization	silicate_weathering	-	-	-	-	silicate|feldspar|mica weathering	function	1	-	-	Mica and feldspar weathering is acid- and ligand-driven; score it from M1 plus EPS in M7
+O	O4	K_and_micronutrient_solubilization	Zn_solubilization	zntA	czcD,zitB	-	K01534	zinc-transporting ATPase|cation efflux protein	transport	1	-	-	Zn is locked at high pH; 2-ketogluconate producers from M1 are the Zn mobilisers
+O	O5	Fe_Zn_acquisition	siderophore_hydroxamate	iucA	iucB,iucC,iucD,iutA	-	K03895	aerobactin synthase|aerobactin biosynthesis	biosynthesis	2	-	-	Hydroxamate siderophores keep Fe soluble at pH 8-9, where free Fe3+ is effectively zero
+O	O5	Fe_Zn_acquisition	siderophore_hydroxamate	desA	desB,desC,desD	-	K04783	desferrioxamine biosynthesis|desferrioxamine E synthase	biosynthesis	2	-	-	Typical of Streptomyces and Nocardiopsis; the actinobacterial contribution to a consortium
+O	O5	Fe_Zn_acquisition	siderophore_catecholate	entA	entB,entC,entD,entE,entF	-	K02361	enterobactin synthase|isochorismate synthase	biosynthesis	2	-	-	
+O	O5	Fe_Zn_acquisition	siderophore_catecholate	dhbA	dhbB,dhbC,dhbE,dhbF,vibB	-	K04780	bacillibactin|2,3-dihydroxybenzoate	biosynthesis	3	-	-	Bacillibactin is the main Bacillus siderophore; a good complementary trait to a Pseudomonas member
+O	O5	Fe_Zn_acquisition	siderophore_mixed	pvdA	pvdD,pvdH,pvdJ,pvdL,pvdS	-	K15063	pyoverdine biosynthesis	biosynthesis	3	-	-	Pyoverdine has the highest known Fe3+ affinity; it is also a competitive weapon against other members
+O	O5	Fe_Zn_acquisition	siderophore_mixed	pchA	pchB,pchC,pchD,pchE,pchF	-	K12238	pyochelin biosynthesis|salicylate biosynthesis	biosynthesis	2	-	-	
+O	O5	Fe_Zn_acquisition	siderophore_carboxylate	rhbA	rhbB,rhbC,rhbD,rhbE,rhbF	-	-	rhizobactin|rhizoferrin	biosynthesis	2	-	-	Carboxylate siderophores stay functional at high pH and high Ca
+O	O5	Fe_Zn_acquisition	siderophore_carboxylate	acsA	acsB,acsC,acsD,acsE,acsF	-	-	achromobactin biosynthesis	biosynthesis	1	-	-	
+O	O5	Fe_Zn_acquisition	siderophore_uptake	fhuA	fhuB,fhuC,fhuD	-	K02014	ferrichrome|iron\(III\) hydroxamate ABC transporter|TonB-dependent siderophore receptor	transport	2	-	-	A member that takes up another's siderophore without making one is a cheater; good for cross-feeding, bad for stability
+O	O5	Fe_Zn_acquisition	siderophore_uptake	tonB	exbB,exbD	-	K03832	TonB|biopolymer transport protein Exb	transport	1	-	-	
+O	O5	Fe_Zn_acquisition	Fe2_uptake	feoB	feoA,efeU	-	K04759	ferrous iron transport protein B	transport	1	-	-	
+O	O5	Fe_Zn_acquisition	regulation	fur	dtxR,ideR	-	K03711	ferric iron uptake transcriptional regulator	regulator	1	-	-	
+O	O5	Fe_Zn_acquisition	Zn_uptake	znuA	znuB,znuC,zur	-	K09815	zinc ABC transporter|high-affinity zinc uptake	transport	1	-	-	
+O	O6	Phytohormones	IAA_IPyA	ipdC	ppdC,indolepyruvate	4.1.1.74	K04103	indole-3-pyruvate decarboxylase|indolepyruvate decarboxylase	function	3	-	-	IPyA route is the dominant bacterial IAA pathway and the most reliable IAA marker in a genome
+O	O6	Phytohormones	IAA_IAM	iaaM	tms1	1.13.12.3	-	tryptophan 2-monooxygenase	function	2	-	-	IAM route; in plasmid context read together with the M11 gall-forming flag
+O	O6	Phytohormones	IAA_IAM	iaaH	tms2	-	-	indoleacetamide hydrolase|IAA-amide hydrolase	function	2	-	-	The partial EC 3.5.1.- is not used for matching: Bakta assigns it to whole enzyme families, so it matches unrelated hydrolases.
+O	O6	Phytohormones	IAA_IAN	nthA	nthB,nit1,nitA	4.2.1.84	K01721	nitrile hydratase|nitrilase	function	1	-	-	
+O	O6	Phytohormones	IAA_tryptophan_supply	trpE	trpA,trpB,trpC,trpD,trpG	4.1.3.27	K01657	anthranilate synthase|tryptophan synthase	biosynthesis	1	-	-	A strain that cannot make tryptophan cannot make IAA without the plant supplying it
+O	O6	Phytohormones	IAA_oxidation	iacA	iacB,iacC,iacD,iacE	-	-	indole-3-acetic acid catabolism|IAA degradation	negative	2	-	-	IAA degraders cancel the IAA that other members produce; a real antagonism inside a consortium
+O	O6	Phytohormones	ethylene_modulation	acdS	acdB,dcyD	3.5.99.7	K01505	1-aminocyclopropane-1-carboxylate deaminase	function	3	-	-	ACC deaminase is the main drought and salinity trait; near-essential for a semi-arid inoculant
+O	O6	Phytohormones	ethylene_modulation	acdR	lrp,lrpL	-	-	ACC deaminase transcriptional regulator|Lrp	regulator	1	-	-	
+O	O6	Phytohormones	cytokinin	miaA	-	2.5.1.75	K00791	tRNA dimethylallyltransferase	function	1	-	-	
+O	O6	Phytohormones	cytokinin	ipt	tzs	-	K00791	adenylate isopentenyltransferase|trans-zeatin synthase	function	2	-	-	Free cytokinin production; tzs on a Ti-like plasmid is a pathogenicity signal, see M11
+O	O6	Phytohormones	cytokinin	log	-	-	-	cytokinin riboside 5'-monophosphate phosphoribohydrolase|LOG	function	1	-	-	The partial EC 3.2.2.n is not used for matching: Bakta assigns it to whole enzyme families, so it matches unrelated hydrolases.
+O	O6	Phytohormones	gibberellin	cps	ggps,ks	5.5.1.13	-	ent-copalyl diphosphate synthase|ent-kaurene synthase	biosynthesis	2	-	-	Complete GA operons are rare outside rhizobia; report it as present only if the cluster is complete
+O	O6	Phytohormones	gibberellin	cyp114	cyp112,cyp117,sdr	-	-	cytochrome P450 CYP112|CYP114|CYP117	biosynthesis	1	-	-	
+O	O6	Phytohormones	polyamines	speB	speA,speE	3.5.3.11	K01480	agmatinase|arginine decarboxylase|spermidine synthase	function	1	-	-	
+O	O6	Phytohormones	volatiles	alsS	budB,ilvB	2.2.1.6	K01652	acetolactate synthase	function	1	-	-	2,3-butanediol and acetoin are the volatile growth promoters and ISR elicitors
+O	O6	Phytohormones	volatiles	budC	bdh	1.1.1.4	K00004	\(R,R\)-butanediol dehydrogenase|acetoin reductase	function	1	-	-	
+O	O6	Phytohormones	volatiles	alsD	budA	4.1.1.5	K01575	acetolactate decarboxylase	function	1	-	-	
+O	O7	Colonization_persistence	chemotaxis	cheA	cheB,cheR,cheW,cheY,cheZ	2.7.13.3	K03407	chemotaxis protein CheA|chemotaxis protein	function	2	-	-	Chemotaxis towards root exudates decides whether an inoculant reaches the root at all
+O	O7	Colonization_persistence	chemotaxis	mcp	tar,tsr,mcpA,mcpB	-	K03406	methyl-accepting chemotaxis protein|MCP	sensor	2	-	-	Count the MCPs per genome: more receptors means a wider exudate repertoire
+O	O7	Colonization_persistence	motility	fliC	hag,flaA	-	K02406	flagellin	function	2	-	-	Flagellin is also the main ISR elicitor
+O	O7	Colonization_persistence	motility	flhA	flhB,fliF,fliG,fliM,flgB,flgC,flgE	-	K02400	flagellar biosynthesis protein|flagellar basal-body	function	1	-	-	
+O	O7	Colonization_persistence	motility	motA	motB	-	K02556	chemotaxis protein MotA|flagellar motor protein	function	1	-	-	
+O	O7	Colonization_persistence	motility	swrA	srfAB,sfp	-	-	swarming motility protein SwrA|surfactin synthase	function	1	-	-	Swarming spreads the inoculum along the root; in Bacillus it shares genes with surfactin, see M9
+O	O7	Colonization_persistence	attachment	pilA	pilT,pilQ,pilB	-	K02650	type IV pilus assembly protein|fimbrial protein	function	1	-	-	
+O	O7	Colonization_persistence	attachment	lapA	lapB,lapD,lapG	-	-	adhesin LapA|biofilm-associated protein	function	2	-	-	
+O	O7	Colonization_persistence	biofilm_EPS	epsA	epsB,epsC,epsD,epsE,epsF,epsG,epsH	-	-	exopolysaccharide biosynthesis protein Eps	function	2	-	-	EPS protects against desiccation on a coated granule and builds the root biofilm
+O	O7	Colonization_persistence	biofilm_EPS	tasA	tapA,sipW,bslA	-	-	biofilm matrix protein TasA|TapA|BslA	function	2	-	-	
+O	O7	Colonization_persistence	biofilm_EPS	pgaA	pgaB,pgaC,pgaD	-	K11935	poly-beta-1,6-N-acetyl-D-glucosamine	function	1	-	-	
+O	O7	Colonization_persistence	biofilm_EPS	algD	alg8,alg44,algK	1.1.1.271	K00976	GDP-mannose 4,6-dehydratase|alginate biosynthesis	function	1	-	-	
+O	O7	Colonization_persistence	biofilm_regulation	sinR	sinI,spo0A,abrB	-	-	biofilm transcriptional regulator SinR|AbrB	regulator	1	-	-	
+O	O7	Colonization_persistence	quorum_sensing	luxS	-	4.4.1.21	K07173	S-ribosylhomocysteine lyase|autoinducer-2	function	1	-	-	
+O	O7	Colonization_persistence	quorum_sensing	comQ	comX,comP,comA	-	-	ComQ|ComX pheromone|competence protein ComP	regulator	1	-	-	
+O	O7	Colonization_persistence	exudate_catabolism	putA	-	1.2.1.88	K13821	proline dehydrogenase|proline utilization A	function	1	-	-	Proline, malate, citrate and sugars are the main exudate carbon sources; who eats what sets the niche overlap
+O	O7	Colonization_persistence	exudate_catabolism	gabT	gabD,gabP	2.6.1.19	K07250	4-aminobutyrate aminotransferase	function	1	-	-	
+O	O7	Colonization_persistence	exudate_catabolism	sdaA	sdaB,sdaC	4.3.1.17	K01752	L-serine ammonia-lyase	function	1	-	-	
+O	O7	Colonization_persistence	exudate_catabolism	scrA	scrB,sacA,sacP	3.2.1.26	K01193	sucrose-6-phosphate hydrolase|beta-fructofuranosidase	function	1	-	-	
+O	O8	Stress_tolerance	osmotic_trehalose	otsA	otsB,treY,treZ	2.4.1.15	K00697	trehalose-6-phosphate synthase|trehalose-phosphatase	function	2	-	-	Trehalose is the main desiccation protectant; it predicts survival on a dry coated granule
+O	O8	Stress_tolerance	osmotic_betaine	betA	betB,gbsA,gbsB	1.1.99.1	K00108	choline dehydrogenase|glycine betaine aldehyde dehydrogenase	function	2	-	-	
+O	O8	Stress_tolerance	osmotic_uptake	opuAA	opuAB,opuAC,opuBA,opuCA,proV,proW,proX	-	K05845	glycine betaine|osmoprotectant ABC transporter	transport	1	-	-	
+O	O8	Stress_tolerance	osmotic_ectoine	ectA	ectB,ectC	4.2.1.108	K06720	ectoine synthase|diaminobutyrate	function	2	-	-	
+O	O8	Stress_tolerance	osmotic_proline	proB	proA,proC	2.7.2.11	K00931	glutamate 5-kinase|proline biosynthesis	function	1	-	-	
+O	O8	Stress_tolerance	alkaline_pH	mrpA	mnhA,mrpB,mrpC,mrpD,mrpE,mrpF,mrpG,shaA	-	K05559	Na\(\+\)/H\(\+\) antiporter subunit|Mrp complex|Mnh	function	3	-	-	The Mrp/Mnh antiporter is the main alkaliphily system; a near-essential trait at pH 8-9 and the one most often missing
+O	O8	Stress_tolerance	alkaline_pH	nhaA	nhaC,nhaP,nhaK	-	K03313	Na\(\+\)/H\(\+\) antiporter NhaA|NhaC	function	2	-	-	
+O	O8	Stress_tolerance	alkaline_pH	atpA	atpD,atpG	-	K02111	ATP synthase subunit alpha	function	1	-	-	
+O	O8	Stress_tolerance	oxidative	katA	katE,katG	1.11.1.6	K03781	catalase	function	1	-	-	
+O	O8	Stress_tolerance	oxidative	sodA	sodB,sodC	1.15.1.1	K04564	superoxide dismutase	function	1	-	-	
+O	O8	Stress_tolerance	oxidative	ahpC	ahpF,tpx,bcp	1.11.1.15	K03386	peroxiredoxin|alkyl hydroperoxide reductase	function	1	-	-	
+O	O8	Stress_tolerance	heat_chaperone	dnaK	groEL,groES,clpB,grpE	-	K04043	chaperone protein DnaK|chaperonin GroEL|ClpB	function	1	-	-	
+O	O8	Stress_tolerance	cold	cspA	cspB,cspC,cspD,desK,desR	-	K03704	cold shock protein	function	1	-	-	
+O	O8	Stress_tolerance	sporulation	spo0A	-	-	K07699	sporulation initiation transcriptional regulator Spo0A	regulator	3	-	-	Spore formers survive drying and 2-year ambient shelf life; this flag decides which formulation routes are open
+O	O8	Stress_tolerance	sporulation	spoIIE	spoIIAA,spoIIAB,spoIIGA,spoIIIE	-	K06383	stage II sporulation protein	function	2	-	-	
+O	O8	Stress_tolerance	sporulation	sigF	sigE,sigG,sigK,spoIIIC	-	K03091	RNA polymerase sporulation sigma factor	regulator	2	-	-	
+O	O8	Stress_tolerance	sporulation	cotA	cotB,cotE,cotH,cotJA,cotSA	-	-	spore coat protein	function	1	-	-	
+O	O8	Stress_tolerance	sporulation	sspA	sspB,sspE,dacB,gerAA,gerBA,gerKA	-	-	small acid-soluble spore protein|spore germination protein	function	1	-	-	
+O	O8	Stress_tolerance	heavy_metal	cadA	czcA,copA,arsB,chrA	-	K01534	cadmium-translocating P-type ATPase|copper-exporting ATPase|arsenite transporter	function	1	-	-	Useful if the rock phosphate carries Cd; Moroccan sedimentary rock P does carry some
+O	O9	Cross_feeding	vitamin_B1	thiC	thiD,thiE,thiF,thiG,thiH,thiL,thiS	2.5.1.3	K03147	phosphomethylpyrimidine synthase|thiamine biosynthesis	biosynthesis	2	-	-	Thiamine auxotrophy is one of the most common in soil bacteria; a B1 producer can carry a B1 auxotroph
+O	O9	Cross_feeding	vitamin_B2	ribA	ribB,ribC,ribD,ribE,ribF,ribH	3.5.4.25	K11752	riboflavin biosynthesis|GTP cyclohydrolase II	biosynthesis	2	-	-	
+O	O9	Cross_feeding	vitamin_B3	nadA	nadB,nadC,nadE	2.5.1.72	K03517	quinolinate synthase|NAD biosynthesis	biosynthesis	1	-	-	
+O	O9	Cross_feeding	vitamin_B5	panB	panC,panD,panE	2.1.2.11	K00606	ketopantoate hydroxymethyltransferase|pantothenate synthetase	biosynthesis	2	-	-	
+O	O9	Cross_feeding	vitamin_B6	pdxA	pdxB,pdxH,pdxJ,pdxS,pdxT	1.1.1.262	K00097	4-hydroxythreonine-4-phosphate dehydrogenase|pyridoxine biosynthesis	biosynthesis	1	-	-	
+O	O9	Cross_feeding	vitamin_B7	bioB	bioA,bioD,bioF,bioH,bioC	2.8.1.6	K01012	biotin synthase|biotin biosynthesis	biosynthesis	2	-	-	Biotin auxotrophy is common and easy to complement within a consortium
+O	O9	Cross_feeding	vitamin_B9	folE	folA,folB,folC,folK,folP	3.5.4.16	K01495	GTP cyclohydrolase I|folate biosynthesis|dihydropteroate synthase	biosynthesis	1	-	-	
+O	O9	Cross_feeding	vitamin_B12	cobN	cobA,cobB,cobD,cobQ,cobS,cobT,cbiA,cbiK,btuB	-	K02230	cobalamin biosynthesis|cobaltochelatase|B12	biosynthesis	3	-	-	A full B12 pathway is rare and expensive; one B12 producer can underpin the whole consortium
+O	O9	Cross_feeding	heme	hemA	hemB,hemC,hemD,hemE,hemF,hemH,hemL	1.2.1.70	K02492	glutamyl-tRNA reductase|porphyrin|heme biosynthesis	biosynthesis	1	-	-	
+O	O9	Cross_feeding	aa_tryptophan	trpA	trpB,trpC,trpD,trpE,trpF	4.2.1.20	K01695	tryptophan synthase	biosynthesis	2	-	-	Also the IAA precursor supply, see M6
+O	O9	Cross_feeding	aa_histidine	hisD	hisA,hisB,hisC,hisF,hisG,hisH,hisI	1.1.1.23	K00013	histidinol dehydrogenase|histidine biosynthesis	biosynthesis	1	-	-	
+O	O9	Cross_feeding	aa_branched	ilvC	ilvA,ilvB,ilvD,ilvE,leuA,leuB,leuC,leuD	1.1.1.86	K00053	ketol-acid reductoisomerase|branched-chain amino acid biosynthesis	biosynthesis	1	-	-	
+O	O9	Cross_feeding	aa_lysine	lysA	lysC,dapA,dapB,dapD,dapE,dapF	4.1.1.20	K01586	diaminopimelate decarboxylase|lysine biosynthesis	biosynthesis	1	-	-	
+O	O9	Cross_feeding	aa_methionine	metE	metA,metB,metC,metH,metX,metY	2.1.1.14	K00549	methionine synthase|homoserine O-succinyltransferase	biosynthesis	2	-	-	metH-only strains need B12; a hidden dependency between members
+O	O9	Cross_feeding	aa_aromatic	aroA	aroB,aroC,aroD,aroE,aroG,aroK	2.5.1.19	K00800	3-phosphoshikimate 1-carboxyvinyltransferase|shikimate pathway	biosynthesis	1	-	-	
+O	O9	Cross_feeding	aa_cysteine	cysK	cysE,cysM,cysD,cysN	2.5.1.47	K01738	cysteine synthase|serine O-acetyltransferase	biosynthesis	1	-	-	
+O	O9	Cross_feeding	aa_arginine	argH	argA,argB,argC,argD,argF,argG,argJ	4.3.2.1	K01755	argininosuccinate lyase|arginine biosynthesis	biosynthesis	1	-	-	
+O	O9	Cross_feeding	aa_threonine_serine	thrC	thrA,thrB,serA,serB,serC,glyA	4.2.3.1	K01733	threonine synthase|phosphoserine phosphatase	biosynthesis	1	-	-	
+O	O9	Cross_feeding	public_goods	-	-	-	-	secreted enzyme|extracellular	function	1	-	-	Siderophores M5, phosphatases M2 and EPS M7 are public goods: one producer can serve the whole consortium
