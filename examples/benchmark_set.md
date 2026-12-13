@@ -34,6 +34,12 @@ exactly what the run decides, and disagreements are informative.
 bash examples/fetch_benchmark_genomes.sh data/
 ```
 
+Or run the whole thing — fetch, annotate, score, gate — in one go:
+
+```bash
+bash examples/run_benchmark.sh benchmark /path/to/bakta-db 8
+```
+
 That downloads the ten genomic FASTAs. Then annotate each one with
 [Bakta](https://github.com/oschwengers/bakta) — **do not** use the NCBI
 annotation instead. The panel's product patterns and locus thresholds were
