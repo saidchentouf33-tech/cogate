@@ -207,6 +207,7 @@ which Group 1 is untouched and Group 2 is replaced wholesale.
 - [docs/CONSORTIUM_DESIGN.md](docs/CONSORTIUM_DESIGN.md) — the two-layer model, gate verdicts, scoring, how to read the outputs
 - [docs/WRITING_AN_OBJECTIVE_PANEL.md](docs/WRITING_AN_OBJECTIVE_PANEL.md) — writing a Group 2 panel for your own domain
 - [docs/IMMUNITY_CROSSCHECK.md](docs/IMMUNITY_CROSSCHECK.md) — the sequence-level tier
+- [examples/benchmark_set.md](examples/benchmark_set.md) — ten public genomes to reproduce a run on
 
 ## Limitations
 
