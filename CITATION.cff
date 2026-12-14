@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use CoGate, please cite both the software and the paper."
+title: "CoGate: compatibility gating for genome-guided design of bacterial consortia"
+abstract: >-
+  CoGate selects bacterial consortia from annotated genomes by asking first
+  whether the members can tolerate one another. A mandatory compatibility layer
+  evaluates every ordered pair of strains for offensive systems met by cognate
+  immunity, and excludes combinations containing an unprotected pair. Only
+  survivors are ranked, on a second, user-supplied panel of the genes the
+  application cares about.
+type: software
+authors:
+  - family-names: Chentouf
+    given-names: Said
+    affiliation: "Mohammed VI Polytechnic University"
+repository-code: "https://github.com/saidchentouf33-tech/cogate"
+license: MIT
+version: "0.1.0"
+keywords:
+  - microbial consortium
+  - strain compatibility
+  - bacteriocin immunity
+  - comparative genomics
+  - bioinoculant

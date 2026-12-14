@@ -1,6 +1,8 @@
-# Consortium Design Screening
+# CoGate
 
-Pick bacterial consortia from annotated genomes, by asking whether the members
+**Compatibility gating for genome-guided design of bacterial consortia.**
+
+Pick bacterial consortia from annotated genomes by asking whether the members
 can tolerate each other **before** asking whether they are any good.
 
 Screening isolates one at a time measures traits. It cannot measure the thing
@@ -138,30 +140,28 @@ to what the annotation found, never subtracted.
 ## Install
 
 ```bash
-git clone https://github.com/<owner>/consortium-design-screening.git
-cd consortium-design-screening
+git clone https://github.com/saidchentouf33-tech/cogate.git
+cd cogate
+python cogate.py version          # check the install and the panels
 ```
 
-Python 3.8+. The two core scripts use the **standard library only** — no
-database, no network, no install. `immunity_crosscheck.py` is the one optional
-step that needs an external aligner (`diamond`, preferred, or `blastp`).
+Python 3.8+ and nothing else. The compatibility gate and the ranking use the
+**standard library only** — no database, no network, no install step. The
+optional sequence-level cross-check is the single part that needs an external
+aligner (`diamond`, preferred, or `blastp`).
 
 ## Run
 
 ```bash
 # 1. score the genomes against both panels
-python scripts/gene_assessment.py \
-    -a data/*.tsv --names strain1 strain2 strain3 \
-    --core panels/panel_core_compatibility.tsv \
-    --objective panels/panel_objective_phosphate_pgpr.tsv \
-    -o results
+python cogate.py assess -a data/*.tsv -o results
 
-# 2. gate, then rank
-python scripts/consortium_design.py -i results -o results/cereal --context cereal
+# 2. gate every combination, then rank the survivors
+python cogate.py design -i results -o results/cereal --context cereal
 
 # 3. optional: verify immunity at sequence level, then re-gate
-python scripts/immunity_crosscheck.py -i results --proteins proteins/
-python scripts/consortium_design.py -i results -o results/cereal_seq \
+python cogate.py crosscheck -i results --proteins proteins/
+python cogate.py design -i results -o results/cereal_seq \
     --context cereal --protection-override results/13_protection_override.tsv
 ```
 
@@ -194,7 +194,7 @@ rhizosphere, a digester or a fermenter. Group 2 is yours. Copy the example
 panel, replace the rows, pass it with `--objective`:
 
 ```bash
-python scripts/gene_assessment.py -a data/*.tsv --objective panels/my_panel.tsv
+python cogate.py assess -a data/*.tsv --objective panels/my_panel.tsv
 ```
 
 **[docs/WRITING_AN_OBJECTIVE_PANEL.md](docs/WRITING_AN_OBJECTIVE_PANEL.md)** explains
@@ -227,9 +227,15 @@ The output is a prioritised experimental programme, not a substitute for one.
 ## Citation
 
 A manuscript describing the method is in preparation. Until it appears, please
-cite this repository.
+cite the software — `CITATION.cff` in this repository carries the metadata, and
+GitHub's "Cite this repository" button will format it for you.
+
+The licence below lets you use CoGate for anything, including commercially,
+without asking. Citing it is a scientific courtesy rather than a legal
+obligation, but it is what keeps the work going, so please do.
 
 ## Licence
 
-Not yet chosen — all rights reserved for now. Open an issue if you would like to
-use it and we will sort out a licence.
+MIT — see [LICENSE](LICENSE). Use it, change it, build on it, ship it in a
+product if you like. The only condition is that the copyright notice travels
+with the code.
