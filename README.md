@@ -15,27 +15,12 @@ question first, in seconds.
 
 ## The idea in one picture
 
-```
- annotated genomes
-        |
-        v
- +--------------------------------------+
- |  Group 1 - compatibility gate        |   mandatory, fixed, domain-independent
- |  for every ORDERED pair A -> B:      |
- |    does B carry the antidote to      |
- |    each weapon A secretes?           |
- +--------------------------------------+
-        |  combinations that fail are REMOVED, not penalised
-        v
- +--------------------------------------+
- |  Group 2 - objective ranking         |   you write this one
- |  rank survivors on the genes YOUR    |
- |  field cares about                   |
- +--------------------------------------+
-        |
-        v
-  a short, justified list of combinations worth a plate
-```
+![The CoGate architecture](docs/architecture.png)
+
+*Group 1 is the same for everyone and cannot be skipped. Group 2 is yours.
+A combination that fails the gate is removed from the ranking, not scored
+down — a set of strains that suppress one another is not a poor consortium,
+it is not a consortium.*
 
 Two layers, because compatibility and function are not comparable quantities
 and must not be averaged into one score. If the members kill each other there
