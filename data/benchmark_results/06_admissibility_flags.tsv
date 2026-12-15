@@ -1,0 +1,55 @@
+strain	layer	group_id	submodule	gene	role	weight	n_features	n_loci	call	best_evidence	example_product	action	notes
+Avinelandii_DJ	C	C7	gall_formation	virB4	gate	2.0	3	3	confirmed	symbol	Conjugal transfer protein TraG	review	Read with the objective panel's auxin and cytokinin rows: that combination on a plasmid is the crown-gall signature
+Avinelandii_DJ	C	C7	hemolysin	hlyA	gate	2.0	7	7	confirmed	symbol	Hemolysin activation/secretion protein	review	
+Avinelandii_DJ	C	C7	mobile_element	intI	gate	1.0	150	150	confirmed	symbol	integrase arm-type DNA-binding domain-containing protein	review	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
+Avinelandii_DJ	O	O3	denitrification	norB	negative	2.0	1	1	candidate	product	nitric oxide reductase transcriptional regulator NorR	review	
+Avinelandii_DJ	O	O3	urea	ureC	negative	2.0	8	8	confirmed	symbol	urease accessory protein UreG	review	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation
+Bamyloliquefaciens_DSM7	C	C7	maceration	pelA	gate	2.0	1	1	candidate	ec	Pectate lyase	review	Soft-rot enzymes
+Bamyloliquefaciens_DSM7	C	C7	hemolysin	hlyA	gate	2.0	3	3	confirmed	symbol	HlyD family secretion protein	review	
+Bamyloliquefaciens_DSM7	C	C7	mobile_element	intI	gate	1.0	13	13	confirmed	symbol	Bacillus transposase YokI	review	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
+Bamyloliquefaciens_DSM7	O	O3	denitrification	norB	negative	2.0	1	1	candidate	product	Activator of nitric oxide reductase	review	
+Bamyloliquefaciens_DSM7	O	O3	urea	ureC	negative	2.0	3	3	confirmed	symbol	urease subunit alpha	review	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation
+Bcereus_ATCC14579	C	C7	enterotoxin	nheA	gate	3.0	3	3	confirmed	symbol	non-hemolytic enterotoxin NHE subunit A	VETO_CHECK	Mandatory gate: a strain carrying these cannot become a product whatever it does for the plant
+Bcereus_ATCC14579	C	C7	enterotoxin	hblA	gate	3.0	4	4	confirmed	symbol	hemolytic enterotoxin HBL binding subunit HblA	VETO_CHECK	
+Bcereus_ATCC14579	C	C7	enterotoxin	cytK	gate	3.0	1	1	confirmed	symbol	enterotoxin EntFM	VETO_CHECK	
+Bcereus_ATCC14579	C	C7	toxin_regulator	plcR	gate	2.0	2	2	confirmed	symbol	PapR protein	review	Switches the toxin genes on; report with them
+Bcereus_ATCC14579	C	C7	maceration	pelA	gate	2.0	2	2	candidate	product	Pectate lyase superfamily protein domain-containing protein	review	Soft-rot enzymes
+Bcereus_ATCC14579	C	C7	hemolysin	hlyA	gate	2.0	6	6	candidate	product	beta-channel forming cytolysin CytK2	review	
+Bcereus_ATCC14579	C	C7	mobile_element	intI	gate	1.0	33	33	confirmed	symbol	IS200/IS605 family ISBce3 transposase	review	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
+Bsubtilis_168	C	C7	maceration	pelA	gate	2.0	3	3	confirmed	symbol	pectate lyase	review	Soft-rot enzymes
+Bsubtilis_168	C	C7	hemolysin	hlyA	gate	2.0	1	1	candidate	product	Hemolysin-3-like protein	review	
+Bsubtilis_168	C	C7	mobile_element	intI	gate	1.0	9	9	confirmed	symbol	ICEBs1 integrase	review	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
+Bsubtilis_168	O	O3	urea	ureC	negative	2.0	3	3	confirmed	symbol	urease subunit alpha	review	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation
+Bvelezensis_FZB42	C	C7	maceration	pelA	gate	2.0	1	1	candidate	ec	Pectate lyase	review	Soft-rot enzymes
+Bvelezensis_FZB42	C	C7	hemolysin	hlyA	gate	2.0	3	3	confirmed	symbol	HlyD family secretion protein	review	
+Bvelezensis_FZB42	C	C7	mobile_element	intI	gate	1.0	12	12	confirmed	symbol	Transposase	review	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
+Bvelezensis_FZB42	O	O3	denitrification	norB	negative	2.0	1	1	candidate	product	Activator of nitric oxide reductase	review	
+Bvelezensis_FZB42	O	O3	urea	ureC	negative	2.0	3	3	confirmed	symbol	urease subunit alpha	review	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation
+Pfluorescens_SBW25	C	C7	phytopathogen_T3SS	hrcC	gate	2.0	11	11	confirmed	symbol	type III secretion system export apparatus subunit SctR	review	A plant-pathogen injectisome disqualifies the strain; distinguish it from the homologous flagellar export apparatus before acting
+Pfluorescens_SBW25	C	C7	maceration	pelA	gate	2.0	1	1	candidate	ec	Pectate lyase domain-containing protein	review	Soft-rot enzymes
+Pfluorescens_SBW25	C	C7	hemolysin	hlyA	gate	2.0	8	8	candidate	product	ShlB/FhaC/HecB family hemolysin secretion/activation protein	review	
+Pfluorescens_SBW25	C	C7	mobile_element	intI	gate	1.0	52	52	confirmed	symbol	Transposase IS200-like domain-containing protein	review	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
+Pfluorescens_SBW25	O	O3	denitrification	norB	negative	2.0	2	2	candidate	product	Anaerobic nitric oxide reductase transcription regulator NorR	review	
+Pfluorescens_SBW25	O	O3	urea	ureC	negative	2.0	8	8	confirmed	symbol	urease accessory protein UreG	review	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation
+Ppolymyxa_E681	C	C7	maceration	pelA	gate	2.0	8	8	confirmed	symbol	Pectate lyase	review	Soft-rot enzymes
+Ppolymyxa_E681	C	C7	hemolysin	hlyA	gate	2.0	2	2	candidate	product	Hemolysin D	review	
+Ppolymyxa_E681	C	C7	mobile_element	intI	gate	1.0	57	57	confirmed	symbol	Transposase	review	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
+Ppolymyxa_E681	O	O3	urea	ureC	negative	2.0	1	1	candidate	product	Urease accessory protein UreF	review	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation
+Pprotegens_CHA0	C	C7	maceration	pelA	gate	2.0	3	3	confirmed	symbol	Biofilm formation protein PelB	review	Soft-rot enzymes
+Pprotegens_CHA0	C	C7	hemolysin	hlyA	gate	2.0	15	15	confirmed	symbol	HlyD family secretion protein	review	
+Pprotegens_CHA0	C	C7	mobile_element	intI	gate	1.0	11	11	confirmed	symbol	Integrase	review	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
+Pprotegens_CHA0	O	O3	denitrification	nirK	negative	2.0	1	1	confirmed	symbol	copper-containing nitrite reductase	review	Denitrification loses applied N as gas; a strong denitrifier is a liability in an N-focused inoculant
+Pprotegens_CHA0	O	O3	denitrification	norB	negative	2.0	2	2	candidate	product	Anaerobic nitric oxide reductase transcription regulator NorR	review	
+Pprotegens_CHA0	O	O3	urea	ureC	negative	2.0	8	8	confirmed	symbol	urease accessory protein UreG	review	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation
+Pprotegens_Pf5	C	C7	maceration	pelA	gate	2.0	3	3	confirmed	symbol	Biofilm formation protein PelB	review	Soft-rot enzymes
+Pprotegens_Pf5	C	C7	hemolysin	hlyA	gate	2.0	15	15	confirmed	symbol	HlyD family secretion protein	review	
+Pprotegens_Pf5	C	C7	mobile_element	intI	gate	1.0	16	16	confirmed	symbol	Integrase	review	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
+Pprotegens_Pf5	O	O3	denitrification	nirK	negative	2.0	1	1	confirmed	symbol	copper-containing nitrite reductase	review	Denitrification loses applied N as gas; a strong denitrifier is a liability in an N-focused inoculant
+Pprotegens_Pf5	O	O3	denitrification	norB	negative	2.0	2	2	candidate	product	Anaerobic nitric oxide reductase transcription regulator NorR	review	
+Pprotegens_Pf5	O	O3	urea	ureC	negative	2.0	8	8	confirmed	symbol	urease accessory protein UreG	review	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation
+Pputida_KT2440	C	C7	phytopathogen_T3SS	hrcC	gate	2.0	1	1	candidate	product	EscE/YscE/SsaE family type III secretion system needle protein co-chaperone	review	A plant-pathogen injectisome disqualifies the strain; distinguish it from the homologous flagellar export apparatus before acting
+Pputida_KT2440	C	C7	phytotoxin	cmaA	gate	3.0	1	1	candidate	product	Syringomycin biosynthesis enzyme 2	review	Coronatine and syringomycin clusters. The bare symbol cfa is not used: cyclopropane fatty acid synthase carries the same symbol in most bacteria and is not a virulence determinant
+Pputida_KT2440	C	C7	hemolysin	hlyA	gate	2.0	7	7	candidate	product	ShlB/FhaC/HecB family hemolysin secretion/activation protein	review	
+Pputida_KT2440	C	C7	mobile_element	intI	gate	1.0	96	96	confirmed	symbol	Integrase catalytic domain-containing protein	review	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
+Pputida_KT2440	O	O3	denitrification	norB	negative	2.0	1	1	candidate	product	nitric oxide reductase transcriptional regulator NorR	review	
+Pputida_KT2440	O	O3	urea	ureC	negative	2.0	9	9	confirmed	symbol	Urease accessory protein UreD	review	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation

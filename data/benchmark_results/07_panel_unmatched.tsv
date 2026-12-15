@@ -1,0 +1,27 @@
+layer	group_id	submodule	gene	role	weight	ec	ko	product_regex	notes
+C	C1	bacteriocin_lanthipeptide	nisA	offensive	3.0	-	-	nisin	
+C	C1	bacteriocin_classII	plnA	offensive	2.0	-	-	plantaricin	
+C	C1	bacteriocin_classII	pedA	offensive	2.0	-	-	pediocin	
+C	C1	bacteriocin_classII	lcnA	offensive	1.0	-	-	lactococcin	
+C	C1	tailocin	rpcA	offensive	2.0	-	-	R-type pyocin|tailocin|phage tail-like bacteriocin	Contractile tailocins kill close relatives and leave no immunity in the target unless it is a sibling
+C	C2	lanthipeptide_immunity	nisI	immunity	3.0	-	-	nisin immunity	
+C	C2	classII_immunity	plnI	immunity	2.0	-	-	plantaricin immunity	
+C	C2	classII_immunity	lciA	immunity	1.0	-	-	lactococcin immunity	
+C	C2	colicin_immunity	cei	immunity	3.0	-	-	colicin immunity protein	
+C	C2	microcin_immunity	mcjD	immunity	2.0	-	-	microcin immunity|microcin self-immunity	
+C	C2	phenazine_tolerance	mexG	immunity	2.0	-	-	MexGHI-OpmD|phenazine efflux	
+C	C5	quorum_quenching_oxidoreductase	bpiB	quenching	1.0	-	-	AHL oxidoreductase|quorum-quenching oxidoreductase	
+C	C7	emetic_toxin	cesA	gate	3.0	-	-	cereulide synthetase	
+C	C7	phytotoxin	txtA	gate	3.0	-	-	thaxtomin|Nec1	Common scab toxin; disqualifying for any potato-directed product
+C	C8	assembly		qc	3.0	-	-	completeness|contamination	A contaminated assembly invalidates every row in every panel
+O	O1	gluconate_pathway	kguE	function	1.0	-	-	2-keto-3-deoxygluconate epimerase	
+O	O1	organic_acid_oxalate	oxc	function	2.0	4.1.1.8	K01577	oxalyl-CoA decarboxylase	Oxalate forms insoluble Ca-oxalate and liberates P from apatite
+O	O1	organic_acid_oxalate	frc	function	1.0	2.8.3.16	K07749	formyl-CoA transferase	
+O	O1	siderophore_mediated		function	1.0	-	-	siderophore-mediated P release	Siderophores liberate P from Fe-P; see M5, which is where these genes are listed
+O	O3	denitrification	nosZ	negative	1.0	1.7.2.4	K00376	nitrous-oxide reductase	nosZ-positive strains at least reduce N2O rather than emit it; read this flag together with norB
+O	O4	K_solubilization		function	2.0	-	-	potassium solubilization	No dedicated K-solubilisation gene exists: the trait runs through the M1 organic acids and M5 siderophores
+O	O4	silicate_weathering		function	1.0	-	-	silicate|feldspar|mica weathering	Mica and feldspar weathering is acid- and ligand-driven; score it from M1 plus EPS in M7
+O	O6	IAA_IAM	iaaH	function	2.0	-	-	indoleacetamide hydrolase|IAA-amide hydrolase	The partial EC 3.5.1.- is not used for matching: Bakta assigns it to whole enzyme families, so it matches unrelated hydrolases.
+O	O6	IAA_oxidation	iacA	negative	2.0	-	-	indole-3-acetic acid catabolism|IAA degradation	IAA degraders cancel the IAA that other members produce; a real antagonism inside a consortium
+O	O6	cytokinin	ipt	function	2.0	-	K00791	adenylate isopentenyltransferase|trans-zeatin synthase	Free cytokinin production; tzs on a Ti-like plasmid is a pathogenicity signal, see M11
+O	O6	gibberellin	cyp114	biosynthesis	1.0	-	-	cytochrome P450 CYP112|CYP114|CYP117	

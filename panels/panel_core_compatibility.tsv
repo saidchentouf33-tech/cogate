@@ -17,14 +17,14 @@
 #
 # Columns
 # layer          C = core compatibility
-# group_id       C1 offensive, C2 cognate immunity, C3 general resistance,
+# group_id       C1 antagonism, C2 cognate immunity, C3 general resistance,
 #                C4 signalling, C5 signal interference, C6 exploitation,
 #                C7 admissibility gate, C8 identity and assembly quality
 # gene           canonical symbol, matched case-insensitively
 # aliases        other symbols, comma-separated
 # ec, ko         EC number and KEGG orthology id where one applies
 # product_regex  case-insensitive regex on the product description
-# role           offensive | immunity | resistance | signalling | quenching |
+# role           antagonism | immunity | resistance | signalling | quenching |
 #                exploitation | gate | qc
 # weight         1 supporting, 2 informative, 3 diagnostic
 # system_class   antagonism class token; antagonistic and immunity rows share a token

@@ -4,8 +4,8 @@ title: "CoGate: compatibility gating for genome-guided design of bacterial conso
 abstract: >-
   CoGate selects bacterial consortia from annotated genomes by asking first
   whether the members can tolerate one another. A mandatory compatibility layer
-  evaluates every ordered pair of strains for offensive systems met by cognate
-  immunity, and excludes combinations containing an unprotected pair. Only
+  evaluates every ordered pair of strains for antagonistic traits met by a
+  cognate immunity determinant, and excludes combinations containing an unprotected pair. Only
   survivors are ranked, on a second, user-supplied panel of the genes the
   application cares about.
 type: software
@@ -13,7 +13,12 @@ authors:
   - family-names: Chentouf
     given-names: Said
     affiliation: "Mohammed VI Polytechnic University"
-repository-code: "https://github.com/saidchentouf33-tech/cogate"
+repository-code: "https://github.com/saidchentouf33-tech/consortium-design-screening"
+# After the first Zenodo release, uncomment and fill in the concept DOI:
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+#     description: "Concept DOI - always resolves to the latest version"
 license: MIT
 version: "0.1.0"
 keywords:

@@ -3,7 +3,10 @@ __pycache__/
 .ipynb_checkpoints/
 results/
 proteins/
-data/
+# Keep users' own genomes and results out of the repository, but ship the
+# published benchmark tables, which come only from public genomes.
+data/*
+!data/benchmark_results/
 *.faa
 *.fna
 *.gbff

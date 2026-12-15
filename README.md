@@ -172,6 +172,28 @@ work. Step 3 additionally needs Bakta's `.faa` protein files.
 | `12_immunity_crosscheck.tsv` | sequence-level protection, per producer × target × class |
 | `13_protection_override.tsv` | protections to feed back into the gate |
 
+## Data
+
+Everything needed to reproduce the published results is in this repository, and
+free to download and reuse under the MIT licence.
+
+| What | Where |
+|---|---|
+| Compatibility panel, 74 rows | `panels/panel_core_compatibility.tsv` |
+| Objective panel (phosphate / PGPR), 166 rows | `panels/panel_objective_phosphate_pgpr.tsv` |
+| Ten-genome benchmark: accessions and fetch script | `examples/benchmark_set.md`, `examples/fetch_benchmark_genomes.sh` |
+| Benchmark results, all twelve output tables | `data/benchmark_results/` |
+
+The panels are plain tab-separated files. Open them in a spreadsheet, edit a
+weight, add a row for a system your organisms use, and pass the file back with
+`--panel` or `--objective`. Nothing is compiled in.
+
+`data/benchmark_results/` holds the output of a full run over ten complete
+public genomes, so the numbers in the paper can be checked, and a change to a
+panel tested, without repeating the annotation step. Its own README lists every
+table and what it contains. No unpublished strain appears anywhere in this
+repository.
+
 ## Use it for your own field
 
 Group 1 never changes — the genes bacteria use on each other are the same in a
@@ -208,6 +230,15 @@ Gene content is not expression: a complete cluster may be silent, and an
 immunity gene that is present may be insufficient at the concentration a
 partner achieves. **Every verdict is a hypothesis with an experiment attached.**
 The output is a prioritised experimental programme, not a substitute for one.
+
+## Archived release
+
+Each tagged release is archived on Zenodo with a DOI, so a version can be cited
+and downloaded independently of GitHub.
+
+<!-- After the first Zenodo release, paste the badge here:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+-->
 
 ## Citation
 

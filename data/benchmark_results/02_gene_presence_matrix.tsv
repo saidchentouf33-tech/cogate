@@ -1,0 +1,241 @@
+layer	group_id	group	submodule	gene	role	weight	system_class	counters	Avinelandii_DJ_n	Bamyloliquefaciens_DSM7_n	Bcereus_ATCC14579_n	Bsubtilis_168_n	Bvelezensis_FZB42_n	Pfluorescens_SBW25_n	Ppolymyxa_E681_n	Pprotegens_CHA0_n	Pprotegens_Pf5_n	Pputida_KT2440_n	Avinelandii_DJ_evidence	Bamyloliquefaciens_DSM7_evidence	Bcereus_ATCC14579_evidence	Bsubtilis_168_evidence	Bvelezensis_FZB42_evidence	Pfluorescens_SBW25_evidence	Ppolymyxa_E681_evidence	Pprotegens_CHA0_evidence	Pprotegens_Pf5_evidence	Pputida_KT2440_evidence	n_strains	pattern	notes
+C	C1	Offensive_systems	lipopeptide	srfAA	offensive	3.0	lipopeptide_surfactin	-	0	4	2	4	4	0	1	2	2	1	-	symbol	symbol	symbol	symbol	-	symbol	product	product	symbol	8	0111101111	Surfactin lyses competing membranes and drives swarming; one of the commonest Bacillus weapons
+C	C1	Offensive_systems	lipopeptide	fenA	offensive	3.0	lipopeptide_fengycin	-	0	1	1	4	1	1	0	0	0	0	-	product	symbol	symbol	product	symbol	-	-	-	-	5	0111110000	Strongly antifungal, also active against some bacteria
+C	C1	Offensive_systems	lipopeptide	ituA	offensive	3.0	lipopeptide_iturin	-	0	1	0	0	0	0	0	0	0	0	-	symbol	-	-	-	-	-	-	-	-	1	0100000000	
+C	C1	Offensive_systems	bacteriocin_lanthipeptide	spaS	offensive	3.0	lanthipeptide_subtilin	-	0	0	0	0	0	0	1	0	0	0	-	-	-	-	-	-	product	-	-	-	1	0000001000	Lanthipeptides act at nanomolar range; immunity is operon-encoded and near-essential for a partner
+C	C1	Offensive_systems	bacteriocin_lanthipeptide	nisA	offensive	3.0	lanthipeptide_nisin	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C1	Offensive_systems	bacteriocin_sactipeptide	sboA	offensive	3.0	sactipeptide_subtilosin	-	0	0	0	7	0	0	0	0	0	0	-	-	-	symbol	-	-	-	-	-	-	1	0001000000	
+C	C1	Offensive_systems	bacteriocin_glycocin	sunA	offensive	2.0	glycocin_sublancin	-	0	0	0	3	0	0	0	0	0	0	-	-	-	symbol	-	-	-	-	-	-	1	0001000000	
+C	C1	Offensive_systems	bacteriocin_classII	plnA	offensive	2.0	classII_plantaricin	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C1	Offensive_systems	bacteriocin_classII	pedA	offensive	2.0	classII_pediocin	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C1	Offensive_systems	bacteriocin_classII	lcnA	offensive	1.0	classII_lactococcin	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C1	Offensive_systems	bacteriocin_colicin	cea	offensive	3.0	colicin	-	0	0	0	0	0	1	0	0	0	0	-	-	-	-	-	product	-	-	-	-	1	0000010000	Colicins kill related Gram-negatives; immunity is plasmid-encoded and strain-specific
+C	C1	Offensive_systems	bacteriocin_microcin	mcjA	offensive	2.0	microcin	-	0	0	0	0	0	1	1	0	0	5	-	-	-	-	-	product	product	-	-	product	3	0000011001	
+C	C1	Offensive_systems	tailocin	rpcA	offensive	2.0	tailocin	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	Contractile tailocins kill close relatives and leave no immunity in the target unless it is a sibling
+C	C1	Offensive_systems	antibiotic_polyketide	phlD	offensive	3.0	antibiotic_dapg	-	0	0	0	0	0	0	0	5	5	0	-	-	-	-	-	-	-	symbol	symbol	-	2	0000000110	DAPG inhibits fungi and many bacteria, including other inoculant members
+C	C1	Offensive_systems	antibiotic_polyketide	pltA	offensive	2.0	antibiotic_pyoluteorin	-	0	0	0	0	0	0	0	3	3	0	-	-	-	-	-	-	-	symbol	symbol	-	2	0000000110	
+C	C1	Offensive_systems	antibiotic_phenazine	phzA	offensive	2.0	antibiotic_phenazine	-	1	1	1	0	1	1	0	2	2	0	product	product	product	-	product	product	-	product	product	-	7	1110110110	Redox-active; toxicity depends on the target's oxidative defences as much as on efflux
+C	C1	Offensive_systems	antibiotic_pyrrolnitrin	prnA	offensive	2.0	antibiotic_pyrrolnitrin	-	0	0	0	0	0	0	0	4	4	0	-	-	-	-	-	-	-	symbol	symbol	-	2	0000000110	
+C	C1	Offensive_systems	antibiotic_dipeptide	bacA	offensive	2.0	antibiotic_bacilysin	-	0	6	0	6	6	0	1	0	0	0	-	symbol	-	symbol	symbol	-	symbol	-	-	-	4	0101101000	
+C	C1	Offensive_systems	antibiotic_polyketide	dfnA	offensive	2.0	antibiotic_difficidin	-	0	2	0	0	0	0	0	0	0	0	-	product	-	-	-	-	-	-	-	-	1	0100000000	
+C	C1	Offensive_systems	volatile_toxin	hcnA	offensive	3.0	volatile_hcn	-	0	0	0	0	0	0	0	3	3	0	-	-	-	-	-	-	-	symbol	symbol	-	2	0000000110	HCN is a diffusible respiratory poison: it reaches partners with no contact and no uptake step
+C	C1	Offensive_systems	secretion_T6SS	tssB	offensive	3.0	t6ss	-	20	0	0	0	0	16	0	10	10	28	symbol	-	-	-	-	symbol	-	symbol	symbol	symbol	5	1000010111	A complete T6SS kills neighbouring Gram-negatives on contact unless they carry the cognate immunity protein
+C	C1	Offensive_systems	secretion_T6SS	vgrG	offensive	2.0	t6ss	-	3	0	1	0	0	5	4	4	4	7	symbol	-	symbol	-	-	ko	symbol	symbol	symbol	symbol	7	1010011111	
+C	C1	Offensive_systems	contact_CDI	cdiA	offensive	3.0	cdi	-	0	0	0	0	0	1	0	0	0	0	-	-	-	-	-	symbol	-	-	-	-	1	0000010000	
+C	C2	Cognate_immunity	lanthipeptide_immunity	spaI	immunity	3.0	lanthipeptide_subtilin	lanthipeptide_subtilin	0	1	0	2	1	0	0	0	0	0	-	symbol	-	product	symbol	-	-	-	-	-	3	0101100000	Operon-encoded immunity; its absence in a partner is the clearest prediction of inhibition in this panel
+C	C2	Cognate_immunity	lanthipeptide_immunity	nisI	immunity	3.0	lanthipeptide_nisin	lanthipeptide_nisin	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C2	Cognate_immunity	sactipeptide_immunity	albF	immunity	2.0	sactipeptide_subtilosin	sactipeptide_subtilosin	0	0	0	3	1	0	0	0	0	0	-	-	-	symbol	symbol	-	-	-	-	-	2	0001100000	Immunity assignment less firmly established than for lanthipeptides
+C	C2	Cognate_immunity	glycocin_immunity	sunI	immunity	2.0	glycocin_sublancin	glycocin_sublancin	0	0	0	1	0	0	0	0	0	0	-	-	-	symbol	-	-	-	-	-	-	1	0001000000	
+C	C2	Cognate_immunity	classII_immunity	plnI	immunity	2.0	classII_plantaricin	classII_plantaricin	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C2	Cognate_immunity	classII_immunity	pedB	immunity	2.0	classII_pediocin	classII_pediocin	0	0	0	0	0	0	1	0	0	0	-	-	-	-	-	-	symbol	-	-	-	1	0000001000	
+C	C2	Cognate_immunity	classII_immunity	lciA	immunity	1.0	classII_lactococcin	classII_lactococcin	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C2	Cognate_immunity	colicin_immunity	cei	immunity	3.0	colicin	colicin	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C2	Cognate_immunity	microcin_immunity	mcjD	immunity	2.0	microcin	microcin	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C2	Cognate_immunity	T6SS_immunity	tsi	immunity	3.0	t6ss	t6ss	540	481	1476	42	424	1558	667	1298	1312	1049	product	product	product	product	product	product	product	product	product	product	10	1111111111	Effector-immunity pairs are specific: a partner with a T6SS of its own is not thereby protected
+C	C2	Cognate_immunity	CDI_immunity	cdiI	immunity	3.0	cdi	cdi	1	0	0	0	1	0	0	0	0	0	symbol	-	-	-	symbol	-	-	-	-	-	2	1000100000	
+C	C2	Cognate_immunity	lipopeptide_selfresistance	swrC	immunity	2.0	lipopeptide_surfactin	lipopeptide_surfactin	0	0	1	1	0	0	0	0	0	0	-	-	product	symbol	-	-	-	-	-	-	2	0011000000	Self-protection is by efflux rather than a dedicated immunity protein
+C	C2	Cognate_immunity	lipopeptide_selfresistance	yvcR	immunity	2.0	lipopeptide_fengycin	lipopeptide_fengycin,lipopeptide_iturin,lanthipeptide_subtilin	0	0	0	4	0	0	0	0	0	0	-	-	-	symbol	-	-	-	-	-	-	1	0001000000	Broad peptide-detoxification module; partial protection against several peptide classes
+C	C2	Cognate_immunity	antibiotic_selfresistance	phlE	immunity	2.0	antibiotic_dapg	antibiotic_dapg	0	0	0	0	0	0	0	1	1	0	-	-	-	-	-	-	-	symbol	symbol	-	2	0000000110	
+C	C2	Cognate_immunity	antibiotic_selfresistance	pltI	immunity	1.0	antibiotic_pyoluteorin	antibiotic_pyoluteorin	0	0	0	0	0	0	0	2	2	0	-	-	-	-	-	-	-	symbol	symbol	-	2	0000000110	
+C	C2	Cognate_immunity	antibiotic_selfresistance	bacG	immunity	2.0	antibiotic_bacilysin	antibiotic_bacilysin	0	0	0	1	0	0	0	0	0	0	-	-	-	symbol	-	-	-	-	-	-	1	0001000000	
+C	C2	Cognate_immunity	phenazine_tolerance	mexG	immunity	2.0	antibiotic_phenazine	antibiotic_phenazine	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C2	Cognate_immunity	cyanide_tolerance	cioA	immunity	3.0	volatile_hcn	volatile_hcn	8	1	8	1	1	11	1	11	11	9	ec	ec	ec	ec	ec	ec	ec	ec	ec	ec	10	1111111111	The cyanide-insensitive oxidase is what lets a partner respire beside an HCN producer
+C	C3	General_resistance	efflux_RND	acrB	resistance	2.0	-	antibiotic_dapg,antibiotic_pyoluteorin,antibiotic_phenazine	30	5	4	11	5	21	7	18	18	44	symbol	product	symbol	product	product	symbol	symbol	symbol	symbol	symbol	10	1111111111	Efflux-mediated tolerance is documented for these small-molecule antibiotics; it is not evidence of protection against peptides or contact-delivered effectors
+C	C3	General_resistance	efflux_MFS	emrB	resistance	1.0	-	antibiotic_dapg,antibiotic_phenazine	8	0	1	4	0	0	5	2	2	20	symbol	-	symbol	symbol	-	-	symbol	symbol	symbol	symbol	7	1011001111	
+C	C3	General_resistance	efflux_ABC	macB	resistance	2.0	-	lipopeptide_surfactin,lipopeptide_fengycin,lipopeptide_iturin	0	2	1	0	2	3	0	3	3	0	-	symbol	product	-	symbol	symbol	-	symbol	symbol	-	6	0110110110	BceAB-type peptide-detoxification modules confer partial protection against lipopeptides; they are not evidence of protection against lanthipeptides or contact systems
+C	C3	General_resistance	oxidative_defence	katA	resistance	1.0	-	antibiotic_phenazine	10	10	11	10	10	11	6	12	13	10	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection
+C	C3	General_resistance	enzymatic_inactivation	bla	resistance	1.0	-	-	10	8	28	2	11	10	9	6	6	8	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Reported for the record and for the admissibility gate rather than for consortium compatibility
+C	C3	General_resistance	target_modification	ermB	resistance	1.0	-	-	209	235	382	195	221	352	364	339	344	320	product	product	product	product	product	symbol	product	product	product	product	10	1111111111	Acquired resistance is an admissibility concern; see C7
+C	C4	Signalling	AHL_quorum_sensing	luxI	signalling	2.0	ahl_qs	-	1	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	Many weapons and traits are quorum-regulated, so signalling genes decide whether they are expressed at all
+C	C4	Signalling	AHL_quorum_sensing	luxR	signalling	1.0	ahl_qs	-	0	0	0	0	1	3	1	9	8	3	-	-	-	-	symbol	symbol	product	symbol	symbol	product	6	0000111111	Orphan LuxR receivers let a strain eavesdrop on a partner's signals
+C	C4	Signalling	peptide_quorum_sensing	agrA	signalling	1.0	peptide_qs	-	0	0	1	0	0	0	2	0	0	0	-	-	symbol	-	-	-	symbol	-	-	-	2	0010001000	
+C	C4	Signalling	peptide_quorum_sensing	comQ	signalling	1.0	peptide_qs	-	1	1	9	4	2	0	7	0	0	3	symbol	symbol	symbol	symbol	symbol	-	symbol	-	-	symbol	7	1111101001	Governs surfactin and competence in Bacillus; cross-talk between members can be constructive or disruptive
+C	C4	Signalling	AI2_signalling	luxS	signalling	1.0	ai2_qs	-	0	1	2	1	1	0	1	0	0	0	-	symbol	symbol	symbol	symbol	-	symbol	-	-	-	5	0111101000	Interspecies signal, so a shared language between otherwise unrelated members
+C	C4	Signalling	diffusible_factor	rpfF	signalling	1.0	dsf_qs	-	2	0	0	0	0	0	0	1	1	1	symbol	-	-	-	-	-	-	symbol	symbol	symbol	4	1000000111	
+C	C5	Signal_interference	quorum_quenching_lactonase	aiiA	quenching	3.0	-	ahl_qs	5	1	5	3	1	11	5	4	4	5	ec	product	symbol	product	product	product	symbol	product	product	product	10	1111111111	A quencher silences a partner's quorum-regulated traits without inhibiting its growth: an incompatibility that a co-culture growth curve will not show
+C	C5	Signal_interference	quorum_quenching_acylase	pvdQ	quenching	2.0	-	ahl_qs	2	0	1	0	0	2	0	3	3	3	symbol	-	symbol	-	-	symbol	-	symbol	symbol	symbol	6	1010010111	
+C	C5	Signal_interference	quorum_quenching_oxidoreductase	bpiB	quenching	1.0	-	ahl_qs	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	-	25	0	0	0	0	4	0	5	5	23	symbol	-	-	-	-	symbol	-	symbol	symbol	symbol	5	1000010111	A receptor without a matching biosynthesis cluster marks a cheater that consumes a partner's siderophores; the pipeline compares this against the objective panel's biosynthesis rows
+C	C6	Exploitation	public_good_consumption		exploitation	1.0	-	-	0	2	2	0	2	0	0	0	0	0	-	product	product	-	product	-	-	-	-	-	3	0110100000	Degrading a partner's secreted enzymes is interference without inhibition
+C	C6	Exploitation	nutrient_competition		exploitation	1.0	-	-	0	0	0	0	0	1	0	0	0	0	-	-	-	-	-	product	-	-	-	-	1	0000010000	Catabolic overlap is computed from the objective panel's catabolism rows, not scored here
+C	C7	Admissibility_gate	enterotoxin	nheA	gate	3.0	-	-	0	0	3	0	0	0	0	0	0	0	-	-	symbol	-	-	-	-	-	-	-	1	0010000000	Mandatory gate: a strain carrying these cannot become a product whatever it does for the plant
+C	C7	Admissibility_gate	enterotoxin	hblA	gate	3.0	-	-	0	0	4	0	0	0	0	0	0	0	-	-	symbol	-	-	-	-	-	-	-	1	0010000000	
+C	C7	Admissibility_gate	enterotoxin	cytK	gate	3.0	-	-	0	0	1	0	0	0	0	0	0	0	-	-	symbol	-	-	-	-	-	-	-	1	0010000000	
+C	C7	Admissibility_gate	emetic_toxin	cesA	gate	3.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+C	C7	Admissibility_gate	toxin_regulator	plcR	gate	2.0	-	-	0	0	2	0	0	0	0	0	0	0	-	-	symbol	-	-	-	-	-	-	-	1	0010000000	Switches the toxin genes on; report with them
+C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	-	0	0	0	0	0	11	0	0	0	1	-	-	-	-	-	symbol	-	-	-	product	2	0000010001	A plant-pathogen injectisome disqualifies the strain; distinguish it from the homologous flagellar export apparatus before acting
+C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	-	0	1	2	3	1	1	8	3	3	0	-	ec	product	symbol	ec	ec	symbol	symbol	symbol	-	8	0111111110	Soft-rot enzymes
+C	C7	Admissibility_gate	phytotoxin	txtA	gate	3.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	Common scab toxin; disqualifying for any potato-directed product
+C	C7	Admissibility_gate	phytotoxin	cmaA	gate	3.0	-	-	0	0	0	0	0	0	0	0	0	1	-	-	-	-	-	-	-	-	-	product	1	0000000001	Coronatine and syringomycin clusters. The bare symbol cfa is not used: cyclopropane fatty acid synthase carries the same symbol in most bacteria and is not a virulence determinant
+C	C7	Admissibility_gate	gall_formation	virB4	gate	2.0	-	-	3	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	Read with the objective panel's auxin and cytokinin rows: that combination on a plasmid is the crown-gall signature
+C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	-	7	3	6	1	3	8	2	15	15	7	symbol	symbol	product	product	symbol	product	product	symbol	symbol	product	10	1111111111	
+C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	-	150	13	33	9	12	52	57	11	16	96	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
+C	C8	Identity_and_quality	taxonomy		qc	3.0	-	-	6	10	13	10	10	5	12	5	5	7	product	product	product	product	product	product	product	product	product	product	10	1111111111	Species assignment must be settled before any dossier; confirm with a dedicated taxonomy tool and deposit the strain
+C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	-	7	6	6	6	6	6	9	6	6	6	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Multi-locus backup for the taxonomy call
+C	C8	Identity_and_quality	assembly		qc	3.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	A contaminated assembly invalidates every row in every panel
+O	O1	P_solubilization_inorganic	PQQ_glucose_dehydrogenase	gcd	function	3.0	-	-	1	0	0	0	0	1	0	1	1	2	symbol	-	-	-	-	product	-	product	product	symbol	5	1000010111	Main route to gluconic acid; the single strongest predictor of Ca-P solubilisation in calcareous soil The alias gdh is deliberately excluded: Bakta annotates the NAD-dependent glucose 1-dehydrogenase (EC 1.1.1.47) as gdh, which is a different, cytoplasmic enzyme that does not acidify the rhizosphere.
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqA	cofactor	2.0	-	-	1	0	0	0	0	2	0	3	3	0	ko	-	-	-	-	symbol	-	symbol	symbol	-	4	1000010110	PQQ cofactor is required for gcd activity; a gcd without pqq operon is often inactive
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqB	cofactor	2.0	-	-	2	0	0	0	0	2	0	3	3	2	symbol	-	-	-	-	symbol	-	symbol	symbol	symbol	5	1000010111	
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqC	cofactor	3.0	-	-	1	0	0	0	0	2	0	2	2	3	symbol	-	-	-	-	symbol	-	symbol	symbol	symbol	5	1000010111	pqqC is the P-solubilisation marker quantified in the Moroccan niche-conserved consortium studies; report its copy number
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqD	cofactor	2.0	-	-	2	0	0	0	0	1	1	1	1	2	symbol	-	-	-	-	symbol	symbol	symbol	symbol	symbol	6	1000011111	
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqE	cofactor	2.0	-	-	1	0	0	0	0	3	0	3	3	2	symbol	-	-	-	-	symbol	-	symbol	symbol	symbol	5	1000010111	
+O	O1	P_solubilization_inorganic	PQQ_biosynthesis	pqqF	cofactor	1.0	-	-	4	0	1	0	0	1	1	2	2	6	symbol	-	symbol	-	-	symbol	symbol	symbol	symbol	symbol	7	1010011111	The partial EC 3.4.24.- is not used for matching: Bakta assigns it to whole enzyme families, so it matches unrelated hydrolases.
+O	O1	P_solubilization_inorganic	gluconate_pathway	gad	function	2.0	-	-	5	2	2	1	2	9	4	6	6	7	ec	product	product	product	product	ec	product	ec	ec	ec	10	1111111111	2-ketogluconate is a stronger Ca-P chelator than gluconate
+O	O1	P_solubilization_inorganic	gluconate_pathway	kguD	function	2.0	-	-	0	0	0	1	0	0	0	0	0	1	-	-	-	ec	-	-	-	-	-	product	2	0001000001	
+O	O1	P_solubilization_inorganic	gluconate_pathway	kguK	function	1.0	-	-	3	2	3	3	3	3	3	4	4	2	symbol	symbol	symbol	symbol	symbol	product	symbol	ec	ec	symbol	10	1111111111	
+O	O1	P_solubilization_inorganic	gluconate_pathway	kguE	function	1.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+O	O1	P_solubilization_inorganic	gluconate_pathway	gntT	transport	1.0	-	-	4	0	4	2	1	4	3	4	4	4	symbol	-	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	9	1011111111	Re-uptake of gluconate; high re-uptake can cancel out net acidification
+O	O1	P_solubilization_inorganic	organic_acid_citrate	gltA	function	2.0	-	-	3	3	2	3	3	2	1	2	2	2	symbol	ec	ec	ec	ec	symbol	ec	symbol	symbol	symbol	10	1111111111	Citrate is the strongest Ca-chelating organic acid; central to Ca-P dissolution
+O	O1	P_solubilization_inorganic	organic_acid_citrate	acnA	function	1.0	-	-	2	2	1	2	2	2	1	2	2	2	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Low aconitase flux favours citrate accumulation and excretion
+O	O1	P_solubilization_inorganic	organic_acid_citrate	citT	transport	2.0	-	-	5	0	4	3	1	2	1	7	7	3	symbol	-	symbol	symbol	symbol	symbol	product	symbol	symbol	symbol	9	1011111111	Citrate efflux/uptake; efflux is the trait that matters in the rhizosphere
+O	O1	P_solubilization_inorganic	organic_acid_oxalate	oxc	function	2.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	Oxalate forms insoluble Ca-oxalate and liberates P from apatite
+O	O1	P_solubilization_inorganic	organic_acid_oxalate	frc	function	1.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+O	O1	P_solubilization_inorganic	organic_acid_oxalate	oxdD	function	1.0	-	-	0	2	2	2	2	0	1	0	0	0	-	ec	symbol	symbol	ec	-	symbol	-	-	-	5	0111101000	
+O	O1	P_solubilization_inorganic	organic_acid_malate	mdh	function	1.0	-	-	4	2	5	3	4	3	8	3	3	5	product	symbol	symbol	symbol	symbol	product	symbol	product	product	symbol	10	1111111111	
+O	O1	P_solubilization_inorganic	organic_acid_malate	maeB	function	1.0	-	-	0	1	0	1	1	0	1	0	0	0	-	symbol	-	symbol	symbol	-	product	-	-	-	4	0101101000	
+O	O1	P_solubilization_inorganic	organic_acid_malate	ppc	function	1.0	-	-	2	1	0	0	1	1	1	1	1	1	symbol	product	-	-	product	symbol	symbol	symbol	symbol	symbol	8	1100111111	Anaplerotic CO2 fixation feeding organic acid output
+O	O1	P_solubilization_inorganic	organic_acid_other	ldh	function	1.0	-	-	9	1	6	1	1	1	2	0	0	8	symbol	symbol	symbol	symbol	symbol	product	ec	-	-	symbol	8	1111111001	
+O	O1	P_solubilization_inorganic	organic_acid_other	ackA	function	1.0	-	-	3	1	1	1	1	0	1	0	0	0	symbol	symbol	symbol	symbol	symbol	-	symbol	-	-	-	6	1111101000	
+O	O1	P_solubilization_inorganic	organic_acid_other	pta	function	1.0	-	-	3	2	1	1	2	1	0	1	1	1	symbol	symbol	symbol	symbol	symbol	symbol	-	symbol	symbol	symbol	9	1111110111	
+O	O1	P_solubilization_inorganic	organic_acid_other	fumC	function	1.0	-	-	2	1	2	1	1	3	1	4	4	3	symbol	symbol	symbol	symbol	symbol	ec	symbol	symbol	symbol	symbol	10	1111111111	
+O	O1	P_solubilization_inorganic	organic_acid_other	ttdA	function	1.0	-	-	3	0	0	0	0	1	0	1	1	1	symbol	-	-	-	-	symbol	-	symbol	symbol	symbol	5	1000010111	
+O	O1	P_solubilization_inorganic	proton_and_CO2	can	function	2.0	-	-	2	4	4	4	4	3	2	4	4	3	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Drives the CO2/HCO3- equilibrium at the cell surface; relevant at pH 8-9 where Ca-P dominates
+O	O1	P_solubilization_inorganic	proton_and_CO2	atpB	transport	1.0	-	-	15	9	8	9	9	11	8	11	11	10	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Proton extrusion contributes to local acidification
+O	O1	P_solubilization_inorganic	siderophore_mediated		function	1.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	Siderophores liberate P from Fe-P; see M5, which is where these genes are listed
+O	O2	P_mineralization_organic	alkaline_phosphatase	phoD	function	3.0	-	-	14	11	9	9	11	10	13	15	17	14	symbol	product	product	symbol	product	product	product	product	product	product	10	1111111111	phoD is the P-mineralisation marker quantified alongside pqqC in the local literature EC 3.1.3.1 and the bare word phosphodiesterase are excluded: that EC is shared with phoA and phoX, and most phosphodiesterase hits are c-di-GMP signalling enzymes.
+O	O2	P_mineralization_organic	alkaline_phosphatase	phoA	function	2.0	-	-	3	3	2	3	3	1	6	2	2	0	symbol	ec	symbol	symbol	ec	product	symbol	product	product	-	9	1111111110	Active at the pH of a calcareous soil, unlike acid phosphatases
+O	O2	P_mineralization_organic	alkaline_phosphatase	phoX	function	3.0	-	-	1	0	0	0	0	0	0	0	0	1	symbol	-	-	-	-	-	-	-	-	symbol	2	1000000001	Ca-dependent; often the dominant alkaline phosphatase in high-Ca soils EC excluded for the same reason as phoD.
+O	O2	P_mineralization_organic	acid_phosphatase	phoN	function	2.0	-	-	2	0	3	0	0	2	2	4	4	3	ec	-	product	-	-	product	product	ec	ec	product	7	1010011111	
+O	O2	P_mineralization_organic	acid_phosphatase	appA	function	3.0	-	-	3	2	1	2	2	1	1	2	2	1	symbol	symbol	product	symbol	symbol	product	product	product	product	product	10	1111111111	Phytate is the largest organic P pool in agricultural soils; phytase is the trait that unlocks it The bare symbol appA is not matched: in Bacillus it also denotes an oligopeptide-binding protein.
+O	O2	P_mineralization_organic	phytase	phyC	function	3.0	-	-	0	1	0	1	1	0	0	1	1	0	-	symbol	-	ec	symbol	-	-	symbol	symbol	-	5	0101100110	Beta-propeller phytases are Ca-dependent and alkaline-active; the right phytase class for your soil
+O	O2	P_mineralization_organic	phosphodiesterase	glpQ	function	2.0	-	-	2	3	5	3	4	2	3	2	3	1	symbol	ec	symbol	symbol	ec	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O2	P_mineralization_organic	phosphodiesterase	pldA	function	1.0	-	-	1	1	1	0	0	4	1	7	7	1	product	product	product	-	-	product	product	product	product	product	8	1110011111	
+O	O2	P_mineralization_organic	nucleotidase	ushA	function	1.0	-	-	3	5	8	4	5	5	6	6	6	6	symbol	ec	symbol	ec	ec	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O2	P_mineralization_organic	phosphonate	phnJ	function	2.0	-	-	0	0	0	0	0	6	0	0	0	0	-	-	-	-	-	symbol	-	-	-	-	1	0000010000	C-P lyase pathway; access to phosphonate P that no other member may reach
+O	O2	P_mineralization_organic	phosphonate	phnX	function	1.0	-	-	2	0	6	0	0	8	4	7	7	7	symbol	-	symbol	-	-	symbol	symbol	symbol	symbol	symbol	7	1010011111	
+O	O2	P_mineralization_organic	Pi_transport	pstS	transport	2.0	-	-	4	5	9	5	4	9	9	3	4	10	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	High-affinity Pi uptake; a strain with only pstS and no release genes is a P competitor, not a supplier
+O	O2	P_mineralization_organic	Pi_transport	pitA	transport	1.0	-	-	2	1	1	1	1	2	1	0	0	2	symbol	ko	symbol	ko	ko	symbol	symbol	-	-	symbol	8	1111111001	
+O	O2	P_mineralization_organic	Pi_regulation	phoB	regulator	2.0	-	-	1	0	1	2	0	2	0	3	3	1	symbol	-	symbol	symbol	-	symbol	-	symbol	symbol	symbol	7	1011010111	PhoBR controls whether the solubilisation genes are expressed at all under the P level you apply
+O	O2	P_mineralization_organic	Pi_regulation	phoR	sensor	2.0	-	-	6	11	16	33	15	16	29	19	19	11	symbol	ec	symbol	symbol	ec	symbol	ec	symbol	symbol	symbol	10	1111111111	
+O	O2	P_mineralization_organic	Pi_regulation	phoU	regulator	1.0	-	-	1	0	1	0	0	2	1	2	2	1	symbol	-	symbol	-	-	symbol	symbol	symbol	symbol	symbol	7	1010011111	
+O	O2	P_mineralization_organic	polyphosphate	ppk	function	2.0	-	-	3	1	2	0	1	2	3	2	2	2	symbol	product	symbol	-	product	symbol	symbol	symbol	symbol	symbol	9	1110111111	Polyphosphate storage and hydrolysis; relevant if you ever test polyphosphate instead of rock P
+O	O2	P_mineralization_organic	polyphosphate	ppx	function	1.0	-	-	1	0	1	0	0	1	1	1	1	1	symbol	-	symbol	-	-	symbol	product	symbol	symbol	symbol	7	1010011111	
+O	O3	N_fixation	nitrogenase_core	nifH	function	3.0	-	-	9	0	0	0	0	0	1	0	0	0	symbol	-	-	-	-	-	product	-	-	-	2	1000001000	The diagnostic diazotrophy marker; absence of nifH rules out N fixation whatever else is present
+O	O3	N_fixation	nitrogenase_core	nifD	function	3.0	-	-	10	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	
+O	O3	N_fixation	nitrogenase_core	nifK	function	3.0	-	-	9	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	
+O	O3	N_fixation	nitrogenase_maturation	nifE	cofactor	2.0	-	-	2	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	nifEN are required to build FeMo-co; nifHDK without nifEN is usually non-functional
+O	O3	N_fixation	nitrogenase_maturation	nifN	cofactor	2.0	-	-	2	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	
+O	O3	N_fixation	nitrogenase_maturation	nifB	cofactor	2.0	-	-	2	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	
+O	O3	N_fixation	nitrogenase_maturation	nifV	cofactor	1.0	-	-	1	1	1	1	1	0	0	0	0	0	symbol	ko	ko	ko	ko	-	-	-	-	-	5	1111100000	
+O	O3	N_fixation	nitrogenase_maturation	nifQ	cofactor	1.0	-	-	1	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	Molybdenum processing
+O	O3	N_fixation	nitrogenase_maturation	nifS	cofactor	1.0	-	-	10	5	5	4	5	4	5	4	4	4	symbol	ec	symbol	symbol	ec	ec	symbol	ec	ec	symbol	10	1111111111	
+O	O3	N_fixation	nitrogenase_maturation	nifM	cofactor	1.0	-	-	6	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	
+O	O3	N_fixation	nitrogenase_electron	fixA	function	1.0	-	-	13	1	1	1	1	2	0	2	2	6	symbol	ko	ko	ko	ko	symbol	-	symbol	symbol	symbol	9	1111110111	
+O	O3	N_fixation	nitrogenase_electron	rnfC	function	1.0	-	-	5	0	0	0	0	0	0	0	0	3	symbol	-	-	-	-	-	-	-	-	symbol	2	1000000001	
+O	O3	N_fixation	alternative_nitrogenase	anfG	function	2.0	-	-	4	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	Mo-independent nitrogenases matter in soils where Mo is limiting
+O	O3	N_fixation	regulation	nifA	regulator	2.0	-	-	2	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	Fixed or fertiliser N represses nifA; test your consortium under the N level you will actually apply
+O	O3	N_fixation	regulation	nifL	regulator	2.0	-	-	7	0	0	0	0	4	0	5	5	2	symbol	-	-	-	-	ko	-	ko	ko	ko	5	1000010111	
+O	O3	N_fixation	regulation	glnB	regulator	1.0	-	-	1	0	0	1	0	1	1	1	1	1	symbol	-	-	symbol	-	symbol	product	symbol	symbol	symbol	7	1001011111	
+O	O3	N_fixation	Mo_transport	modA	transport	2.0	-	-	9	2	2	2	2	3	4	3	3	3	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Molybdate availability limits nitrogenase; in alkaline soils Mo is relatively available, unlike Fe
+O	O3	N_assimilation	ammonium	amtB	transport	1.0	-	-	1	1	1	1	1	3	1	2	2	2	symbol	ko	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O3	N_assimilation	GS_GOGAT	glnA	function	1.0	-	-	6	1	1	1	1	9	2	9	9	10	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O3	N_assimilation	GS_GOGAT	gltB	function	1.0	-	-	3	7	2	6	8	7	2	4	4	6	symbol	symbol	product	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O3	N_assimilation	nitrate	narG	function	1.0	-	-	2	5	5	7	6	2	5	2	1	3	symbol	symbol	symbol	symbol	symbol	product	symbol	symbol	product	product	10	1111111111	
+O	O3	N_assimilation	nitrite	nirB	function	1.0	-	-	4	0	2	1	1	0	4	1	0	7	symbol	-	symbol	product	product	-	symbol	product	-	symbol	7	1011101101	
+O	O3	N_loss	denitrification	nirK	negative	2.0	-	-	0	0	0	0	0	0	0	1	1	0	-	-	-	-	-	-	-	symbol	symbol	-	2	0000000110	Denitrification loses applied N as gas; a strong denitrifier is a liability in an N-focused inoculant
+O	O3	N_loss	denitrification	norB	negative	2.0	-	-	1	1	0	0	1	2	0	2	2	1	product	product	-	-	product	product	-	product	product	product	7	1100110111	
+O	O3	N_loss	denitrification	nosZ	negative	1.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	nosZ-positive strains at least reduce N2O rather than emit it; read this flag together with norB
+O	O3	N_loss	urea	ureC	negative	2.0	-	-	8	3	0	3	3	8	1	8	8	9	symbol	symbol	-	symbol	symbol	symbol	product	symbol	symbol	symbol	9	1101111111	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation
+O	O4	K_and_micronutrient_solubilization	K_solubilization		function	2.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	No dedicated K-solubilisation gene exists: the trait runs through the M1 organic acids and M5 siderophores
+O	O4	K_and_micronutrient_solubilization	K_transport	kdpA	transport	1.0	-	-	0	0	3	0	0	3	3	6	6	3	-	-	symbol	-	-	symbol	symbol	symbol	symbol	symbol	6	0010011111	High-affinity K uptake; a K-hungry strain competes with the crop under low K
+O	O4	K_and_micronutrient_solubilization	K_transport	trkA	transport	1.0	-	-	2	1	7	0	1	2	4	2	2	3	symbol	symbol	symbol	-	symbol	symbol	symbol	symbol	symbol	symbol	9	1110111111	
+O	O4	K_and_micronutrient_solubilization	K_transport	kup	transport	1.0	-	-	1	1	0	1	1	1	0	1	1	1	symbol	symbol	-	symbol	symbol	symbol	-	symbol	symbol	symbol	8	1101110111	
+O	O4	K_and_micronutrient_solubilization	silicate_weathering		function	1.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	Mica and feldspar weathering is acid- and ligand-driven; score it from M1 plus EPS in M7
+O	O4	K_and_micronutrient_solubilization	Zn_solubilization	zntA	transport	1.0	-	-	5	2	5	1	2	1	1	1	1	4	symbol	symbol	symbol	symbol	symbol	product	symbol	symbol	symbol	symbol	10	1111111111	Zn is locked at high pH; 2-ketogluconate producers from M1 are the Zn mobilisers
+O	O5	Fe_Zn_acquisition	siderophore_hydroxamate	iucA	biosynthesis	2.0	-	-	3	0	1	0	0	0	0	0	0	1	symbol	-	symbol	-	-	-	-	-	-	symbol	3	1010000001	Hydroxamate siderophores keep Fe soluble at pH 8-9, where free Fe3+ is effectively zero
+O	O5	Fe_Zn_acquisition	siderophore_hydroxamate	desA	biosynthesis	2.0	-	-	0	0	2	0	1	0	0	0	0	1	-	-	symbol	-	symbol	-	-	-	-	symbol	3	0010100001	Typical of Streptomyces and Nocardiopsis; the actinobacterial contribution to a consortium
+O	O5	Fe_Zn_acquisition	siderophore_catecholate	entA	biosynthesis	2.0	-	-	6	2	6	2	2	1	0	2	2	4	symbol	product	symbol	product	product	product	-	product	product	symbol	9	1111110111	
+O	O5	Fe_Zn_acquisition	siderophore_catecholate	dhbA	biosynthesis	3.0	-	-	1	5	5	8	3	0	0	1	1	0	product	symbol	symbol	symbol	symbol	-	-	product	product	-	7	1111100110	Bacillibactin is the main Bacillus siderophore; a good complementary trait to a Pseudomonas member
+O	O5	Fe_Zn_acquisition	siderophore_mixed	pvdA	biosynthesis	3.0	-	-	1	0	0	0	0	1	0	2	2	3	product	-	-	-	-	symbol	-	symbol	symbol	product	5	1000010111	Pyoverdine has the highest known Fe3+ affinity; it is also a competitive weapon against other members
+O	O5	Fe_Zn_acquisition	siderophore_mixed	pchA	biosynthesis	2.0	-	-	0	0	0	0	0	0	0	1	1	0	-	-	-	-	-	-	-	ko	ko	-	2	0000000110	
+O	O5	Fe_Zn_acquisition	siderophore_carboxylate	rhbA	biosynthesis	2.0	-	-	0	1	0	0	1	0	0	1	1	0	-	product	-	-	product	-	-	product	product	-	4	0100100110	Carboxylate siderophores stay functional at high pH and high Ca
+O	O5	Fe_Zn_acquisition	siderophore_carboxylate	acsA	biosynthesis	1.0	-	-	0	1	1	1	1	0	1	1	1	0	-	symbol	symbol	symbol	symbol	-	symbol	symbol	symbol	-	7	0111101110	
+O	O5	Fe_Zn_acquisition	siderophore_uptake	fhuA	transport	2.0	-	-	18	2	7	3	2	1	7	3	3	14	symbol	symbol	symbol	symbol	symbol	product	product	symbol	symbol	product	10	1111111111	A member that takes up another's siderophore without making one is a cheater; good for cross-feeding, bad for stability
+O	O5	Fe_Zn_acquisition	siderophore_uptake	tonB	transport	1.0	-	-	48	0	0	0	0	51	0	48	48	29	symbol	-	-	-	-	symbol	-	symbol	symbol	symbol	5	1000010111	
+O	O5	Fe_Zn_acquisition	Fe2_uptake	feoB	transport	1.0	-	-	4	0	5	1	0	1	2	1	1	0	symbol	-	symbol	symbol	-	symbol	symbol	symbol	symbol	-	7	1011011110	
+O	O5	Fe_Zn_acquisition	regulation	fur	regulator	1.0	-	-	2	1	2	1	1	1	4	1	1	2	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O5	Fe_Zn_acquisition	Zn_uptake	znuA	transport	1.0	-	-	3	2	3	4	3	6	7	7	7	8	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O6	Phytohormones	IAA_IPyA	ipdC	function	3.0	-	-	0	0	1	0	0	0	0	0	0	0	-	-	product	-	-	-	-	-	-	-	1	0010000000	IPyA route is the dominant bacterial IAA pathway and the most reliable IAA marker in a genome
+O	O6	Phytohormones	IAA_IAM	iaaM	function	2.0	-	-	1	0	0	0	0	4	0	2	2	3	product	-	-	-	-	ec	-	product	product	product	5	1000010111	IAM route; in plasmid context read together with the M11 gall-forming flag
+O	O6	Phytohormones	IAA_IAM	iaaH	function	2.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	The partial EC 3.5.1.- is not used for matching: Bakta assigns it to whole enzyme families, so it matches unrelated hydrolases.
+O	O6	Phytohormones	IAA_IAN	nthA	function	1.0	-	-	3	0	1	0	0	3	3	2	2	9	symbol	-	symbol	-	-	symbol	symbol	product	product	symbol	7	1010011111	
+O	O6	Phytohormones	IAA_tryptophan_supply	trpE	biosynthesis	1.0	-	-	7	7	8	6	6	8	7	7	7	8	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	A strain that cannot make tryptophan cannot make IAA without the plant supplying it
+O	O6	Phytohormones	IAA_oxidation	iacA	negative	2.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	IAA degraders cancel the IAA that other members produce; a real antagonism inside a consortium
+O	O6	Phytohormones	ethylene_modulation	acdS	function	3.0	-	-	1	0	0	0	0	0	0	1	1	1	product	-	-	-	-	-	-	product	product	product	4	1000000111	ACC deaminase is the main drought and salinity trait; near-essential for a semi-arid inoculant
+O	O6	Phytohormones	ethylene_modulation	acdR	regulator	1.0	-	-	3	3	5	3	4	4	1	5	5	9	symbol	product	symbol	product	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O6	Phytohormones	cytokinin	miaA	function	1.0	-	-	1	1	1	1	1	1	1	1	1	1	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O6	Phytohormones	cytokinin	ipt	function	2.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	Free cytokinin production; tzs on a Ti-like plasmid is a pathogenicity signal, see M11
+O	O6	Phytohormones	cytokinin	log	function	1.0	-	-	3	1	6	2	1	8	4	11	12	5	product	product	product	product	product	product	product	product	product	product	10	1111111111	The partial EC 3.2.2.n is not used for matching: Bakta assigns it to whole enzyme families, so it matches unrelated hydrolases.
+O	O6	Phytohormones	gibberellin	cps	biosynthesis	2.0	-	-	1	0	0	0	0	0	0	0	0	0	symbol	-	-	-	-	-	-	-	-	-	1	1000000000	Complete GA operons are rare outside rhizobia; report it as present only if the cluster is complete
+O	O6	Phytohormones	gibberellin	cyp114	biosynthesis	1.0	-	-	0	0	0	0	0	0	0	0	0	0	-	-	-	-	-	-	-	-	-	-	0	0000000000	
+O	O6	Phytohormones	polyamines	speB	function	1.0	-	-	4	3	5	3	3	2	4	4	5	7	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O6	Phytohormones	volatiles	alsS	function	1.0	-	-	3	3	6	3	3	4	4	4	5	6	symbol	symbol	symbol	symbol	symbol	ec	symbol	symbol	symbol	symbol	10	1111111111	2,3-butanediol and acetoin are the volatile growth promoters and ISR elicitors
+O	O6	Phytohormones	volatiles	budC	function	1.0	-	-	0	1	1	1	1	0	0	2	2	0	-	ec	ec	ec	ec	-	-	product	product	-	6	0111100110	
+O	O6	Phytohormones	volatiles	alsD	function	1.0	-	-	0	1	1	1	1	0	1	0	0	0	-	symbol	symbol	symbol	symbol	-	symbol	-	-	-	5	0111101000	
+O	O7	Colonization_persistence	chemotaxis	cheA	function	2.0	-	-	16	22	31	45	27	79	85	61	58	54	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Chemotaxis towards root exudates decides whether an inoculant reaches the root at all
+O	O7	Colonization_persistence	chemotaxis	mcp	sensor	2.0	-	-	7	6	14	7	7	43	24	23	24	25	symbol	product	symbol	symbol	product	product	symbol	product	symbol	symbol	10	1111111111	Count the MCPs per genome: more receptors means a wider exudate repertoire
+O	O7	Colonization_persistence	motility	fliC	function	2.0	-	-	1	1	4	2	1	1	2	1	1	2	ko	ko	ko	symbol	ko	ko	ko	ko	ko	ko	10	1111111111	Flagellin is also the main ISR elicitor
+O	O7	Colonization_persistence	motility	flhA	function	1.0	-	-	13	11	14	9	11	13	10	13	13	13	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O7	Colonization_persistence	motility	motA	function	1.0	-	-	4	4	5	4	4	4	5	4	4	5	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O7	Colonization_persistence	motility	swrA	function	1.0	-	-	0	1	2	2	1	0	1	2	2	1	-	symbol	symbol	symbol	symbol	-	symbol	product	product	symbol	8	0111101111	Swarming spreads the inoculum along the root; in Bacillus it shares genes with surfactin, see M9
+O	O7	Colonization_persistence	attachment	pilA	function	1.0	-	-	6	1	1	0	1	4	0	5	5	8	symbol	product	product	-	product	product	-	symbol	symbol	symbol	8	1110110111	
+O	O7	Colonization_persistence	attachment	lapA	function	2.0	-	-	0	0	0	0	0	0	0	2	2	2	-	-	-	-	-	-	-	symbol	symbol	symbol	3	0000000111	
+O	O7	Colonization_persistence	biofilm_EPS	epsA	function	2.0	-	-	1	1	0	7	1	1	0	1	1	1	symbol	symbol	-	symbol	symbol	symbol	-	symbol	symbol	symbol	8	1101110111	EPS protects against desiccation on a coated granule and builds the root biofilm
+O	O7	Colonization_persistence	biofilm_EPS	tasA	function	2.0	-	-	0	4	1	4	4	0	0	0	0	0	-	symbol	symbol	symbol	symbol	-	-	-	-	-	4	0111100000	
+O	O7	Colonization_persistence	biofilm_EPS	pgaA	function	1.0	-	-	2	0	8	0	0	6	7	6	6	2	symbol	-	symbol	-	-	symbol	symbol	symbol	symbol	symbol	7	1010011111	
+O	O7	Colonization_persistence	biofilm_EPS	algD	function	1.0	-	-	8	0	0	0	0	8	2	11	9	9	symbol	-	-	-	-	symbol	ec	symbol	symbol	symbol	6	1000011111	
+O	O7	Colonization_persistence	biofilm_regulation	sinR	regulator	1.0	-	-	4	6	5	5	6	2	8	2	2	3	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O7	Colonization_persistence	quorum_sensing	luxS	function	1.0	-	-	0	1	2	1	1	0	1	0	0	0	-	symbol	symbol	symbol	symbol	-	symbol	-	-	-	5	0111101000	
+O	O7	Colonization_persistence	quorum_sensing	comQ	regulator	1.0	-	-	1	1	8	4	2	0	7	0	0	3	symbol	symbol	symbol	symbol	symbol	-	symbol	-	-	symbol	7	1111101001	
+O	O7	Colonization_persistence	exudate_catabolism	putA	function	1.0	-	-	1	4	2	4	4	1	0	1	1	1	symbol	ec	symbol	ec	ec	symbol	-	symbol	symbol	symbol	9	1111110111	Proline, malate, citrate and sugars are the main exudate carbon sources; who eats what sets the niche overlap
+O	O7	Colonization_persistence	exudate_catabolism	gabT	function	1.0	-	-	2	4	3	3	4	8	0	4	4	4	symbol	symbol	symbol	symbol	symbol	symbol	-	symbol	symbol	symbol	9	1111110111	
+O	O7	Colonization_persistence	exudate_catabolism	sdaA	function	1.0	-	-	1	2	5	2	2	3	2	3	3	5	symbol	ec	symbol	ec	ec	ec	ec	ec	ec	symbol	10	1111111111	
+O	O7	Colonization_persistence	exudate_catabolism	scrA	function	1.0	-	-	1	2	1	2	2	0	2	0	1	0	product	product	symbol	symbol	product	-	product	-	product	-	7	1111101010	
+O	O8	Stress_tolerance	osmotic_trehalose	otsA	function	2.0	-	-	4	0	0	0	0	1	0	1	1	2	symbol	-	-	-	-	symbol	-	symbol	symbol	symbol	5	1000010111	Trehalose is the main desiccation protectant; it predicts survival on a dry coated granule
+O	O8	Stress_tolerance	osmotic_betaine	betA	function	2.0	-	-	4	2	0	2	2	2	0	3	3	8	symbol	symbol	-	symbol	symbol	symbol	-	symbol	symbol	symbol	8	1101110111	
+O	O8	Stress_tolerance	osmotic_uptake	opuAA	transport	1.0	-	-	0	10	7	9	10	15	1	12	12	12	-	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	9	0111111111	
+O	O8	Stress_tolerance	osmotic_ectoine	ectA	function	2.0	-	-	1	0	0	0	0	3	1	3	3	2	product	-	-	-	-	symbol	symbol	symbol	symbol	product	6	1000011111	
+O	O8	Stress_tolerance	osmotic_proline	proB	function	1.0	-	-	3	5	5	5	4	4	3	3	3	4	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O8	Stress_tolerance	alkaline_pH	mrpA	function	3.0	-	-	3	3	1	7	3	3	0	3	3	2	ko	product	product	symbol	symbol	ko	-	ko	ko	ko	9	1111110111	The Mrp/Mnh antiporter is the main alkaliphily system; a near-essential trait at pH 8-9 and the one most often missing
+O	O8	Stress_tolerance	alkaline_pH	nhaA	function	2.0	-	-	4	3	5	2	3	1	0	1	1	4	symbol	symbol	symbol	symbol	symbol	symbol	-	symbol	symbol	symbol	9	1111110111	
+O	O8	Stress_tolerance	alkaline_pH	atpA	function	1.0	-	-	6	3	3	3	3	3	3	3	3	3	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O8	Stress_tolerance	oxidative	katA	function	1.0	-	-	5	5	5	6	5	5	3	6	7	4	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O8	Stress_tolerance	oxidative	sodA	function	1.0	-	-	2	3	4	3	3	2	2	2	2	2	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O8	Stress_tolerance	oxidative	ahpC	function	1.0	-	-	5	7	5	4	6	7	9	6	6	10	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O8	Stress_tolerance	heat_chaperone	dnaK	function	1.0	-	-	7	5	5	4	4	5	5	5	5	6	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O8	Stress_tolerance	cold	cspA	function	1.0	-	-	4	3	7	5	3	6	3	6	6	6	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O8	Stress_tolerance	sporulation	spo0A	regulator	3.0	-	-	0	1	1	1	1	0	1	0	0	0	-	symbol	symbol	symbol	symbol	-	symbol	-	-	-	5	0111101000	Spore formers survive drying and 2-year ambient shelf life; this flag decides which formulation routes are open
+O	O8	Stress_tolerance	sporulation	spoIIE	function	2.0	-	-	0	10	12	11	11	1	10	0	0	0	-	symbol	symbol	symbol	symbol	product	symbol	-	-	-	6	0111111000	
+O	O8	Stress_tolerance	sporulation	sigF	regulator	2.0	-	-	0	6	4	6	5	1	5	0	0	0	-	symbol	symbol	symbol	symbol	symbol	symbol	-	-	-	6	0111111000	
+O	O8	Stress_tolerance	sporulation	cotA	function	1.0	-	-	0	32	25	33	35	4	8	6	6	4	-	symbol	symbol	symbol	symbol	product	symbol	product	product	product	9	0111111111	
+O	O8	Stress_tolerance	sporulation	sspA	function	1.0	-	-	2	32	40	36	30	2	21	1	1	2	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O8	Stress_tolerance	heavy_metal	cadA	function	1.0	-	-	4	0	7	4	1	1	0	2	2	4	symbol	-	symbol	symbol	symbol	product	-	symbol	symbol	symbol	8	1011110111	Useful if the rock phosphate carries Cd; Moroccan sedimentary rock P does carry some
+O	O9	Cross_feeding	vitamin_B1	thiC	biosynthesis	2.0	-	-	8	5	9	7	5	6	6	5	5	7	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Thiamine auxotrophy is one of the most common in soil bacteria; a B1 producer can carry a B1 auxotroph
+O	O9	Cross_feeding	vitamin_B2	ribA	biosynthesis	2.0	-	-	6	5	7	5	5	6	5	8	8	9	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	vitamin_B3	nadA	biosynthesis	1.0	-	-	3	4	4	4	4	5	4	5	5	4	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	vitamin_B5	panB	biosynthesis	2.0	-	-	7	3	5	4	3	2	3	3	3	5	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	vitamin_B6	pdxA	biosynthesis	1.0	-	-	4	2	2	2	2	4	2	4	4	4	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	vitamin_B7	bioB	biosynthesis	2.0	-	-	8	5	8	5	5	6	2	6	6	12	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Biotin auxotrophy is common and easy to complement within a consortium
+O	O9	Cross_feeding	vitamin_B9	folE	biosynthesis	1.0	-	-	9	6	10	8	6	10	9	10	10	11	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	vitamin_B12	cobN	biosynthesis	3.0	-	-	12	2	11	0	0	11	5	9	8	13	symbol	product	symbol	-	-	symbol	symbol	symbol	symbol	symbol	8	1110011111	A full B12 pathway is rare and expensive; one B12 producer can underpin the whole consortium
+O	O9	Cross_feeding	heme	hemA	biosynthesis	1.0	-	-	13	12	14	12	12	15	11	14	13	13	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	aa_tryptophan	trpA	biosynthesis	2.0	-	-	7	6	6	6	6	6	7	7	7	8	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	Also the IAA precursor supply, see M6
+O	O9	Cross_feeding	aa_histidine	hisD	biosynthesis	1.0	-	-	9	7	10	7	7	11	7	10	10	8	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	aa_branched	ilvC	biosynthesis	1.0	-	-	16	8	16	9	8	7	10	9	9	19	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	aa_lysine	lysA	biosynthesis	1.0	-	-	9	5	6	6	5	10	7	12	12	13	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	aa_methionine	metE	biosynthesis	2.0	-	-	6	6	5	5	5	5	8	5	5	9	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	metH-only strains need B12; a hidden dependency between members
+O	O9	Cross_feeding	aa_aromatic	aroA	biosynthesis	1.0	-	-	9	5	6	7	5	6	7	6	6	9	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	aa_cysteine	cysK	biosynthesis	1.0	-	-	8	4	6	3	4	10	6	7	8	12	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	aa_arginine	argH	biosynthesis	1.0	-	-	12	6	14	7	6	8	9	7	7	14	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	aa_threonine_serine	thrC	biosynthesis	1.0	-	-	8	6	10	9	6	11	6	8	9	11	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	symbol	10	1111111111	
+O	O9	Cross_feeding	public_goods		function	1.0	-	-	8	7	3	6	6	2	6	2	1	3	product	product	product	product	product	product	product	product	product	product	10	1111111111	Siderophores M5, phosphatases M2 and EPS M7 are public goods: one producer can serve the whole consortium

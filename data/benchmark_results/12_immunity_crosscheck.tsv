@@ -1,0 +1,217 @@
+producer	target	weapon_class	producer_weapons	query_immunity_gene	query_locus	best_hit_in_target	identity_pct	coverage_pct	bitscore	call	note
+Avinelandii_DJ	Bamyloliquefaciens_DSM7	t6ss	tssB,vgrG	tsi	GHOGEG_00306	HNIBPI_00504	44.3	94.7	530	protected	
+Avinelandii_DJ	Bcereus_ATCC14579	t6ss	tssB,vgrG	tsi	GHOGEG_00306	IFBPDN_00275	44.6	93.1	548	protected	
+Avinelandii_DJ	Bsubtilis_168	t6ss	tssB,vgrG	tsi	GHOGEG_00306	KBPOGL_00539	43.6	93.8	530	protected	
+Avinelandii_DJ	Bvelezensis_FZB42	t6ss	tssB,vgrG	tsi	GHOGEG_00306	NBGLPC_00514	43.0	94.0	516	protected	
+Avinelandii_DJ	Pfluorescens_SBW25	t6ss	tssB,vgrG	tsi	GHOGEG_02460	OGPOLJ_03393	86.4	99.3	1280	protected	
+Avinelandii_DJ	Ppolymyxa_E681	t6ss	tssB,vgrG	tsi	GHOGEG_00306	COFGLE_01238	45.8	93.8	577	protected	
+Avinelandii_DJ	Pprotegens_CHA0	t6ss	tssB,vgrG	tsi	GHOGEG_02460	LBEHOP_02890	86.9	100.7	1298	protected	
+Avinelandii_DJ	Pprotegens_Pf5	t6ss	tssB,vgrG	tsi	GHOGEG_02460	OPEBAA_02851	87.0	100.7	1300	protected	
+Avinelandii_DJ	Pputida_KT2440	t6ss	tssB,vgrG	tsi	GHOGEG_02460	OGNELE_03819	89.2	99.5	1318	protected	
+Bamyloliquefaciens_DSM7	Avinelandii_DJ	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bamyloliquefaciens_DSM7	Avinelandii_DJ	lipopeptide_surfactin	srfAA	macB	HNIBPI_01663	GHOGEG_02594	30.3	30.7	49	not_protected	below the 35% identity / 60% coverage threshold
+Bamyloliquefaciens_DSM7	Bcereus_ATCC14579	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bamyloliquefaciens_DSM7	Bcereus_ATCC14579	lipopeptide_surfactin	srfAA	macB	HNIBPI_01663	IFBPDN_05338	49.3	100.8	355	protected	
+Bamyloliquefaciens_DSM7	Bsubtilis_168	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bamyloliquefaciens_DSM7	Bsubtilis_168	lipopeptide_surfactin	srfAA	macB	HNIBPI_01663	KBPOGL_01574	80.4	100.0	625	protected	
+Bamyloliquefaciens_DSM7	Bvelezensis_FZB42	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bamyloliquefaciens_DSM7	Bvelezensis_FZB42	lipopeptide_surfactin	srfAA	macB	HNIBPI_00393	NBGLPC_00400	94.1	100.0	820	protected	
+Bamyloliquefaciens_DSM7	Pfluorescens_SBW25	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bamyloliquefaciens_DSM7	Pfluorescens_SBW25	lipopeptide_surfactin	srfAA	macB	HNIBPI_01663	OGPOLJ_02554	33.9	99.5	199	not_protected	below the 35% identity / 60% coverage threshold
+Bamyloliquefaciens_DSM7	Ppolymyxa_E681	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bamyloliquefaciens_DSM7	Ppolymyxa_E681	lipopeptide_surfactin	srfAA	macB	HNIBPI_01663	COFGLE_02203	35.6	100.5	230	protected	
+Bamyloliquefaciens_DSM7	Pprotegens_CHA0	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bamyloliquefaciens_DSM7	Pprotegens_CHA0	lipopeptide_surfactin	srfAA	macB	HNIBPI_01663	LBEHOP_02232	35.0	98.5	207	protected	
+Bamyloliquefaciens_DSM7	Pprotegens_Pf5	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bamyloliquefaciens_DSM7	Pprotegens_Pf5	lipopeptide_surfactin	srfAA	macB	HNIBPI_01663	OPEBAA_02201	35.0	98.5	207	protected	
+Bamyloliquefaciens_DSM7	Pputida_KT2440	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bamyloliquefaciens_DSM7	Pputida_KT2440	lipopeptide_surfactin	srfAA	macB	HNIBPI_01663	OGNELE_04428	33.5	102.3	184	not_protected	below the 35% identity / 60% coverage threshold
+Bcereus_ATCC14579	Avinelandii_DJ	lipopeptide_surfactin	srfAA	swrC	IFBPDN_05521	GHOGEG_01158	25.4	100.6	254	not_protected	below the 35% identity / 60% coverage threshold
+Bcereus_ATCC14579	Bamyloliquefaciens_DSM7	lipopeptide_surfactin	srfAA	swrC	IFBPDN_05521	HNIBPI_00743	62.2	100.4	1155	protected	
+Bcereus_ATCC14579	Bsubtilis_168	lipopeptide_surfactin	srfAA	swrC	IFBPDN_05521	KBPOGL_00759	63.4	100.8	1186	protected	
+Bcereus_ATCC14579	Bvelezensis_FZB42	lipopeptide_surfactin	srfAA	swrC	IFBPDN_05521	NBGLPC_00722	62.2	100.5	1152	protected	
+Bcereus_ATCC14579	Pfluorescens_SBW25	lipopeptide_surfactin	srfAA	swrC	IFBPDN_05521	OGPOLJ_02747	25.7	98.8	244	not_protected	below the 35% identity / 60% coverage threshold
+Bcereus_ATCC14579	Ppolymyxa_E681	lipopeptide_surfactin	srfAA	swrC	IFBPDN_05521	COFGLE_04461	27.9	100.8	371	not_protected	below the 35% identity / 60% coverage threshold
+Bcereus_ATCC14579	Pprotegens_CHA0	lipopeptide_surfactin	srfAA	swrC	IFBPDN_05521	LBEHOP_02954	24.9	98.8	239	not_protected	below the 35% identity / 60% coverage threshold
+Bcereus_ATCC14579	Pprotegens_Pf5	lipopeptide_surfactin	srfAA	swrC	IFBPDN_05521	OPEBAA_02933	24.8	98.8	238	not_protected	below the 35% identity / 60% coverage threshold
+Bcereus_ATCC14579	Pputida_KT2440	lipopeptide_surfactin	srfAA	swrC	IFBPDN_05521	OGNELE_03781	25.5	98.7	251	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Avinelandii_DJ	antibiotic_bacilysin	bacA	bacG	KBPOGL_04024	GHOGEG_00851	27.1	98.5	76	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Avinelandii_DJ	glycocin_sublancin	sunA	sunI	Bsubtilis_168|sunI|KBPOGL_02328	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Avinelandii_DJ	lipopeptide_fengycin	fenA	yvcR	KBPOGL_03718	GHOGEG_02595	41.2	78.8	158	protected	
+Bsubtilis_168	Avinelandii_DJ	lipopeptide_surfactin	srfAA	swrC	KBPOGL_00759	GHOGEG_01158	25.3	101.1	249	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Avinelandii_DJ	sactipeptide_subtilosin	sboA	albF	Bsubtilis_168|albF|KBPOGL_03995,Bsubtilis_168|albF|KBPOGL_03997,Bsubtilis_168|albF|KBPOGL_03998	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Bamyloliquefaciens_DSM7	antibiotic_bacilysin	bacA	bacG	KBPOGL_04024	HNIBPI_03850	83.0	100.0	422	protected	
+Bsubtilis_168	Bamyloliquefaciens_DSM7	glycocin_sublancin	sunA	sunI	Bsubtilis_168|sunI|KBPOGL_02328	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Bamyloliquefaciens_DSM7	lipopeptide_fengycin	fenA	yvcR	KBPOGL_03248	HNIBPI_03002	64.9	100.0	788	protected	
+Bsubtilis_168	Bamyloliquefaciens_DSM7	lipopeptide_surfactin	srfAA	swrC	KBPOGL_00759	HNIBPI_00743	86.4	100.0	1590	protected	
+Bsubtilis_168	Bamyloliquefaciens_DSM7	sactipeptide_subtilosin	sboA	albF	Bsubtilis_168|albF|KBPOGL_03995,Bsubtilis_168|albF|KBPOGL_03997,Bsubtilis_168|albF|KBPOGL_03998	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Bcereus_ATCC14579	antibiotic_bacilysin	bacA	bacG	KBPOGL_04024	IFBPDN_03612	27.2	98.1	86	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Bcereus_ATCC14579	glycocin_sublancin	sunA	sunI	Bsubtilis_168|sunI|KBPOGL_02328	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Bcereus_ATCC14579	lipopeptide_fengycin	fenA	yvcR	KBPOGL_03717	IFBPDN_04501	33.3	99.5	333	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Bcereus_ATCC14579	lipopeptide_surfactin	srfAA	swrC	KBPOGL_00759	IFBPDN_05521	63.4	99.4	1196	protected	
+Bsubtilis_168	Bcereus_ATCC14579	sactipeptide_subtilosin	sboA	albF	Bsubtilis_168|albF|KBPOGL_03995,Bsubtilis_168|albF|KBPOGL_03997,Bsubtilis_168|albF|KBPOGL_03998	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Bvelezensis_FZB42	antibiotic_bacilysin	bacA	bacG	KBPOGL_04024	NBGLPC_03539	83.8	100.0	424	protected	
+Bsubtilis_168	Bvelezensis_FZB42	glycocin_sublancin	sunA	sunI	Bsubtilis_168|sunI|KBPOGL_02328	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Bvelezensis_FZB42	lipopeptide_fengycin	fenA	yvcR	KBPOGL_03248	NBGLPC_02777	64.1	100.0	777	protected	
+Bsubtilis_168	Bvelezensis_FZB42	lipopeptide_surfactin	srfAA	swrC	KBPOGL_00759	NBGLPC_00722	86.9	100.0	1596	protected	
+Bsubtilis_168	Bvelezensis_FZB42	sactipeptide_subtilosin	sboA	albF	KBPOGL_03998	NBGLPC_03501	81.5	64.8	229	protected	
+Bsubtilis_168	Pfluorescens_SBW25	antibiotic_bacilysin	bacA	bacG	KBPOGL_04024	OGPOLJ_03711	26.7	99.6	89	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Pfluorescens_SBW25	glycocin_sublancin	sunA	sunI	Bsubtilis_168|sunI|KBPOGL_02328	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Pfluorescens_SBW25	lipopeptide_fengycin	fenA	yvcR	KBPOGL_03718	OGPOLJ_01707	41.1	84.6	159	protected	
+Bsubtilis_168	Pfluorescens_SBW25	lipopeptide_surfactin	srfAA	swrC	KBPOGL_00759	OGPOLJ_02747	24.9	102.2	233	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Pfluorescens_SBW25	sactipeptide_subtilosin	sboA	albF	Bsubtilis_168|albF|KBPOGL_03995,Bsubtilis_168|albF|KBPOGL_03997,Bsubtilis_168|albF|KBPOGL_03998	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Ppolymyxa_E681	antibiotic_bacilysin	bacA	bacG	KBPOGL_04024	COFGLE_04657	23.9	96.9	69	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Ppolymyxa_E681	glycocin_sublancin	sunA	sunI	Bsubtilis_168|sunI|KBPOGL_02328	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Ppolymyxa_E681	lipopeptide_fengycin	fenA	yvcR	KBPOGL_03248	COFGLE_04831	65.6	100.0	790	protected	
+Bsubtilis_168	Ppolymyxa_E681	lipopeptide_surfactin	srfAA	swrC	KBPOGL_00759	COFGLE_04461	28.7	101.5	395	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Ppolymyxa_E681	sactipeptide_subtilosin	sboA	albF	Bsubtilis_168|albF|KBPOGL_03995,Bsubtilis_168|albF|KBPOGL_03997,Bsubtilis_168|albF|KBPOGL_03998	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Pprotegens_CHA0	antibiotic_bacilysin	bacA	bacG	KBPOGL_04024	LBEHOP_00481	30.3	96.9	77	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Pprotegens_CHA0	glycocin_sublancin	sunA	sunI	Bsubtilis_168|sunI|KBPOGL_02328	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Pprotegens_CHA0	lipopeptide_fengycin	fenA	yvcR	KBPOGL_03718	LBEHOP_04413	40.6	84.6	157	protected	
+Bsubtilis_168	Pprotegens_CHA0	lipopeptide_surfactin	srfAA	swrC	KBPOGL_00759	LBEHOP_02954	25.1	101.7	244	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Pprotegens_CHA0	sactipeptide_subtilosin	sboA	albF	Bsubtilis_168|albF|KBPOGL_03995,Bsubtilis_168|albF|KBPOGL_03997,Bsubtilis_168|albF|KBPOGL_03998	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Pprotegens_Pf5	antibiotic_bacilysin	bacA	bacG	KBPOGL_04024	OPEBAA_00477	30.7	96.9	79	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Pprotegens_Pf5	glycocin_sublancin	sunA	sunI	Bsubtilis_168|sunI|KBPOGL_02328	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Pprotegens_Pf5	lipopeptide_fengycin	fenA	yvcR	KBPOGL_03718	OPEBAA_04397	40.6	84.6	157	protected	
+Bsubtilis_168	Pprotegens_Pf5	lipopeptide_surfactin	srfAA	swrC	KBPOGL_00759	OPEBAA_02933	25.2	101.7	245	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Pprotegens_Pf5	sactipeptide_subtilosin	sboA	albF	Bsubtilis_168|albF|KBPOGL_03995,Bsubtilis_168|albF|KBPOGL_03997,Bsubtilis_168|albF|KBPOGL_03998	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Pputida_KT2440	antibiotic_bacilysin	bacA	bacG	KBPOGL_04024	OGNELE_02294	28.8	99.2	76	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Pputida_KT2440	glycocin_sublancin	sunA	sunI	Bsubtilis_168|sunI|KBPOGL_02328	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bsubtilis_168	Pputida_KT2440	lipopeptide_fengycin	fenA	yvcR	KBPOGL_03718	OGNELE_02458	41.4	84.9	159	protected	
+Bsubtilis_168	Pputida_KT2440	lipopeptide_surfactin	srfAA	swrC	KBPOGL_00759	OGNELE_03781	26.1	102.2	267	not_protected	below the 35% identity / 60% coverage threshold
+Bsubtilis_168	Pputida_KT2440	sactipeptide_subtilosin	sboA	albF	Bsubtilis_168|albF|KBPOGL_03995,Bsubtilis_168|albF|KBPOGL_03997,Bsubtilis_168|albF|KBPOGL_03998	-	0.0	0.0	0	not_protected	no alignment above the e-value cut-off
+Bvelezensis_FZB42	Avinelandii_DJ	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bvelezensis_FZB42	Avinelandii_DJ	lipopeptide_surfactin	srfAA	macB	NBGLPC_01442	GHOGEG_02594	30.3	30.7	51	not_protected	below the 35% identity / 60% coverage threshold
+Bvelezensis_FZB42	Bamyloliquefaciens_DSM7	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bvelezensis_FZB42	Bamyloliquefaciens_DSM7	lipopeptide_surfactin	srfAA	macB	NBGLPC_00400	HNIBPI_00393	94.1	100.0	819	protected	
+Bvelezensis_FZB42	Bcereus_ATCC14579	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bvelezensis_FZB42	Bcereus_ATCC14579	lipopeptide_surfactin	srfAA	macB	NBGLPC_01442	IFBPDN_05338	48.5	100.8	349	protected	
+Bvelezensis_FZB42	Bsubtilis_168	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bvelezensis_FZB42	Bsubtilis_168	lipopeptide_surfactin	srfAA	macB	NBGLPC_01442	KBPOGL_01574	80.9	100.0	624	protected	
+Bvelezensis_FZB42	Pfluorescens_SBW25	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bvelezensis_FZB42	Pfluorescens_SBW25	lipopeptide_surfactin	srfAA	macB	NBGLPC_01442	OGPOLJ_02554	35.4	99.7	201	protected	
+Bvelezensis_FZB42	Ppolymyxa_E681	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bvelezensis_FZB42	Ppolymyxa_E681	lipopeptide_surfactin	srfAA	macB	NBGLPC_01442	COFGLE_02203	35.2	101.5	230	protected	
+Bvelezensis_FZB42	Pprotegens_CHA0	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bvelezensis_FZB42	Pprotegens_CHA0	lipopeptide_surfactin	srfAA	macB	NBGLPC_01442	LBEHOP_02232	36.5	98.7	209	protected	
+Bvelezensis_FZB42	Pprotegens_Pf5	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bvelezensis_FZB42	Pprotegens_Pf5	lipopeptide_surfactin	srfAA	macB	NBGLPC_01442	OPEBAA_02201	36.5	98.7	209	protected	
+Bvelezensis_FZB42	Pputida_KT2440	antibiotic_bacilysin	bacA	-	-	-	-	-	-	undetermined	the producer's own immunity for this class was not detected, so absence in a target is uninformative
+Bvelezensis_FZB42	Pputida_KT2440	lipopeptide_surfactin	srfAA	macB	NBGLPC_01442	OGNELE_04428	33.0	102.3	182	not_protected	below the 35% identity / 60% coverage threshold
+Pfluorescens_SBW25	Avinelandii_DJ	t6ss	tssB,vgrG	tsi	OGPOLJ_00553	GHOGEG_00236	73.5	101.9	1712	protected	
+Pfluorescens_SBW25	Bamyloliquefaciens_DSM7	t6ss	tssB,vgrG	tsi	OGPOLJ_03994	HNIBPI_03225	33.0	104.1	901	not_protected	below the 35% identity / 60% coverage threshold
+Pfluorescens_SBW25	Bcereus_ATCC14579	t6ss	tssB,vgrG	tsi	OGPOLJ_05343	IFBPDN_05502	62.6	99.1	835	protected	
+Pfluorescens_SBW25	Bsubtilis_168	t6ss	tssB,vgrG	tsi	OGPOLJ_03994	KBPOGL_03437	33.3	102.8	933	not_protected	below the 35% identity / 60% coverage threshold
+Pfluorescens_SBW25	Bvelezensis_FZB42	t6ss	tssB,vgrG	tsi	OGPOLJ_03994	NBGLPC_00367	30.6	102.0	897	not_protected	below the 35% identity / 60% coverage threshold
+Pfluorescens_SBW25	Ppolymyxa_E681	t6ss	tssB,vgrG	tsi	OGPOLJ_03994	COFGLE_04212	32.3	104.2	926	not_protected	below the 35% identity / 60% coverage threshold
+Pfluorescens_SBW25	Pprotegens_CHA0	t6ss	tssB,vgrG	tsi	OGPOLJ_02433	LBEHOP_02868	71.9	103.0	5539	protected	
+Pfluorescens_SBW25	Pprotegens_Pf5	t6ss	tssB,vgrG	tsi	OGPOLJ_02433	OPEBAA_02829	71.9	103.0	5537	protected	
+Pfluorescens_SBW25	Pputida_KT2440	t6ss	tssB,vgrG	tsi	OGPOLJ_05617	OGNELE_00405	78.2	99.5	1946	protected	
+Ppolymyxa_E681	Avinelandii_DJ	t6ss	vgrG	tsi	COFGLE_02394	GHOGEG_02238	35.7	61.4	1001	protected	
+Ppolymyxa_E681	Bamyloliquefaciens_DSM7	t6ss	vgrG	tsi	COFGLE_02393	HNIBPI_02075	48.0	100.1	1831	protected	
+Ppolymyxa_E681	Bcereus_ATCC14579	t6ss	vgrG	tsi	COFGLE_02394	IFBPDN_02501	38.2	47.1	858	not_protected	below the 35% identity / 60% coverage threshold
+Ppolymyxa_E681	Bsubtilis_168	t6ss	vgrG	tsi	COFGLE_02394	KBPOGL_01987	37.3	61.7	1117	protected	
+Ppolymyxa_E681	Bvelezensis_FZB42	t6ss	vgrG	tsi	COFGLE_02393	NBGLPC_01849	48.5	99.4	1842	protected	
+Ppolymyxa_E681	Pfluorescens_SBW25	t6ss	vgrG	tsi	COFGLE_02394	OGPOLJ_02542	31.9	62.2	813	not_protected	below the 35% identity / 60% coverage threshold
+Ppolymyxa_E681	Pprotegens_CHA0	t6ss	vgrG	tsi	COFGLE_02394	LBEHOP_02230	38.3	43.6	803	not_protected	below the 35% identity / 60% coverage threshold
+Ppolymyxa_E681	Pprotegens_Pf5	t6ss	vgrG	tsi	COFGLE_02394	OPEBAA_04207	34.3	52.7	806	not_protected	below the 35% identity / 60% coverage threshold
+Ppolymyxa_E681	Pputida_KT2440	t6ss	vgrG	tsi	COFGLE_02394	OGNELE_04438	31.5	54.2	678	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_CHA0	Avinelandii_DJ	antibiotic_dapg	phlD	acrB	LBEHOP_02954	GHOGEG_02531	79.3	99.5	1524	protected	
+Pprotegens_CHA0	Avinelandii_DJ	antibiotic_pyoluteorin	pltA	acrB	LBEHOP_02954	GHOGEG_02531	79.3	99.5	1524	protected	
+Pprotegens_CHA0	Avinelandii_DJ	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_CHA0	Avinelandii_DJ	t6ss	tssB,vgrG	tsi	LBEHOP_00606	GHOGEG_00236	73.3	102.4	1704	protected	
+Pprotegens_CHA0	Avinelandii_DJ	volatile_hcn	hcnA	cioA	LBEHOP_04029	GHOGEG_02504	77.4	100.0	1432	protected	
+Pprotegens_CHA0	Bamyloliquefaciens_DSM7	antibiotic_dapg	phlD	acrB	LBEHOP_02954	HNIBPI_00743	24.6	103.4	271	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_CHA0	Bamyloliquefaciens_DSM7	antibiotic_pyoluteorin	pltA	acrB	LBEHOP_02954	HNIBPI_00743	24.6	103.4	271	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_CHA0	Bamyloliquefaciens_DSM7	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_CHA0	Bamyloliquefaciens_DSM7	t6ss	tssB,vgrG	tsi	LBEHOP_01476	HNIBPI_00582	57.7	99.8	655	protected	
+Pprotegens_CHA0	Bamyloliquefaciens_DSM7	volatile_hcn	hcnA	cioA	LBEHOP_05077	HNIBPI_03899	44.3	88.0	164	protected	
+Pprotegens_CHA0	Bcereus_ATCC14579	antibiotic_dapg	phlD	acrB	LBEHOP_02954	IFBPDN_05521	24.9	101.6	279	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_CHA0	Bcereus_ATCC14579	antibiotic_pyoluteorin	pltA	acrB	LBEHOP_02954	IFBPDN_05521	24.9	101.6	279	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_CHA0	Bcereus_ATCC14579	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_CHA0	Bcereus_ATCC14579	t6ss	tssB,vgrG	tsi	LBEHOP_05400	IFBPDN_05502	62.0	99.1	837	protected	
+Pprotegens_CHA0	Bcereus_ATCC14579	volatile_hcn	hcnA	cioA	LBEHOP_04026	IFBPDN_05384	37.2	64.6	286	protected	
+Pprotegens_CHA0	Bsubtilis_168	antibiotic_dapg	phlD	acrB	LBEHOP_02954	KBPOGL_00759	25.0	104.4	280	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_CHA0	Bsubtilis_168	antibiotic_pyoluteorin	pltA	acrB	LBEHOP_02954	KBPOGL_00759	25.0	104.4	280	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_CHA0	Bsubtilis_168	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_CHA0	Bsubtilis_168	t6ss	tssB,vgrG	tsi	LBEHOP_01476	KBPOGL_03694	59.0	99.2	661	protected	
+Pprotegens_CHA0	Bsubtilis_168	volatile_hcn	hcnA	cioA	LBEHOP_05077	KBPOGL_04071	46.4	88.0	171	protected	
+Pprotegens_CHA0	Bvelezensis_FZB42	antibiotic_dapg	phlD	acrB	LBEHOP_02954	NBGLPC_00722	24.3	103.4	267	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_CHA0	Bvelezensis_FZB42	antibiotic_pyoluteorin	pltA	acrB	LBEHOP_02954	NBGLPC_00722	24.3	103.4	267	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_CHA0	Bvelezensis_FZB42	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_CHA0	Bvelezensis_FZB42	t6ss	tssB,vgrG	tsi	LBEHOP_01476	NBGLPC_00633	58.2	99.8	656	protected	
+Pprotegens_CHA0	Bvelezensis_FZB42	volatile_hcn	hcnA	cioA	LBEHOP_05077	NBGLPC_03594	44.8	88.0	166	protected	
+Pprotegens_CHA0	Pfluorescens_SBW25	antibiotic_dapg	phlD	acrB	LBEHOP_02667	OGPOLJ_03924	91.5	99.9	1872	protected	
+Pprotegens_CHA0	Pfluorescens_SBW25	antibiotic_pyoluteorin	pltA	acrB	LBEHOP_02667	OGPOLJ_03924	91.5	99.9	1872	protected	
+Pprotegens_CHA0	Pfluorescens_SBW25	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_CHA0	Pfluorescens_SBW25	t6ss	tssB,vgrG	tsi	LBEHOP_00606	OGPOLJ_00553	90.3	100.0	2050	protected	
+Pprotegens_CHA0	Pfluorescens_SBW25	volatile_hcn	hcnA	cioA	LBEHOP_04029	OGPOLJ_03805	91.2	100.0	1664	protected	
+Pprotegens_CHA0	Ppolymyxa_E681	antibiotic_dapg	phlD	acrB	LBEHOP_02667	COFGLE_04461	27.5	97.9	367	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_CHA0	Ppolymyxa_E681	antibiotic_pyoluteorin	pltA	acrB	LBEHOP_02667	COFGLE_04461	27.5	97.9	367	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_CHA0	Ppolymyxa_E681	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_CHA0	Ppolymyxa_E681	t6ss	tssB,vgrG	tsi	LBEHOP_04953	COFGLE_00886	51.5	93.2	461	protected	
+Pprotegens_CHA0	Ppolymyxa_E681	volatile_hcn	hcnA	cioA	LBEHOP_05077	COFGLE_04096	54.4	92.8	214	protected	
+Pprotegens_CHA0	Pprotegens_Pf5	antibiotic_dapg	phlD	acrB	LBEHOP_02667	OPEBAA_02620	99.1	100.0	2012	protected	
+Pprotegens_CHA0	Pprotegens_Pf5	antibiotic_pyoluteorin	pltA	acrB	LBEHOP_02667	OPEBAA_02620	99.1	100.0	2012	protected	
+Pprotegens_CHA0	Pprotegens_Pf5	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_CHA0	Pprotegens_Pf5	t6ss	tssB,vgrG	tsi	LBEHOP_04289	OPEBAA_04277	99.3	100.0	4043	protected	
+Pprotegens_CHA0	Pprotegens_Pf5	volatile_hcn	hcnA	cioA	LBEHOP_04029	OPEBAA_04015	99.4	100.0	1773	protected	
+Pprotegens_CHA0	Pputida_KT2440	antibiotic_dapg	phlD	acrB	LBEHOP_02954	OGNELE_03781	89.0	100.0	1703	protected	
+Pprotegens_CHA0	Pputida_KT2440	antibiotic_pyoluteorin	pltA	acrB	LBEHOP_02954	OGNELE_03781	89.0	100.0	1703	protected	
+Pprotegens_CHA0	Pputida_KT2440	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_CHA0	Pputida_KT2440	t6ss	tssB,vgrG	tsi	LBEHOP_00249	OGNELE_05461	84.6	98.6	1674	protected	
+Pprotegens_CHA0	Pputida_KT2440	volatile_hcn	hcnA	cioA	LBEHOP_04029	OGNELE_04342	87.4	100.0	1602	protected	
+Pprotegens_Pf5	Avinelandii_DJ	antibiotic_dapg	phlD	acrB	OPEBAA_02933	GHOGEG_02531	79.2	99.5	1523	protected	
+Pprotegens_Pf5	Avinelandii_DJ	antibiotic_pyoluteorin	pltA	acrB	OPEBAA_02933	GHOGEG_02531	79.2	99.5	1523	protected	
+Pprotegens_Pf5	Avinelandii_DJ	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_Pf5	Avinelandii_DJ	t6ss	tssB,vgrG	tsi	OPEBAA_00602	GHOGEG_00236	73.3	102.4	1704	protected	
+Pprotegens_Pf5	Avinelandii_DJ	volatile_hcn	hcnA	cioA	OPEBAA_04015	GHOGEG_02504	77.7	100.0	1433	protected	
+Pprotegens_Pf5	Bamyloliquefaciens_DSM7	antibiotic_dapg	phlD	acrB	OPEBAA_02933	HNIBPI_00743	24.6	103.4	271	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_Pf5	Bamyloliquefaciens_DSM7	antibiotic_pyoluteorin	pltA	acrB	OPEBAA_02933	HNIBPI_00743	24.6	103.4	271	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_Pf5	Bamyloliquefaciens_DSM7	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_Pf5	Bamyloliquefaciens_DSM7	t6ss	tssB,vgrG	tsi	OPEBAA_01450	HNIBPI_00582	57.7	99.8	655	protected	
+Pprotegens_Pf5	Bamyloliquefaciens_DSM7	volatile_hcn	hcnA	cioA	OPEBAA_05194	HNIBPI_03899	44.3	88.0	164	protected	
+Pprotegens_Pf5	Bcereus_ATCC14579	antibiotic_dapg	phlD	acrB	OPEBAA_02933	IFBPDN_05521	24.8	101.6	277	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_Pf5	Bcereus_ATCC14579	antibiotic_pyoluteorin	pltA	acrB	OPEBAA_02933	IFBPDN_05521	24.8	101.6	277	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_Pf5	Bcereus_ATCC14579	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_Pf5	Bcereus_ATCC14579	t6ss	tssB,vgrG	tsi	OPEBAA_05516	IFBPDN_05502	62.0	99.1	837	protected	
+Pprotegens_Pf5	Bcereus_ATCC14579	volatile_hcn	hcnA	cioA	OPEBAA_04012	IFBPDN_05384	37.5	64.8	288	protected	
+Pprotegens_Pf5	Bsubtilis_168	antibiotic_dapg	phlD	acrB	OPEBAA_02933	KBPOGL_00759	25.1	104.4	281	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_Pf5	Bsubtilis_168	antibiotic_pyoluteorin	pltA	acrB	OPEBAA_02933	KBPOGL_00759	25.1	104.4	281	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_Pf5	Bsubtilis_168	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_Pf5	Bsubtilis_168	t6ss	tssB,vgrG	tsi	OPEBAA_01450	KBPOGL_03694	59.0	99.2	661	protected	
+Pprotegens_Pf5	Bsubtilis_168	volatile_hcn	hcnA	cioA	OPEBAA_05194	KBPOGL_04071	46.4	88.0	171	protected	
+Pprotegens_Pf5	Bvelezensis_FZB42	antibiotic_dapg	phlD	acrB	OPEBAA_02933	NBGLPC_00722	24.4	103.4	268	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_Pf5	Bvelezensis_FZB42	antibiotic_pyoluteorin	pltA	acrB	OPEBAA_02933	NBGLPC_00722	24.4	103.4	268	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_Pf5	Bvelezensis_FZB42	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_Pf5	Bvelezensis_FZB42	t6ss	tssB,vgrG	tsi	OPEBAA_01450	NBGLPC_00633	58.2	99.8	656	protected	
+Pprotegens_Pf5	Bvelezensis_FZB42	volatile_hcn	hcnA	cioA	OPEBAA_05194	NBGLPC_03594	44.8	88.0	166	protected	
+Pprotegens_Pf5	Pfluorescens_SBW25	antibiotic_dapg	phlD	acrB	OPEBAA_02620	OGPOLJ_03924	91.3	99.9	1870	protected	
+Pprotegens_Pf5	Pfluorescens_SBW25	antibiotic_pyoluteorin	pltA	acrB	OPEBAA_02620	OGPOLJ_03924	91.3	99.9	1870	protected	
+Pprotegens_Pf5	Pfluorescens_SBW25	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_Pf5	Pfluorescens_SBW25	t6ss	tssB,vgrG	tsi	OPEBAA_00602	OGPOLJ_00553	90.2	100.0	2047	protected	
+Pprotegens_Pf5	Pfluorescens_SBW25	volatile_hcn	hcnA	cioA	OPEBAA_04015	OGPOLJ_03805	91.3	100.0	1661	protected	
+Pprotegens_Pf5	Ppolymyxa_E681	antibiotic_dapg	phlD	acrB	OPEBAA_02620	COFGLE_04461	27.5	97.9	366	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_Pf5	Ppolymyxa_E681	antibiotic_pyoluteorin	pltA	acrB	OPEBAA_02620	COFGLE_04461	27.5	97.9	366	not_protected	below the 35% identity / 60% coverage threshold
+Pprotegens_Pf5	Ppolymyxa_E681	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_Pf5	Ppolymyxa_E681	t6ss	tssB,vgrG	tsi	OPEBAA_05055	COFGLE_00886	51.7	93.2	462	protected	
+Pprotegens_Pf5	Ppolymyxa_E681	volatile_hcn	hcnA	cioA	OPEBAA_05194	COFGLE_04096	54.4	92.8	214	protected	
+Pprotegens_Pf5	Pprotegens_CHA0	antibiotic_dapg	phlD	acrB	OPEBAA_02620	LBEHOP_02667	99.1	100.0	2013	protected	
+Pprotegens_Pf5	Pprotegens_CHA0	antibiotic_pyoluteorin	pltA	acrB	OPEBAA_02620	LBEHOP_02667	99.1	100.0	2013	protected	
+Pprotegens_Pf5	Pprotegens_CHA0	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_Pf5	Pprotegens_CHA0	t6ss	tssB,vgrG	tsi	OPEBAA_01587	LBEHOP_01615	88.6	79.7	3200	protected	
+Pprotegens_Pf5	Pprotegens_CHA0	volatile_hcn	hcnA	cioA	OPEBAA_04015	LBEHOP_04029	99.4	100.0	1772	protected	
+Pprotegens_Pf5	Pputida_KT2440	antibiotic_dapg	phlD	acrB	OPEBAA_02933	OGNELE_03781	89.1	100.0	1704	protected	
+Pprotegens_Pf5	Pputida_KT2440	antibiotic_pyoluteorin	pltA	acrB	OPEBAA_02933	OGNELE_03781	89.1	100.0	1704	protected	
+Pprotegens_Pf5	Pputida_KT2440	antibiotic_pyrrolnitrin	prnA	-	-	-	-	-	-	undetermined	no immunity determinant is described for this class
+Pprotegens_Pf5	Pputida_KT2440	t6ss	tssB,vgrG	tsi	OPEBAA_00247	OGNELE_05461	84.5	98.6	1672	protected	
+Pprotegens_Pf5	Pputida_KT2440	volatile_hcn	hcnA	cioA	OPEBAA_04015	OGNELE_04342	87.5	100.0	1600	protected	
+Pputida_KT2440	Avinelandii_DJ	t6ss	tssB,vgrG	tsi	OGNELE_03819	GHOGEG_02460	89.2	100.3	1323	protected	
+Pputida_KT2440	Bamyloliquefaciens_DSM7	t6ss	tssB,vgrG	tsi	OGNELE_00253	HNIBPI_00504	43.7	93.9	531	protected	
+Pputida_KT2440	Bcereus_ATCC14579	t6ss	tssB,vgrG	tsi	OGNELE_04901	IFBPDN_05502	61.9	98.4	832	protected	
+Pputida_KT2440	Bsubtilis_168	t6ss	tssB,vgrG	tsi	OGNELE_00253	KBPOGL_00539	42.6	93.8	526	protected	
+Pputida_KT2440	Bvelezensis_FZB42	t6ss	tssB,vgrG	tsi	OGNELE_00253	NBGLPC_00514	42.6	93.9	514	protected	
+Pputida_KT2440	Pfluorescens_SBW25	t6ss	tssB,vgrG	tsi	OGNELE_00352	OGPOLJ_00471	82.4	100.2	1423	protected	
+Pputida_KT2440	Ppolymyxa_E681	t6ss	tssB,vgrG	tsi	OGNELE_00253	COFGLE_01238	45.9	93.5	589	protected	
+Pputida_KT2440	Pprotegens_CHA0	t6ss	tssB,vgrG	tsi	OGNELE_00352	LBEHOP_00526	81.8	100.1	1442	protected	
+Pputida_KT2440	Pprotegens_Pf5	t6ss	tssB,vgrG	tsi	OGNELE_00352	OPEBAA_00522	81.8	100.1	1442	protected	
