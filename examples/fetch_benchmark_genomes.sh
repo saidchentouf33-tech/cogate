@@ -35,4 +35,4 @@ fetch Avinelandii_DJ         GCF_036687375.1 ASM3668737v1
 echo
 echo "done. $(ls -1 "$OUT"/*.fna 2>/dev/null | wc -l) genomes in $OUT/"
 echo "next: annotate each with Bakta (see examples/benchmark_set.md), then run"
-echo "      python scripts/gene_assessment.py -a $OUT/*/*.tsv ..."
+echo "      python cogate.py assess -a <annot>/<name>/<name>.tsv ... -o results"

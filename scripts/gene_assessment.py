@@ -444,6 +444,19 @@ def main() -> None:
     args = p.parse_args()
 
     paths = [Path(a) for a in args.annotations]
+
+    # Bakta writes a companion table per sample, <name>.hypotheticals.tsv, whose
+    # columns are different and which carries no gene or product field. A plain
+    # glob picks it up alongside the real annotation, so drop it here rather than
+    # failing: the user's shell glob is not the place to encode that detail.
+    companions = [x for x in paths if x.name.endswith(".hypotheticals.tsv")]
+    if companions:
+        paths = [x for x in paths if x not in companions]
+        print(f"[gene_assessment] ignoring {len(companions)} "
+              f"*.hypotheticals.tsv companion table(s)", file=sys.stderr)
+    if not paths:
+        sys.exit("error: no annotation files left after ignoring companion tables")
+
     missing = [str(x) for x in paths if not x.is_file()]
     if missing:
         sys.exit(f"error: annotation file(s) not found: {', '.join(missing)}")

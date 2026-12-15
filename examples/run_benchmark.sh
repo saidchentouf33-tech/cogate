@@ -52,8 +52,17 @@ echo
 echo "=============================================================="
 echo " 3/4  scoring against both panels"
 echo "=============================================================="
+# name the annotation tables explicitly: a glob would also catch Bakta's
+# <sample>.hypotheticals.tsv companion files
+TSVS=()
+for f in "$WORK"/genomes/*.fna; do
+    s="$(basename "$f" .fna)"
+    [ -s "$WORK/annot/$s/$s.tsv" ] && TSVS+=("$WORK/annot/$s/$s.tsv")
+done
+echo "  using ${#TSVS[@]} annotation table(s)"
+
 python3 "$HERE/scripts/gene_assessment.py" \
-    -a "$WORK"/annot/*/*.tsv \
+    -a "${TSVS[@]}" \
     --core "$HERE/panels/panel_core_compatibility.tsv" \
     --objective "$HERE/panels/panel_objective_phosphate_pgpr.tsv" \
     -o "$WORK/results"
