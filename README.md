@@ -1,5 +1,8 @@
 # CoGate
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25239425.svg)](https://doi.org/10.5281/zenodo.25239425)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Compatibility gating for genome-guided design of bacterial consortia.**
 
 Pick bacterial consortia from annotated genomes by asking whether the members
@@ -236,9 +239,10 @@ The output is a prioritised experimental programme, not a substitute for one.
 Each tagged release is archived on Zenodo with a DOI, so a version can be cited
 and downloaded independently of GitHub.
 
-<!-- After the first Zenodo release, paste the badge here:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25239425.svg)](https://doi.org/10.5281/zenodo.25239425)
+
+The DOI above is the concept DOI: it always resolves to the newest archived
+release. Release v0.1.0 on its own is [10.5281/zenodo.25239426](https://doi.org/10.5281/zenodo.25239426).
 
 ## Citation
 

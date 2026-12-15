@@ -14,11 +14,14 @@ authors:
     given-names: Said
     affiliation: "Mohammed VI Polytechnic University"
 repository-code: "https://github.com/saidchentouf33-tech/cogate"
-# After the first Zenodo release, uncomment and fill in the concept DOI:
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXX"
-#     description: "Concept DOI - always resolves to the latest version"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25239425"
+    description: "Concept DOI - always resolves to the latest version"
+  - type: doi
+    value: "10.5281/zenodo.25239426"
+    description: "DOI of release v0.1.0"
+doi: "10.5281/zenodo.25239425"
 license: MIT
 version: "0.1.0"
 keywords:
