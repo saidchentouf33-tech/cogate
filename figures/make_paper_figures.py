@@ -187,8 +187,15 @@ def figure_gate(pairs, inventory, out):
     return counts
 
 
-def figure_outcome(ranking, out):
-    """Fig. 3 - what the gate returns, and the ceiling it puts on size."""
+def figure_outcome(ranking, pairs, out):
+    """Fig. 3 - what the gate returns, and the ceiling it puts on size.
+
+    The ceiling is not read off the bars: it is computed here from the blocked
+    ordered pairs, so the annotation cannot drift from the table it describes.
+    """
+    blockers = {r["producer"] for r in pairs if r["verdict"] == "blocked"}
+    members = sorted({s for r in ranking for s in r["consortium"].split("+")})
+    innocent = [m for m in members if m not in blockers]
     gate = collections.Counter(r["gate"] for r in ranking)
     passed = gate["clear"] + gate["caution"]
     total = len(ranking)
@@ -236,22 +243,25 @@ def figure_outcome(ranking, out):
     # that pass. The gap is what compatibility costs.
     x = np.arange(len(sizes))
     ax_b.bar(x - 0.19, [enumerated[s] for s in sizes], 0.36,
-             color="#C9C9C9", label="enumerated", lw=0)
+             color="#C9C9C9", label="all possible combinations", lw=0)
     ax_b.bar(x + 0.19, [survived[s] for s in sizes], 0.36,
-             color=IMMUNITY, label="passed the gate", lw=0)
+             color=IMMUNITY, label="no blocked pair inside", lw=0)
     for i, size in enumerate(sizes):
         if survived[size]:
             ax_b.text(i + 0.19, survived[size] + 6, str(survived[size]),
                       ha="center", va="bottom", fontsize=7, color=IMMUNITY)
     # Headroom so the callout clears the tallest bar.
-    top = max(enumerated.values()) * 1.45
+    top = max(enumerated.values()) * 1.85
     ax_b.set_ylim(0, top)
     cut = sizes.index(biggest) + 0.5
     ax_b.axvline(cut, ls=(0, (3, 2)), lw=0.9, color=TRAIT)
     ax_b.annotate(
-        f"no combination of {biggest + 1} or\nmore members passes the gate",
-        (cut + 0.1, top * 0.34), xytext=(cut - 2.9, top * 0.84),
-        fontsize=7, color=TRAIT,
+        f"{len(innocent)} strains block no one, and are\n"
+        f"the largest set with no blocked pair;\n"
+        f"a {biggest + 1}th member has to be one of\n"
+        f"the {len(blockers)} that do block",
+        (cut + 0.08, top * 0.22), xytext=(-0.45, top * 0.99),
+        fontsize=7, color=TRAIT, ha="left", va="top",
         arrowprops=dict(arrowstyle="->", lw=0.7, color=TRAIT, shrinkB=3))
     ax_b.set_xticks(x)
     ax_b.set_xticklabels(sizes)
@@ -465,9 +475,10 @@ def main(argv=None):
                              read_tsv(args.data / needed[1]),
                              args.out / "Fig2_gate.png")
         ranking = read_tsv(args.data / needed[2])
+        pairs = read_tsv(args.data / needed[0])
         gate, survived, biggest = figure_outcome(
-            ranking, args.out / "Fig3_outcome.png")
-        shown = figure_ranking(ranking, read_tsv(args.data / needed[0]),
+            ranking, pairs, args.out / "Fig3_outcome.png")
+        shown = figure_ranking(ranking, pairs,
                                args.out / "Fig4_ranking.png")
 
     print(f"Fig2_gate.png      ordered pairs: "
