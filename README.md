@@ -252,7 +252,8 @@ and downloaded independently of GitHub.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25239425.svg)](https://doi.org/10.5281/zenodo.25239425)
 
 The DOI above is the concept DOI: it always resolves to the newest archived
-release. Release v0.1.0 on its own is [10.5281/zenodo.25239426](https://doi.org/10.5281/zenodo.25239426).
+release, and it is the one to cite. Each release also gets a DOI of its own,
+listed on the Zenodo record.
 
 ## Citation
 
