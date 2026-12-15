@@ -179,6 +179,14 @@ def read_gff3(path: Path) -> list[dict]:
     return feats
 
 
+class NoAnnotationColumns(Exception):
+    """Raised when a table carries neither a gene nor a product column."""
+
+    def __init__(self, path: Path, columns: list[str]):
+        super().__init__(str(path))
+        self.path, self.columns = path, columns
+
+
 def read_table(path: Path) -> list[dict]:
     with open(path, encoding="utf-8", errors="replace", newline="") as fh:
         raw = fh.readlines()
@@ -195,8 +203,11 @@ def read_table(path: Path) -> list[dict]:
     reader = csv.DictReader(lines, delimiter=delim)
     cols = map_columns(reader.fieldnames or [])
     if "gene" not in cols and "product" not in cols:
-        sys.exit(f"error: {path.name}: no gene or product column found.\n"
-                 f"       columns: {reader.fieldnames}")
+        # Not an annotation table. Annotators write companion files beside the
+        # main one - Bakta 1.12 alone writes <name>.hypotheticals.tsv and
+        # <name>.inference.tsv - and a glob picks them all up. Signal rather
+        # than exit, so the caller can skip them and carry on.
+        raise NoAnnotationColumns(path, reader.fieldnames or [])
     return [{c: (row.get(col) or "").strip() for c, col in cols.items()} for row in reader]
 
 
@@ -445,18 +456,6 @@ def main() -> None:
 
     paths = [Path(a) for a in args.annotations]
 
-    # Bakta writes a companion table per sample, <name>.hypotheticals.tsv, whose
-    # columns are different and which carries no gene or product field. A plain
-    # glob picks it up alongside the real annotation, so drop it here rather than
-    # failing: the user's shell glob is not the place to encode that detail.
-    companions = [x for x in paths if x.name.endswith(".hypotheticals.tsv")]
-    if companions:
-        paths = [x for x in paths if x not in companions]
-        print(f"[gene_assessment] ignoring {len(companions)} "
-              f"*.hypotheticals.tsv companion table(s)", file=sys.stderr)
-    if not paths:
-        sys.exit("error: no annotation files left after ignoring companion tables")
-
     missing = [str(x) for x in paths if not x.is_file()]
     if missing:
         sys.exit(f"error: annotation file(s) not found: {', '.join(missing)}")
@@ -477,12 +476,26 @@ def main() -> None:
             sys.exit(f"error: objective panel not found: {q}")
         objective += load_panel(q, "O")
 
-    annotations = {}
+    annotations, skipped = {}, []
     for name, path in zip(names, paths):
-        feats = load_annotation(path)
+        try:
+            feats = load_annotation(path)
+        except NoAnnotationColumns as exc:
+            skipped.append(exc)
+            continue
         if not feats:
             sys.exit(f"error: no features parsed from {path}")
         annotations[name] = feats
+
+    if skipped:
+        print(f"[gene_assessment] ignoring {len(skipped)} file(s) with no gene "
+              f"or product column: " +
+              ", ".join(sorted(x.path.name for x in skipped)[:4]) +
+              (" ..." if len(skipped) > 4 else ""), file=sys.stderr)
+    if not annotations:
+        x = skipped[0]
+        sys.exit(f"error: none of the inputs is an annotation table.\n"
+                 f"       {x.path.name} has columns: {x.columns}")
     assess(core, objective, annotations, Path(args.outdir))
 
 
