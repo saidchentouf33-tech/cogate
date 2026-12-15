@@ -285,6 +285,22 @@ EVIDENCE = {"uncountered": ("#F6D2CE", "#C0504D"),
 GENUS_FILL = {"gram_negative": ("#D3E6F5", "#4A7FA8"),
               "pseudomonas": ("#CFE9E3", "#3D8C7C"),
               "gram_positive": ("#F0DCE8", "#9C5E88")}
+# Species and strain kept apart so the species can be set in italics, as the
+# nomenclature requires, while the strain designation stays roman. The genus is
+# abbreviated to its initial: written out, a four-member row needs 109 units of
+# a 96-unit panel.
+BINOMIAL = {
+    "Bsubtilis_168": ("B. subtilis", "168"),
+    "Bvelezensis_FZB42": ("B. velezensis", "FZB42"),
+    "Bamyloliquefaciens_DSM7": ("B. amyloliquefaciens", "DSM 7"),
+    "Bcereus_ATCC14579": ("B. cereus", "ATCC 14579"),
+    "Ppolymyxa_E681": ("P. polymyxa", "E681"),
+    "Pprotegens_CHA0": ("P. protegens", "CHA0"),
+    "Pprotegens_Pf5": ("P. protegens", "Pf-5"),
+    "Pfluorescens_SBW25": ("P. fluorescens", "SBW25"),
+    "Pputida_KT2440": ("P. putida", "KT2440"),
+    "Avinelandii_DJ": ("A. vinelandii", "DJ"),
+}
 SHOWN_RANKS = (1, 2, 4, 12, 13, 17)
 SHOWN_PAIRS = [("Avinelandii_DJ", "Ppolymyxa_E681"),
                ("Ppolymyxa_E681", "Avinelandii_DJ"),
@@ -317,6 +333,19 @@ def _chip(ax, x, y, text, fc, ec, h=2.5, fs=7, italic=False, bold=False):
     return w
 
 
+def _strain_chip(ax, x, y, strain, h=2.5, fs=7):
+    """Species in italics, strain designation roman, in one rounded label."""
+    species, designation = BINOMIAL[strain]
+    fc, ec = _genus_colour(strain)
+    w = (len(species) + 1 + len(designation)) * 0.92 + 2.1
+    _box(ax, x, y - h / 2, w, h, fc, ec, lw=0.8, r=0.9, z=3)
+    # Each word becomes its own mathtext run, joined by ordinary spaces: a
+    # space inside one run is a mathtext space and renders too wide.
+    label = " ".join(r"$\it{%s}$" % w for w in species.split()) + " " + designation
+    ax.text(x + w / 2, y, label, ha="center", va="center", fontsize=fs, zorder=4)
+    return w
+
+
 def figure_ranking(ranking, pairs, out):
     """Fig. 4 - the ranking the gate produces, and the genes behind it."""
     by_rank = {int(r["rank"]): r for r in ranking if int(r["rank"]) in SHOWN_RANKS}
@@ -337,25 +366,24 @@ def figure_ranking(ranking, pairs, out):
     ax.text(7.0, 95.2, "every combination shown passes; the gate status is "
             "decided before the score is read",
             fontsize=7.5, style="italic", color="#6B6B6B", va="bottom")
-    for label, x in (("rank", 5.0), ("members", 12.0), ("gate", 58.0),
-                     ("objective coverage", 70.0)):
+    for label, x in (("rank", 4.0), ("bacteria strain", 8.0), ("gate", 83.0)):
         ax.text(x, 92.0, label, fontsize=7, color="#6B6B6B", va="center")
+    ax.text(96.5, 92.0, "coverage", fontsize=7, color="#6B6B6B",
+            va="center", ha="right")
 
     y = 87.0
     for rank in SHOWN_RANKS:
         row = by_rank[rank]
-        ax.text(6.0, y, f"#{rank}", fontsize=8, weight="bold",
+        ax.text(5.2, y, f"#{rank}", fontsize=8, weight="bold",
                 ha="center", va="center")
-        x = 10.5
+        x = 8.0
         for member in row["consortium"].split("+"):
-            x += _chip(ax, x, y, SHORT[member], *_genus_colour(member)) + 1.0
-        _chip(ax, 57.0, y, row["gate"], *VERDICT_FILL[row["gate"]],
+            x += _strain_chip(ax, x, y, member) + 0.8
+        _chip(ax, 83.0, y, row["gate"], *VERDICT_FILL[row["gate"]],
               h=2.6, bold=True)
         coverage = float(row["objective_coverage"])
-        _box(ax, 70.0, y - 1.1, 22.0, 2.2, "#ECECEC", "none", lw=0, r=0.6, z=2)
-        _box(ax, 70.0, y - 1.1, 22.0 * coverage, 2.2,
-             VERDICT_FILL[row["gate"]][1], "none", lw=0, r=0.6, z=3)
-        ax.text(93.0, y, f"{coverage:.3f}", fontsize=7, va="center")
+        ax.text(96.5, y, f"{coverage:.3f}", fontsize=8, va="center", ha="right",
+                weight="bold", color=VERDICT_FILL[row["gate"]][1])
         # Extra room between the clear block and the caution block, so the
         # boundary below has somewhere to sit.
         y -= 8.0 if rank == 12 else 5.4
@@ -366,25 +394,21 @@ def figure_ranking(ranking, pairs, out):
             "clear", fontsize=7, color="#A8571A", va="top")
 
     # ---- (b) the gene evidence -----------------------------------------
-    _box(ax, 2, 8.0, 96, 41, PANEL_BG, PANEL_EDGE, lw=1.2, ls=(0, (5, 3)),
+    _box(ax, 2, 3.0, 96, 46, PANEL_BG, PANEL_EDGE, lw=1.2, ls=(0, (5, 3)),
          r=0.015, z=1)
     ax.text(2.2, 50.2, "(b)", fontsize=10, weight="bold", va="bottom")
     ax.text(7.0, 50.2, "The gene evidence behind each verdict, for one ordered "
             "pair at a time", fontsize=9, va="bottom")
-    ax.text(7.0, 47.0, "read as: can the target live beside the producer? the "
-            "verdict follows from the genes on the right",
-            fontsize=7.5, style="italic", color="#6B6B6B", va="bottom")
-
-    y = 40.5
+    y = 42.0
     for producer, target in SHOWN_PAIRS:
         row = by_pair[(producer, target)]
-        w = _chip(ax, 5.0, y, SHORT[producer], *_genus_colour(producer))
+        w = _strain_chip(ax, 5.0, y, producer)
         ax.annotate("", xy=(5.0 + w + 4.2, y), xytext=(5.0 + w + 0.6, y),
                     arrowprops=dict(arrowstyle="-|>", lw=1.0, color="#8A8A8A"))
-        _chip(ax, 5.0 + w + 5.0, y, SHORT[target], *_genus_colour(target))
-        _chip(ax, 31.8, y, row["verdict"], *VERDICT_FILL[row["verdict"]],
+        _strain_chip(ax, 5.0 + w + 5.0, y, target)
+        _chip(ax, 48.0, y, row["verdict"], *VERDICT_FILL[row["verdict"]],
               h=2.6, bold=True)
-        x = 44.0
+        x = 58.5
         for kind, column in (("uncountered", "uncountered_traits"),
                              ("unresolved", "unresolved_traits"),
                              ("candidate", "candidate_traits"),
@@ -396,16 +420,16 @@ def figure_ranking(ranking, pairs, out):
                 if not gene:
                     continue
                 if x > 92:
-                    x, y = 44.0, y - 3.0
+                    x, y = 58.5, y - 3.0
                 x += _chip(ax, x, y, gene, *EVIDENCE[kind],
-                           h=2.4, fs=6.8, italic=True) + 0.8
-        y -= 5.6
+                           h=2.4, fs=7, italic=True) + 0.8
+        y -= 6.0
 
-    ax.text(5.0, 13.2, "gene evidence", fontsize=7, color="#6B6B6B",
+    ax.text(5.0, 8.5, "gene evidence", fontsize=7, color="#6B6B6B",
             va="center")
-    legend = ((14.2, (("uncountered", "uncountered - no determinant in the target"),
+    legend = ((9.5, (("uncountered", "uncountered - no determinant in the target"),
                       ("unresolved", "unresolved - none described in any organism"))),
-              (11.0, (("candidate", "candidate - the trait rests on thin evidence"),
+              (6.3, (("candidate", "candidate - the trait rests on thin evidence"),
                       ("countered", "countered - the target carries the determinant"))))
     for row_y, entries in legend:
         x = 22.0
