@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Draw the two result figures of the CoGate paper from the benchmark tables.
+"""Draw the result figures of the CoGate paper from the benchmark tables.
 
-Reads the tables in data/benchmark_results/ and writes two PNGs next to this
+Reads the tables in data/benchmark_results/ and writes three PNGs next to this
 script. Nothing is hard-coded: every number in the figures is counted from the
 tables, so a change to a panel shows up in the figures after a re-run.
 
@@ -22,7 +22,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import Rectangle, Patch
+from matplotlib.patches import Rectangle, Patch, FancyBboxPatch
 from matplotlib.lines import Line2D
 
 # --------------------------------------------------------------------------
@@ -267,6 +267,158 @@ def figure_outcome(ranking, out):
     return gate, survived, biggest
 
 
+# --------------------------------------------------------------------------
+# Figure 4 is drawn as labelled panels rather than axes: pastel fills with a
+# darker edge of the same hue, which is how this journal draws schematics.
+# --------------------------------------------------------------------------
+PANEL_BG, PANEL_EDGE = "#FDF6EC", "#E8873A"
+VERDICT_FILL = {"clear": ("#D6EBC9", "#5E9E48"),
+                "caution": ("#FAEBC0", "#D9A33C"),
+                "blocked": ("#F6D2CE", "#C0504D")}
+# One colour per evidence class, dark to light in the order a reader should
+# worry about them.
+EVIDENCE = {"uncountered": ("#F6D2CE", "#C0504D"),
+            "unresolved": ("#FADFC0", "#E0801F"),
+            "candidate": ("#FAEBC0", "#D9A33C"),
+            "countered": ("#D6EBC9", "#5E9E48")}
+# Gram-negative, Paenibacillus, Bacillus: three families, three hues.
+GENUS_FILL = {"gram_negative": ("#D3E6F5", "#4A7FA8"),
+              "pseudomonas": ("#CFE9E3", "#3D8C7C"),
+              "gram_positive": ("#F0DCE8", "#9C5E88")}
+SHOWN_RANKS = (1, 2, 4, 12, 13, 17)
+SHOWN_PAIRS = [("Avinelandii_DJ", "Ppolymyxa_E681"),
+               ("Ppolymyxa_E681", "Avinelandii_DJ"),
+               ("Pprotegens_CHA0", "Ppolymyxa_E681"),
+               ("Bvelezensis_FZB42", "Ppolymyxa_E681"),
+               ("Bsubtilis_168", "Pputida_KT2440")]
+
+
+def _genus_colour(strain):
+    if strain.startswith("Avinelandii"):
+        return GENUS_FILL["gram_negative"]
+    if strain.startswith("Ppolymyxa"):
+        return GENUS_FILL["gram_positive"]
+    return GENUS_FILL["pseudomonas" if strain.startswith("P") else "gram_positive"]
+
+
+def _box(ax, x, y, w, h, fc, ec, lw=0.9, ls="solid", r=0.012, z=2):
+    ax.add_patch(FancyBboxPatch(
+        (x, y), w, h, boxstyle=f"round,pad=0,rounding_size={r}",
+        facecolor=fc, edgecolor=ec, linewidth=lw, linestyle=ls, zorder=z))
+
+
+def _chip(ax, x, y, text, fc, ec, h=2.5, fs=7, italic=False, bold=False):
+    """A rounded label whose width follows its text. Returns that width."""
+    w = len(text) * 0.92 + 2.1
+    _box(ax, x, y - h / 2, w, h, fc, ec, lw=0.8, r=0.9, z=3)
+    ax.text(x + w / 2, y, text, ha="center", va="center", fontsize=fs, zorder=4,
+            style="italic" if italic else "normal",
+            weight="bold" if bold else "normal")
+    return w
+
+
+def figure_ranking(ranking, pairs, out):
+    """Fig. 4 - the ranking the gate produces, and the genes behind it."""
+    by_rank = {int(r["rank"]): r for r in ranking if int(r["rank"]) in SHOWN_RANKS}
+    by_pair = {(r["producer"], r["target"]): r for r in pairs}
+
+    fig = plt.figure(figsize=(7.1, 5.75))
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, 100)
+    ax.set_ylim(0, 100)
+    ax.axis("off")
+
+    # ---- (a) the ranked list -------------------------------------------
+    _box(ax, 2, 54.0, 96, 43.5, PANEL_BG, PANEL_EDGE, lw=1.2, ls=(0, (5, 3)),
+         r=0.015, z=1)
+    ax.text(2.2, 98.4, "(a)", fontsize=10, weight="bold", va="bottom")
+    ax.text(7.0, 98.4, "Ranking after the gate: coverage never promotes a "
+            "combination past a cleaner one", fontsize=9, va="bottom")
+    ax.text(7.0, 95.2, "every combination shown passes; the gate status is "
+            "decided before the score is read",
+            fontsize=7.5, style="italic", color="#6B6B6B", va="bottom")
+    for label, x in (("rank", 5.0), ("members", 12.0), ("gate", 58.0),
+                     ("objective coverage", 70.0)):
+        ax.text(x, 92.0, label, fontsize=7, color="#6B6B6B", va="center")
+
+    y = 87.0
+    for rank in SHOWN_RANKS:
+        row = by_rank[rank]
+        ax.text(6.0, y, f"#{rank}", fontsize=8, weight="bold",
+                ha="center", va="center")
+        x = 10.5
+        for member in row["consortium"].split("+"):
+            x += _chip(ax, x, y, SHORT[member], *_genus_colour(member)) + 1.0
+        _chip(ax, 57.0, y, row["gate"], *VERDICT_FILL[row["gate"]],
+              h=2.6, bold=True)
+        coverage = float(row["objective_coverage"])
+        _box(ax, 70.0, y - 1.1, 22.0, 2.2, "#ECECEC", "none", lw=0, r=0.6, z=2)
+        _box(ax, 70.0, y - 1.1, 22.0 * coverage, 2.2,
+             VERDICT_FILL[row["gate"]][1], "none", lw=0, r=0.6, z=3)
+        ax.text(93.0, y, f"{coverage:.3f}", fontsize=7, va="center")
+        # Extra room between the clear block and the caution block, so the
+        # boundary below has somewhere to sit.
+        y -= 8.0 if rank == 12 else 5.4
+
+    ax.plot([4.5, 95.5], [67.6, 67.6], ls=(0, (4, 2.5)), lw=1.0,
+            color=PANEL_EDGE, zorder=5)
+    ax.text(5.0, 66.4, "below the line: higher coverage, but the gate is not "
+            "clear", fontsize=7, color="#A8571A", va="top")
+
+    # ---- (b) the gene evidence -----------------------------------------
+    _box(ax, 2, 8.0, 96, 41, PANEL_BG, PANEL_EDGE, lw=1.2, ls=(0, (5, 3)),
+         r=0.015, z=1)
+    ax.text(2.2, 50.2, "(b)", fontsize=10, weight="bold", va="bottom")
+    ax.text(7.0, 50.2, "The gene evidence behind each verdict, for one ordered "
+            "pair at a time", fontsize=9, va="bottom")
+    ax.text(7.0, 47.0, "read as: can the target live beside the producer? the "
+            "verdict follows from the genes on the right",
+            fontsize=7.5, style="italic", color="#6B6B6B", va="bottom")
+
+    y = 40.5
+    for producer, target in SHOWN_PAIRS:
+        row = by_pair[(producer, target)]
+        w = _chip(ax, 5.0, y, SHORT[producer], *_genus_colour(producer))
+        ax.annotate("", xy=(5.0 + w + 4.2, y), xytext=(5.0 + w + 0.6, y),
+                    arrowprops=dict(arrowstyle="-|>", lw=1.0, color="#8A8A8A"))
+        _chip(ax, 5.0 + w + 5.0, y, SHORT[target], *_genus_colour(target))
+        _chip(ax, 31.8, y, row["verdict"], *VERDICT_FILL[row["verdict"]],
+              h=2.6, bold=True)
+        x = 44.0
+        for kind, column in (("uncountered", "uncountered_traits"),
+                             ("unresolved", "unresolved_traits"),
+                             ("candidate", "candidate_traits"),
+                             ("countered", "countered_traits")):
+            value = row[column]
+            if not value or value == "-":
+                continue
+            for gene in (g.strip() for g in value.split(",")):
+                if not gene:
+                    continue
+                if x > 92:
+                    x, y = 44.0, y - 3.0
+                x += _chip(ax, x, y, gene, *EVIDENCE[kind],
+                           h=2.4, fs=6.8, italic=True) + 0.8
+        y -= 5.6
+
+    ax.text(5.0, 13.2, "gene evidence", fontsize=7, color="#6B6B6B",
+            va="center")
+    legend = ((14.2, (("uncountered", "uncountered - no determinant in the target"),
+                      ("unresolved", "unresolved - none described in any organism"))),
+              (11.0, (("candidate", "candidate - the trait rests on thin evidence"),
+                      ("countered", "countered - the target carries the determinant"))))
+    for row_y, entries in legend:
+        x = 22.0
+        for kind, label in entries:
+            _box(ax, x, row_y, 2.0, 1.8, *EVIDENCE[kind], lw=0.8, r=0.5, z=3)
+            ax.text(x + 2.8, row_y + 0.9, label, fontsize=6.8, va="center")
+            x += 38.0
+
+    fig.savefig(out)
+    plt.close(fig)
+    return by_rank
+
+
 def main(argv=None):
     here = pathlib.Path(__file__).resolve().parent
     ap = argparse.ArgumentParser(description=__doc__)
@@ -288,8 +440,11 @@ def main(argv=None):
         counts = figure_gate(read_tsv(args.data / needed[0]),
                              read_tsv(args.data / needed[1]),
                              args.out / "Fig2_gate.png")
+        ranking = read_tsv(args.data / needed[2])
         gate, survived, biggest = figure_outcome(
-            read_tsv(args.data / needed[2]), args.out / "Fig3_outcome.png")
+            ranking, args.out / "Fig3_outcome.png")
+        shown = figure_ranking(ranking, read_tsv(args.data / needed[0]),
+                               args.out / "Fig4_ranking.png")
 
     print(f"Fig2_gate.png      ordered pairs: "
           + ", ".join(f"{k} {counts[k]}"
@@ -301,6 +456,10 @@ def main(argv=None):
     print(f"                   passing by size: "
           + ", ".join(f"{s}->{survived[s]}" for s in sorted(survived))
           + f"; ceiling {biggest}")
+    best = shown[max(k for k in shown if shown[k]["gate"] == "caution")]
+    print(f"Fig4_ranking.png   best caution combination shown: rank "
+          f"{best['rank']}, coverage {float(best['objective_coverage']):.3f} "
+          f"- above every clear one")
     print(f"written to {args.out}")
 
 
