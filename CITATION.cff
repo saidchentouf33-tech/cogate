@@ -13,7 +13,7 @@ authors:
   - family-names: Chentouf
     given-names: Said
     affiliation: "Mohammed VI Polytechnic University"
-repository-code: "https://github.com/saidchentouf33-tech/consortium-design-screening"
+repository-code: "https://github.com/saidchentouf33-tech/cogate"
 # After the first Zenodo release, uncomment and fill in the concept DOI:
 # identifiers:
 #   - type: doi
