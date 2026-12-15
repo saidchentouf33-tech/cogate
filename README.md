@@ -186,10 +186,20 @@ free to download and reuse under the MIT licence.
 | Objective panel (phosphate / PGPR), 166 rows | `panels/panel_objective_phosphate_pgpr.tsv` |
 | Ten-genome benchmark: accessions and fetch script | `examples/benchmark_set.md`, `examples/fetch_benchmark_genomes.sh` |
 | Benchmark results, all twelve output tables | `data/benchmark_results/` |
+| Code that draws the paper's result figures | `figures/make_paper_figures.py` |
 
 The panels are plain tab-separated files. Open them in a spreadsheet, edit a
 weight, add a row for a system your organisms use, and pass the file back with
 `--panel` or `--objective`. Nothing is compiled in.
+
+`figures/make_paper_figures.py` redraws Figures 2 and 3 of the paper straight
+from those tables. Every number in them is counted at draw time rather than
+typed in, so editing a panel and re-running the pipeline updates the figures
+too. It needs only matplotlib and numpy:
+
+```
+python3 figures/make_paper_figures.py
+```
 
 `data/benchmark_results/` holds the output of a full run over ten complete
 public genomes, so the numbers in the paper can be checked, and a change to a
