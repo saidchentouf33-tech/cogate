@@ -103,7 +103,7 @@ O	O5	Fe_Zn_acquisition	siderophore_hydroxamate	iucA	iucB,iucC,iucD,iutA	-	K03895
 O	O5	Fe_Zn_acquisition	siderophore_hydroxamate	desA	desB,desC,desD	-	K04783	desferrioxamine biosynthesis|desferrioxamine E synthase	biosynthesis	2	-	-	Typical of Streptomyces and Nocardiopsis; the actinobacterial contribution to a consortium
 O	O5	Fe_Zn_acquisition	siderophore_catecholate	entA	entB,entC,entD,entE,entF	-	K02361	enterobactin synthase|isochorismate synthase	biosynthesis	2	-	-	
 O	O5	Fe_Zn_acquisition	siderophore_catecholate	dhbA	dhbB,dhbC,dhbE,dhbF,vibB	-	K04780	bacillibactin|2,3-dihydroxybenzoate	biosynthesis	3	-	-	Bacillibactin is the main Bacillus siderophore; a good complementary trait to a Pseudomonas member
-O	O5	Fe_Zn_acquisition	siderophore_mixed	pvdA	pvdD,pvdH,pvdJ,pvdL,pvdS	-	K15063	pyoverdine biosynthesis	biosynthesis	3	-	-	Pyoverdine has the highest known Fe3+ affinity; it is also a competitive weapon against other members
+O	O5	Fe_Zn_acquisition	siderophore_mixed	pvdA	pvdD,pvdH,pvdJ,pvdL,pvdS	-	K15063	pyoverdine biosynthesis	biosynthesis	3	-	-	Pyoverdine has the highest known Fe3+ affinity; it is also a competitive trait against other members
 O	O5	Fe_Zn_acquisition	siderophore_mixed	pchA	pchB,pchC,pchD,pchE,pchF	-	K12238	pyochelin biosynthesis|salicylate biosynthesis	biosynthesis	2	-	-	
 O	O5	Fe_Zn_acquisition	siderophore_carboxylate	rhbA	rhbB,rhbC,rhbD,rhbE,rhbF	-	-	rhizobactin|rhizoferrin	biosynthesis	2	-	-	Carboxylate siderophores stay functional at high pH and high Ca
 O	O5	Fe_Zn_acquisition	siderophore_carboxylate	acsA	acsB,acsC,acsD,acsE,acsF	-	-	achromobactin biosynthesis	biosynthesis	1	-	-	

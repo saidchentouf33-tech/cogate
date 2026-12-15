@@ -9,7 +9,7 @@ question first, from annotated genomes, in two layers.
 
   Group 1, the compatibility gate   mandatory, fixed, domain-independent.
                                     For every ORDERED pair A -> B, is each
-                                    weapon A carries met by cognate immunity
+                                    antagonistic trait A carries met by cognate immunity
                                     in B? Combinations containing an
                                     unprotected pair are REMOVED, not scored
                                     down.

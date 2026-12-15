@@ -4,7 +4,7 @@
 
 ## Why this step exists
 
-The gate decides whether a target is protected against a producer's weapon by
+The gate decides whether a target is protected against a producer's antagonistic trait by
 looking for immunity genes in the target's **annotation**. That is the weakest
 link in the pipeline, for a specific reason: immunity determinants are small
 (often under 100 aa) and fast-evolving, which is precisely the profile of a
@@ -16,7 +16,7 @@ the pair is blocked for no biological reason.
 This matters more in a gate than in a trait table, because the two kinds of
 annotation error are not symmetric — they push the same way:
 
-- a **false weapon** call removes a strain from every combination it appears in
+- a **false antagonistic trait** call removes a strain from every combination it appears in
 - a **missed immunity** call also removes a strain, by blocking a pair that
   would in fact be fine
 
@@ -110,5 +110,5 @@ is not proof of one.
 
 And sequence similarity is still not function. A protein 55% identical to a
 known immunity determinant may be inactive. This step raises the accuracy of
-the gate; it does not reach the phenotype. The co-culture assay remains the
-arbiter.
+the gate; it does not reach the phenotype. Gene content describes genomes,
+not what the organisms do when they meet.

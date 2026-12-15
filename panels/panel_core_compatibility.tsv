@@ -8,10 +8,10 @@
 #
 # The directional model
 # --------------------
-# A weapon only matters if the partner is vulnerable to it. For every offensive
+# An antagonistic trait only matters if the partner is vulnerable to it. For every antagonistic
 # system detected in strain A, the pipeline asks whether strain B carries either
 # the cognate immunity determinant or a general resistance mechanism covering
-# that weapon class. If B carries neither, the pair is scored as predicted
+# that antagonism class. If B carries neither, the pair is scored as predicted
 # inhibition of B by A, and a consortium containing both is gated, not merely
 # penalised.
 #
@@ -27,34 +27,34 @@
 # role           offensive | immunity | resistance | signalling | quenching |
 #                exploitation | gate | qc
 # weight         1 supporting, 2 informative, 3 diagnostic
-# system_class   weapon class token; offensive and immunity rows share a token
-# counters       for immunity and resistance rows: weapon classes neutralised;
+# system_class   antagonism class token; antagonistic and immunity rows share a token
+# counters       for immunity and resistance rows: antagonism classes neutralised;
 #                * means broad protection across classes
 # notes          what it means, and how confident the immunity assignment is
 layer	group_id	group	submodule	gene	aliases	ec	ko	product_regex	role	weight	system_class	counters	notes	min_loci
-C	C1	Offensive_systems	lipopeptide	srfAA	srfAB,srfAC,srfAD,sfp	-	-	surfactin synthase|surfactin	offensive	3	lipopeptide_surfactin	-	Surfactin lyses competing membranes and drives swarming; one of the commonest Bacillus weapons	2
-C	C1	Offensive_systems	lipopeptide	fenA	fenB,fenC,fenD,fenE,ppsB,ppsC,ppsD,ppsE	-	-	fengycin|plipastatin synthase	offensive	3	lipopeptide_fengycin	-	Strongly antifungal, also active against some bacteria	2
-C	C1	Offensive_systems	lipopeptide	ituA	ituB,ituC,ituD,mycA,mycB,mycC,bmyA,bmyB,bmyC	-	-	iturin|mycosubtilin|bacillomycin synthase	offensive	3	lipopeptide_iturin	-	-	2
-C	C1	Offensive_systems	bacteriocin_lanthipeptide	spaS	spaC,spaB,spaT	-	-	subtilin(?!.*(regulat|immunity|transport))	offensive	3	lanthipeptide_subtilin	-	Lanthipeptides act at nanomolar range; immunity is operon-encoded and near-essential for a partner	2
-C	C1	Offensive_systems	bacteriocin_lanthipeptide	nisA	nisB,nisC,nisT	-	-	nisin	offensive	3	lanthipeptide_nisin	-	-	2
-C	C1	Offensive_systems	bacteriocin_sactipeptide	sboA	albA,albC	-	-	subtilosin	offensive	3	sactipeptide_subtilosin	-	-	2
-C	C1	Offensive_systems	bacteriocin_glycocin	sunA	-	-	-	sublancin	offensive	2	glycocin_sublancin	-	-	1
-C	C1	Offensive_systems	bacteriocin_classII	plnA	plnE,plnF,plnJ,plnK	-	-	plantaricin	offensive	2	classII_plantaricin	-	-	2
-C	C1	Offensive_systems	bacteriocin_classII	pedA	papA	-	-	pediocin	offensive	2	classII_pediocin	-	-	1
-C	C1	Offensive_systems	bacteriocin_classII	lcnA	lcnB,lcnM	-	-	lactococcin	offensive	1	classII_lactococcin	-	-	1
-C	C1	Offensive_systems	bacteriocin_colicin	cea	cia,cba,cma,ceaB	-	-	colicin(?!.*(production|import|uptake|immunity|tolerance|receptor))	offensive	3	colicin	-	Colicins kill related Gram-negatives; immunity is plasmid-encoded and strain-specific	2
-C	C1	Offensive_systems	bacteriocin_microcin	mcjA	mchB,cvaC	-	-	microcin(?!.*(immunity|resistance))	offensive	2	microcin	-	-	2
-C	C1	Offensive_systems	tailocin	rpcA	-	-	-	R-type pyocin|tailocin|phage tail-like bacteriocin	offensive	2	tailocin	-	Contractile tailocins kill close relatives and leave no immunity in the target unless it is a sibling	2
-C	C1	Offensive_systems	antibiotic_polyketide	phlD	phlA,phlB,phlC,phlF	-	-	2,4-diacetylphloroglucinol|DAPG	offensive	3	antibiotic_dapg	-	DAPG inhibits fungi and many bacteria, including other inoculant members	2
-C	C1	Offensive_systems	antibiotic_polyketide	pltA	pltB,pltC,pltD,pltE,pltF,pltG	-	-	pyoluteorin	offensive	2	antibiotic_pyoluteorin	-	-	2
-C	C1	Offensive_systems	antibiotic_phenazine	phzA	phzB,phzC,phzD,phzE,phzG,phzM,phzS	-	-	phenazine	offensive	2	antibiotic_phenazine	-	Redox-active; toxicity depends on the target's oxidative defences as much as on efflux	3
-C	C1	Offensive_systems	antibiotic_pyrrolnitrin	prnA	prnB,prnC,prnD	-	-	pyrrolnitrin	offensive	2	antibiotic_pyrrolnitrin	-	-	2
-C	C1	Offensive_systems	antibiotic_dipeptide	bacA	bacB,bacC,bacD,bacE	-	-	bacilysin	offensive	2	antibiotic_bacilysin	-	-	2
-C	C1	Offensive_systems	antibiotic_polyketide	dfnA	dfnD,dfnM,baeJ,baeL	-	-	difficidin|bacillaene	offensive	2	antibiotic_difficidin	-	-	2
-C	C1	Offensive_systems	volatile_toxin	hcnA	hcnB,hcnC	4.99.1.-	-	hydrogen cyanide synthase	offensive	3	volatile_hcn	-	HCN is a diffusible respiratory poison: it reaches partners with no contact and no uptake step	2
-C	C1	Offensive_systems	secretion_T6SS	tssB	tssA,tssC,tssE,tssF,tssG,tssJ,tssK,tssL,tssM,clpV	-	K11891	type VI secretion system protein|TssB|TssM	offensive	3	t6ss	-	A complete T6SS kills neighbouring Gram-negatives on contact unless they carry the cognate immunity protein	3
-C	C1	Offensive_systems	secretion_T6SS	vgrG	hcp,tse,tae,tle,tde	-	K11904	type VI secretion system effector|VgrG|Hcp	offensive	2	t6ss	-	-	3
-C	C1	Offensive_systems	contact_CDI	cdiA	cdiB	-	-	contact-dependent inhibition protein CdiA|CdiB	offensive	3	cdi	-	-	2
+C	C1	Antagonistic_systems	lipopeptide	srfAA	srfAB,srfAC,srfAD,sfp	-	-	surfactin synthase|surfactin	antagonism	3	lipopeptide_surfactin	-	Surfactin lyses competing membranes and drives swarming; one of the commonest Bacillus antagonistic traits	2
+C	C1	Antagonistic_systems	lipopeptide	fenA	fenB,fenC,fenD,fenE,ppsB,ppsC,ppsD,ppsE	-	-	fengycin|plipastatin synthase	antagonism	3	lipopeptide_fengycin	-	Strongly antifungal, also active against some bacteria	2
+C	C1	Antagonistic_systems	lipopeptide	ituA	ituB,ituC,ituD,mycA,mycB,mycC,bmyA,bmyB,bmyC	-	-	iturin|mycosubtilin|bacillomycin synthase	antagonism	3	lipopeptide_iturin	-	-	2
+C	C1	Antagonistic_systems	bacteriocin_lanthipeptide	spaS	spaC,spaB,spaT	-	-	subtilin(?!.*(regulat|immunity|transport))	antagonism	3	lanthipeptide_subtilin	-	Lanthipeptides act at nanomolar range; immunity is operon-encoded and near-essential for a partner	2
+C	C1	Antagonistic_systems	bacteriocin_lanthipeptide	nisA	nisB,nisC,nisT	-	-	nisin	antagonism	3	lanthipeptide_nisin	-	-	2
+C	C1	Antagonistic_systems	bacteriocin_sactipeptide	sboA	albA,albC	-	-	subtilosin	antagonism	3	sactipeptide_subtilosin	-	-	2
+C	C1	Antagonistic_systems	bacteriocin_glycocin	sunA	-	-	-	sublancin	antagonism	2	glycocin_sublancin	-	-	1
+C	C1	Antagonistic_systems	bacteriocin_classII	plnA	plnE,plnF,plnJ,plnK	-	-	plantaricin	antagonism	2	classII_plantaricin	-	-	2
+C	C1	Antagonistic_systems	bacteriocin_classII	pedA	papA	-	-	pediocin	antagonism	2	classII_pediocin	-	-	1
+C	C1	Antagonistic_systems	bacteriocin_classII	lcnA	lcnB,lcnM	-	-	lactococcin	antagonism	1	classII_lactococcin	-	-	1
+C	C1	Antagonistic_systems	bacteriocin_colicin	cea	cia,cba,cma,ceaB	-	-	colicin(?!.*(production|import|uptake|immunity|tolerance|receptor))	antagonism	3	colicin	-	Colicins kill related Gram-negatives; immunity is plasmid-encoded and strain-specific	2
+C	C1	Antagonistic_systems	bacteriocin_microcin	mcjA	mchB,cvaC	-	-	microcin(?!.*(immunity|resistance))	antagonism	2	microcin	-	-	2
+C	C1	Antagonistic_systems	tailocin	rpcA	-	-	-	R-type pyocin|tailocin|phage tail-like bacteriocin	antagonism	2	tailocin	-	Contractile tailocins kill close relatives and leave no immunity in the target unless it is a sibling	2
+C	C1	Antagonistic_systems	antibiotic_polyketide	phlD	phlA,phlB,phlC,phlF	-	-	2,4-diacetylphloroglucinol|DAPG	antagonism	3	antibiotic_dapg	-	DAPG inhibits fungi and many bacteria, including other inoculant members	2
+C	C1	Antagonistic_systems	antibiotic_polyketide	pltA	pltB,pltC,pltD,pltE,pltF,pltG	-	-	pyoluteorin	antagonism	2	antibiotic_pyoluteorin	-	-	2
+C	C1	Antagonistic_systems	antibiotic_phenazine	phzA	phzB,phzC,phzD,phzE,phzG,phzM,phzS	-	-	phenazine	antagonism	2	antibiotic_phenazine	-	Redox-active; toxicity depends on the target's oxidative defences as much as on efflux	3
+C	C1	Antagonistic_systems	antibiotic_pyrrolnitrin	prnA	prnB,prnC,prnD	-	-	pyrrolnitrin	antagonism	2	antibiotic_pyrrolnitrin	-	-	2
+C	C1	Antagonistic_systems	antibiotic_dipeptide	bacA	bacB,bacC,bacD,bacE	-	-	bacilysin	antagonism	2	antibiotic_bacilysin	-	-	2
+C	C1	Antagonistic_systems	antibiotic_polyketide	dfnA	dfnD,dfnM,baeJ,baeL	-	-	difficidin|bacillaene	antagonism	2	antibiotic_difficidin	-	-	2
+C	C1	Antagonistic_systems	volatile_toxin	hcnA	hcnB,hcnC	4.99.1.-	-	hydrogen cyanide synthase	antagonism	3	volatile_hcn	-	HCN is a diffusible respiratory poison: it reaches partners with no contact and no uptake step	2
+C	C1	Antagonistic_systems	secretion_T6SS	tssB	tssA,tssC,tssE,tssF,tssG,tssJ,tssK,tssL,tssM,clpV	-	K11891	type VI secretion system protein|TssB|TssM	antagonism	3	t6ss	-	A complete T6SS kills neighbouring Gram-negatives on contact unless they carry the cognate immunity protein	3
+C	C1	Antagonistic_systems	secretion_T6SS	vgrG	hcp,tse,tae,tle,tde	-	K11904	type VI secretion system effector|VgrG|Hcp	antagonism	2	t6ss	-	-	3
+C	C1	Antagonistic_systems	contact_CDI	cdiA	cdiB	-	-	contact-dependent inhibition protein CdiA|CdiB	antagonism	3	cdi	-	-	2
 C	C2	Cognate_immunity	lanthipeptide_immunity	spaI	spaF,spaE,spaG	-	-	subtilin immunity|SpaI|lantibiotic ABC transporter	immunity	3	lanthipeptide_subtilin	lanthipeptide_subtilin	Operon-encoded immunity; its absence in a partner is the clearest prediction of inhibition in this panel	1
 C	C2	Cognate_immunity	lanthipeptide_immunity	nisI	nisF,nisE,nisG	-	-	nisin immunity	immunity	3	lanthipeptide_nisin	lanthipeptide_nisin	-	1
 C	C2	Cognate_immunity	sactipeptide_immunity	albF	albG,albD	-	-	subtilosin immunity|AlbF|AlbG	immunity	2	sactipeptide_subtilosin	sactipeptide_subtilosin	Immunity assignment less firmly established than for lanthipeptides	1
@@ -79,7 +79,7 @@ C	C3	General_resistance	efflux_ABC	macB	macA,bceAB,yvcRS	-	-	macrolide ABC trans
 C	C3	General_resistance	oxidative_defence	katA	katE,sodA,sodB,ahpC	-	-	catalase|superoxide dismutase|alkyl hydroperoxide reductase	resistance	1	-	antibiotic_phenazine	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection	1
 C	C3	General_resistance	enzymatic_inactivation	bla	ampC,blaZ,oxa	3.5.2.6	-	beta-lactamase	resistance	1	-	-	Reported for the record and for the admissibility gate rather than for consortium compatibility	1
 C	C3	General_resistance	target_modification	ermB	ermC,tetM,vanA,cat,aac,aph	-	-	erm|tet|van|chloramphenicol acetyltransferase|aminoglycoside	resistance	1	-	-	Acquired resistance is an admissibility concern; see C7	1
-C	C4	Signalling	AHL_quorum_sensing	luxI	lasI,rhlI,cepI,traI,phzI	2.3.1.184	-	acyl-homoserine-lactone synthase|LuxI family	signalling	2	ahl_qs	-	Many weapons and traits are quorum-regulated, so signalling genes decide whether they are expressed at all	1
+C	C4	Signalling	AHL_quorum_sensing	luxI	lasI,rhlI,cepI,traI,phzI	2.3.1.184	-	acyl-homoserine-lactone synthase|LuxI family	signalling	2	ahl_qs	-	Many antagonistic traits are quorum-regulated, so signalling genes decide whether they are expressed at all	1
 C	C4	Signalling	AHL_quorum_sensing	luxR	lasR,rhlR,cepR,traR	-	K10913	LuxR family transcriptional regulator|AHL receptor	signalling	1	ahl_qs	-	Orphan LuxR receivers let a strain eavesdrop on a partner's signals	1
 C	C4	Signalling	peptide_quorum_sensing	agrA	agrB,agrC,agrD	-	-	accessory gene regulator|AgrBDCA	signalling	1	peptide_qs	-	-	1
 C	C4	Signalling	peptide_quorum_sensing	comQ	comX,comP,comA	-	-	ComQ|ComX pheromone|competence regulator	signalling	1	peptide_qs	-	Governs surfactin and competence in Bacillus; cross-talk between members can be constructive or disruptive	1
@@ -96,7 +96,7 @@ C	C7	Admissibility_gate	enterotoxin	hblA	hblC,hblD,hblB	-	-	hemolysin BL|HBL	gat
 C	C7	Admissibility_gate	enterotoxin	cytK	entFM,bceT,piplc	-	-	cytotoxin K|enterotoxin FM	gate	3	-	-	-	1
 C	C7	Admissibility_gate	emetic_toxin	cesA	cesB,cesC,cesD	-	-	cereulide synthetase	gate	3	-	-	-	1
 C	C7	Admissibility_gate	toxin_regulator	plcR	papR	-	-	transcriptional activator PlcR|PapR	gate	2	-	-	Switches the toxin genes on; report with them	1
-C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	hrpZ,hrcV,hrpL,sctC	-	-	^(?!.*flagell).*(type III secretion system|hrp pilus)	gate	3	-	-	A plant-pathogen injectisome disqualifies the strain; distinguish it from the homologous flagellar export apparatus before acting	2
+C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	hrpZ,hrcV,hrpL,sctC	-	-	^(?!.*flagell).*(type III secretion system|hrp pilus)	gate	2	-	-	A type III secretion injectisome is machinery, not a virulence determinant on its own: non-pathogenic rhizosphere strains such as Pseudomonas fluorescens SBW25 carry a complete one. Reported for review; the veto is reserved for the effectors and toxins it would deliver.	2
 C	C7	Admissibility_gate	maceration	pelA	pelB,pelC,pelD,pelE,peh,celZ	4.2.2.2	-	pectate lyase|polygalacturonase	gate	2	-	-	Soft-rot enzymes	2
 C	C7	Admissibility_gate	phytotoxin	txtA	txtB,txtC,txtD,txtH,nec1	-	-	thaxtomin|Nec1	gate	3	-	-	Common scab toxin; disqualifying for any potato-directed product	1
 C	C7	Admissibility_gate	phytotoxin	cmaA	syrB,syrE,corR,corS	-	-	coronafacic acid|coronatine|syringomycin	gate	3	-	-	Coronatine and syringomycin clusters. The bare symbol cfa is not used: cyclopropane fatty acid synthase carries the same symbol in most bacteria and is not a virulence determinant	2

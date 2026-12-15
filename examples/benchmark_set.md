@@ -1,7 +1,7 @@
 # A public benchmark set
 
 Ten complete, publicly available soil and rhizosphere genomes, chosen so that a
-run exercises every part of the pipeline: weapon-rich producers, defenceless
+run exercises every part of the pipeline: antagonistic trait-rich producers, defenceless
 targets, near-sibling pairs, a class with no documented immunity, and a strain
 that the admissibility gate should refuse outright.
 
@@ -13,16 +13,16 @@ past what anyone screens by hand, which is the point.
 
 | # | strain | accession | Mb | what it is there to test |
 |---|---|---|---|---|
-| 1 | *Bacillus velezensis* FZB42 | `GCF_000015785.2` | 3.9 | the reference PGPR; expected to be the richest weapon genome in the set, with its own immunity |
-| 2 | *Bacillus amyloliquefaciens* DSM 7 | `GCF_000196735.1` | 4.0 | close relative of 1 with an overlapping arsenal — near-sibling mutual immunity, and the redundancy penalty |
-| 3 | *Bacillus subtilis* subsp. *subtilis* 168 | `GCF_000009045.1` | 4.2 | same lineage, weaker arsenal (168 is *sfp*-deficient) — should give asymmetric pairs against 1 and 2 |
+| 1 | *Bacillus velezensis* FZB42 | `GCF_000015785.2` | 3.9 | the reference PGPR; expected to be the richest antagonistic trait genome in the set, with its own immunity |
+| 2 | *Bacillus amyloliquefaciens* DSM 7 | `GCF_000196735.1` | 4.0 | close relative of 1 with an overlapping repertoire — near-sibling mutual immunity, and the redundancy penalty |
+| 3 | *Bacillus subtilis* subsp. *subtilis* 168 | `GCF_000009045.1` | 4.2 | same lineage, weaker repertoire (168 is *sfp*-deficient) — should give asymmetric pairs against 1 and 2 |
 | 4 | *Pseudomonas protegens* Pf-5 | `GCF_000012265.1` | 7.1 | the biocontrol reference; the Pseudomonas suite — DAPG, pyoluteorin, pyrrolnitrin, HCN — plus a T6SS |
 | 5 | *Pseudomonas protegens* CHA0 | `GCF_900560965.1` | 6.9 | near-identical to 4; the clearest redundancy case in the set |
 | 6 | *Pseudomonas* [*fluorescens*] SBW25 | `GCF_931907645.1` | 6.7 | rhizosphere coloniser without the antibiotic suite — a likely target rather than a producer |
 | 7 | *Pseudomonas putida* KT2440 | `GCF_045571375.1` | 6.2 | soil generalist, T6SS but no DAPG — partial protection |
 | 8 | *Bacillus cereus* ATCC 14579 | `GCF_006094295.1` | 5.4 | **positive control for the safety gate**: the enterotoxin determinants the C7 rows exist to catch. It should be vetoed out of every combination |
-| 9 | *Paenibacillus polymyxa* E681 | `GCF_014706575.1` | 5.4 | polymyxin and fusaricidin — weapon chemistry outside both suites above, so a good test of the `unresolved` path |
-| 10 | *Azotobacter vinelandii* DJ | `GCF_036687375.1` | 5.4 | nitrogen fixation for the objective panel, few weapons — expect a universal target |
+| 9 | *Paenibacillus polymyxa* E681 | `GCF_014706575.1` | 5.4 | polymyxin and fusaricidin — antagonistic trait chemistry outside both suites above, so a good test of the `unresolved` path |
+| 10 | *Azotobacter vinelandii* DJ | `GCF_036687375.1` | 5.4 | nitrogen fixation for the objective panel, few antagonistic traits — expect a universal target |
 
 The "what it is there to test" column is an expectation from the literature, not
 a result. Whether these genomes actually carry what they are reputed to carry is

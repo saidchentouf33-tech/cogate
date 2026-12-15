@@ -3,7 +3,7 @@
 Sequence-level cross-check of the compatibility gate.
 
 The gate in consortium_design.py decides whether a target strain is protected
-against a producer's weapon by looking for immunity genes in the target's
+against a producer's antagonistic trait by looking for immunity genes in the target's
 *annotation*. Immunity determinants are small, fast-evolving proteins, and they
 are exactly the class of gene an annotator is most likely to leave as
 "hypothetical protein". An immunity gene that exists but was never named is
@@ -12,7 +12,7 @@ invisible to the gate, and the pair is blocked for no biological reason.
 This script re-asks the same question from the protein sequences, and it asks it
 in the way that actually matters:
 
-    take the PRODUCER's own immunity protein for a weapon class, and search the
+    take the PRODUCER's own immunity protein for a antagonistic trait class, and search the
     TARGET's proteome with it.
 
 Two things follow from using the producer's own sequence as the query rather
@@ -31,7 +31,7 @@ than a generic reference.
     producer*. A distant homologue of some reference immunity protein is not.
 
 Outputs (into --outdir, default: the input directory)
-  12_immunity_crosscheck.tsv   one row per producer x target x weapon class
+  12_immunity_crosscheck.tsv   one row per producer x target x antagonistic trait class
   13_protection_override.tsv   strain / class pairs to add to the gate, which
                                consortium_design.py reads with
                                --protection-override
@@ -197,7 +197,7 @@ def main() -> None:
                  "\nBakta writes <sample>.faa next to the .tsv you annotated.")
     proteomes = {s: read_fasta(faa[s]) for s in strains}
 
-    # ---- panel: which immunity rows counter which weapon class ----------
+    # ---- panel: which immunity rows counter which antagonistic trait class ----------
     counters_of: dict[str, set[str]] = defaultdict(set)   # gene -> classes
     classes_with_immunity: set[str] = set()
     for r in read_tsv(Path(args.core)):
@@ -215,14 +215,14 @@ def main() -> None:
         if lt:
             loci[(r["strain"], r["panel_gene"])].append(lt)
 
-    # ---- confirmed weapons, and immunity rows present, per strain --------
-    weapons: dict[str, dict[str, list[str]]] = defaultdict(lambda: defaultdict(list))
+    # ---- confirmed traits, and immunity rows present, per strain --------
+    traits: dict[str, dict[str, list[str]]] = defaultdict(lambda: defaultdict(list))
     immunity_genes: dict[str, list[str]] = defaultdict(list)
     for r in inventory:
         s, role = r["strain"], r["role"]
-        if role == "offensive" and r.get("call") == "confirmed" \
+        if role == "antagonism" and r.get("call") == "confirmed" \
                 and r["system_class"] not in ("", "-"):
-            weapons[s][r["system_class"]].append(r["gene"])
+            traits[s][r["system_class"]].append(r["gene"])
         elif role in {"immunity", "resistance"}:
             immunity_genes[s].append(r["gene"])
 
@@ -232,8 +232,8 @@ def main() -> None:
     n_align = 0
 
     for producer in strains:
-        for cls, wgenes in sorted(weapons[producer].items()):
-            # which of the producer's immunity rows cover this weapon class?
+        for cls, wgenes in sorted(traits[producer].items()):
+            # which of the producer's immunity rows cover this antagonistic trait class?
             own = [g for g in immunity_genes[producer] if cls in counters_of.get(g, set())]
             query_seqs: dict[str, str] = {}
             for g in own:
@@ -252,8 +252,8 @@ def main() -> None:
                     if target == producer:
                         continue
                     rows.append({
-                        "producer": producer, "target": target, "weapon_class": cls,
-                        "producer_weapons": ",".join(sorted(wgenes)),
+                        "producer": producer, "target": target, "antagonism_class": cls,
+                        "producer_traits": ",".join(sorted(wgenes)),
                         "query_immunity_gene": "-", "query_locus": "-",
                         "best_hit_in_target": "-", "identity_pct": "-",
                         "coverage_pct": "-", "bitscore": "-",
@@ -282,8 +282,8 @@ def main() -> None:
 
                 if best is None:
                     rows.append({
-                        "producer": producer, "target": target, "weapon_class": cls,
-                        "producer_weapons": ",".join(sorted(wgenes)),
+                        "producer": producer, "target": target, "antagonism_class": cls,
+                        "producer_traits": ",".join(sorted(wgenes)),
                         "query_immunity_gene": ",".join(sorted(own)),
                         "query_locus": ",".join(sorted(query_seqs)),
                         "best_hit_in_target": "-", "identity_pct": "0.0",
@@ -296,8 +296,8 @@ def main() -> None:
                 ok = h["identity"] >= args.min_identity and cov >= args.min_coverage
                 qgene = h["query"].split("|")[1] if "|" in h["query"] else h["query"]
                 rows.append({
-                    "producer": producer, "target": target, "weapon_class": cls,
-                    "producer_weapons": ",".join(sorted(wgenes)),
+                    "producer": producer, "target": target, "antagonism_class": cls,
+                    "producer_traits": ",".join(sorted(wgenes)),
                     "query_immunity_gene": qgene,
                     "query_locus": h["query"].split("|")[-1],
                     "best_hit_in_target": h["subject"],
@@ -315,7 +315,7 @@ def main() -> None:
                                      "locus": h["subject"]})
 
     # ---- write ----------------------------------------------------------
-    cols = ["producer", "target", "weapon_class", "producer_weapons",
+    cols = ["producer", "target", "antagonism_class", "producer_traits",
             "query_immunity_gene", "query_locus", "best_hit_in_target",
             "identity_pct", "coverage_pct", "bitscore", "call", "note"]
     with open(outdir / "12_immunity_crosscheck.tsv", "w", newline="",
@@ -324,7 +324,7 @@ def main() -> None:
                            extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         for r in sorted(rows, key=lambda r: (r["producer"], r["target"],
-                                             r["weapon_class"])):
+                                             r["antagonism_class"])):
             w.writerow(r)
 
     seen = set()

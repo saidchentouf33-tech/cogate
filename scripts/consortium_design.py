@@ -3,19 +3,19 @@
 Two-stage consortium selection: a compatibility gate, then an objective ranking.
 
 Stage 1 - the gate (core compatibility panel, mandatory).
-    For every ordered pair of strains and every offensive system carried by the
+    For every ordered pair of strains and every antagonistic system carried by the
     producer, the partner is checked for the cognate immunity determinant or a
-    general resistance mechanism covering that weapon class. A partner with
+    general resistance mechanism covering that antagonistic trait class. A partner with
     neither is predicted to be inhibited. A combination containing such a pair
     is blocked, not merely penalised: a set of strains that suppress each other
     is not a consortium, whatever its traits.
 
     Three outcomes per ordered pair:
-      clear     every weapon the producer carries is countered in the partner
-      caution   only low-weight weapons are uncountered, or the weapon class has
+      clear     every antagonistic trait the producer carries is countered in the partner
+      caution   only low-weight traits are uncountered, or the antagonistic trait class has
                 no documented immunity determinant, so protection cannot be
                 decided from gene content
-      blocked   a diagnostic weapon is uncountered in the partner
+      blocked   a diagnostic antagonistic trait is uncountered in the partner
 
 Stage 2 - the ranking (objective panel, user-supplied).
     Combinations that pass the gate are ranked on functional coverage,
@@ -25,7 +25,7 @@ Stage 2 - the ranking (objective panel, user-supplied).
 Outputs (into --outdir):
   08_pairwise_compatibility.tsv   directional, one row per ordered pair
   09_consortium_ranking.tsv       every combination, gated then ranked
-  10_consortium_design_report.md  the shortlist and the assays it implies
+  10_consortium_design_report.md  the shortlist, and what gene content left open
 
 Usage
 -----
@@ -121,14 +121,14 @@ def main() -> None:
     single_cov = {(r["strain"], r["module_id"]): fnum(r["coverage_pct"]) / 100.0 for r in coverage}
 
     # ---- compatibility inventory -----------------------------------------
-    weapons: dict[str, list[dict]] = {s: [] for s in strains}
+    traits: dict[str, list[dict]] = {s: [] for s in strains}
     protects: dict[str, set[str]] = {s: set() for s in strains}
     quench: dict[str, list[str]] = {s: [] for s in strains}
     signals: dict[str, set[str]] = {s: set() for s in strains}
     for r in inventory:
         s, role = r["strain"], r["role"]
-        if role == "offensive":
-            weapons[s].append({"gene": r["gene"], "class": r["system_class"],
+        if role == "antagonism":
+            traits[s].append({"gene": r["gene"], "class": r["system_class"],
                                "weight": fnum(r["weight"], 1.0),
                                "call": r.get("call", "confirmed"),
                                "known": r.get("immunity_known_for_class", "-")})
@@ -162,28 +162,43 @@ def main() -> None:
 
     # ---- directional gate -------------------------------------------------
     def assess(a: str, b: str) -> dict:
-        """Can B live next to A?"""
-        unprotected, unresolved, countered, worst = [], [], [], 0.0
-        for wpn in weapons[a]:
-            cls = wpn["class"]
+        """Can B live next to A?
+
+        Four outcomes per trait, and only two of them set the verdict.
+
+          countered    the target carries a determinant for this class
+          unresolved   the class has no immunity determinant described in any
+                       organism, so gene content cannot settle it either way
+          uncountered  a confirmed trait the target has no determinant for
+          candidate    the trait itself rests on one locus or on product text
+
+        Candidates are reported but do not set the verdict. They are weak
+        evidence that the system is present at all, and letting them decide
+        would make `clear` unreachable in any diverse collection: a single
+        loose match in one member would downgrade every pair it appears in,
+        and the three verdicts would collapse to two.
+        """
+        uncountered, unresolved, candidates, countered, worst = [], [], [], [], 0.0
+        for trt in traits[a]:
+            cls = trt["class"]
             if not cls or cls == "-":
                 continue
             if cls in protects[b] or "*" in protects[b]:
-                countered.append(wpn["gene"])
-            elif wpn["call"] != "confirmed":
-                # the weapon itself is only a candidate: one locus, or a loose
-                # product match. Not enough to rule a pair out.
-                unresolved.append(f'{wpn["gene"]}?')
-            elif wpn["known"] == "no":
-                unresolved.append(wpn["gene"])
+                countered.append(trt["gene"])
+            elif trt["call"] != "confirmed":
+                candidates.append(trt["gene"])
+            elif trt["known"] == "no":
+                unresolved.append(trt["gene"])
             else:
-                unprotected.append(wpn["gene"])
-                worst = max(worst, wpn["weight"])
-        verdict = "blocked" if worst >= 3 else ("caution" if (unprotected or unresolved) else "clear")
+                uncountered.append(trt["gene"])
+                worst = max(worst, trt["weight"])
+        verdict = ("blocked" if worst >= 3
+                   else "caution" if (uncountered or unresolved) else "clear")
         notes = []
         if quench[a] and signals[b]:
             notes.append(f"{a} may quench {b} signalling ({','.join(quench[a])})")
-        return {"unprotected": unprotected, "unresolved": unresolved, "countered": countered,
+        return {"unprotected": uncountered, "unresolved": unresolved,
+                "candidates": candidates, "countered": countered,
                 "verdict": verdict, "worst": worst, "notes": notes}
 
     pair_rows, pair_verdict = [], {}
@@ -192,12 +207,13 @@ def main() -> None:
         pair_verdict[(a, b)] = r["verdict"]
         pair_rows.append({
             "producer": a, "target": b, "verdict": r["verdict"],
-            "uncountered_weapons": ",".join(r["unprotected"]) or "-",
-            "unresolved_weapons": ",".join(r["unresolved"]) or "-",
-            "countered_weapons": ",".join(r["countered"]) or "-",
+            "uncountered_traits": ",".join(r["unprotected"]) or "-",
+            "unresolved_traits": ",".join(r["unresolved"]) or "-",
+            "candidate_traits": ",".join(r["candidates"]) or "-",
+            "countered_traits": ",".join(r["countered"]) or "-",
             "max_uncountered_weight": f"{r['worst']:.0f}",
             "signal_interference": "; ".join(r["notes"]) or "-",
-            "assay_priority": "high" if r["verdict"] != "clear" else "standard",
+            "settled_by_gene_content": "no" if r["verdict"] != "clear" else "yes",
         })
     with open(outdir / "08_pairwise_compatibility.tsv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(pair_rows[0]), delimiter="\t")
@@ -290,10 +306,10 @@ def main() -> None:
          "to inhibit another is not ranked on its traits, because those traits are not",
          "available to a consortium that does not hold together. Stage 2 ranks what passes.",
          "", "## Strains", "",
-         "| strain | weapons | protected against | quenchers | admissibility |",
+         "| strain | traits | protected against | quenchers | admissibility |",
          "|---|---|---|---|---|"]
     for s in strains:
-        L.append(f"| {s} | {', '.join(w['gene'] for w in weapons[s]) or '-'} "
+        L.append(f"| {s} | {', '.join(w['gene'] for w in traits[s]) or '-'} "
                  f"| {', '.join(sorted(protects[s])) or '-'} "
                  f"| {', '.join(quench[s]) or '-'} "
                  f"| {'VETO: ' + ', '.join(veto[s]) if veto[s] else 'clear'} |")
@@ -306,22 +322,77 @@ def main() -> None:
     if not passing:
         L.append("| - | no combination passed the gate | | | | | |")
 
+    # ---- per-consortium: what gene content could not settle ---------------
+    # This is the point of the pipeline. It names the genes and the direction
+    # that remain open, and stops there. How to resolve them is the reader's
+    # decision: their organisms, their conditions, their laboratory.
+    pr = {(r["producer"], r["target"]): r for r in pair_rows}
+    for r in passing[:min(3, len(passing))]:
+        members = r["consortium"].split("+")
+        L += ["", f"## Consortium {r['rank']} - unresolved by gene content", "",
+              f"**{' + '.join(members)}**", "",
+              f"objective coverage {r['objective_coverage']} · "
+              f"{len(members) * (len(members) - 1)} ordered pairs"]
+        open_rows, cand_rows, clear_rows = [], [], []
+        for a in members:
+            for b in members:
+                if a == b:
+                    continue
+                row = pr.get((a, b))
+                if not row:
+                    continue
+                if row["unresolved_traits"] != "-" or row["uncountered_traits"] != "-":
+                    open_rows.append((a, b, row))
+                elif row["candidate_traits"] != "-":
+                    cand_rows.append((a, b, row))
+                else:
+                    clear_rows.append((a, b))
+        L += ["", "### Open - a confirmed trait with no determinant in the partner", ""]
+        if open_rows:
+            L.append("| producer | target | trait | why it is open |")
+            L.append("|---|---|---|---|")
+            for a, b, row in open_rows:
+                if row["uncountered_traits"] != "-":
+                    L.append(f"| {a} | {b} | {row['uncountered_traits']} | "
+                             f"the partner carries no determinant for this class |")
+                if row["unresolved_traits"] != "-":
+                    L.append(f"| {a} | {b} | {row['unresolved_traits']} | "
+                             f"no immunity determinant is described for this class "
+                             f"in any organism |")
+        else:
+            L.append("- none")
+        L += ["", "### Weaker - the trait itself rests on thin evidence", ""]
+        if cand_rows:
+            L.append("| producer | target | trait |")
+            L.append("|---|---|---|")
+            for a, b, row in cand_rows:
+                L.append(f"| {a} | {b} | {row['candidate_traits']} |")
+            L.append("")
+            L.append("Matched at a single locus, or by product text alone. The system "
+                     "may not be present.")
+        else:
+            L.append("- none")
+        if clear_rows:
+            L += ["", "### Settled by gene content - nothing open", "",
+                  "".join(f"- {a} -> {b}\n" for a, b in clear_rows).rstrip()]
+
     hi = [r for r in pair_rows if r["verdict"] == "blocked"]
     cau = [r for r in pair_rows if r["verdict"] == "caution"]
     L += ["", "## Predicted inhibition (blocked pairs)", ""]
-    L += ([f"- {r['producer']} -> {r['target']}: uncountered {r['uncountered_weapons']}" for r in hi]
-          or ["- none: every weapon detected is countered in every partner"])
+    L += ([f"- {r['producer']} -> {r['target']}: uncountered {r['uncountered_traits']}" for r in hi]
+          or ["- none: every antagonistic trait detected is countered in every partner"])
     L += ["", "## Pairs that gene content cannot resolve", ""]
-    L += ([f"- {r['producer']} -> {r['target']}: uncountered {r['uncountered_weapons']}, "
-           f"unresolved {r['unresolved_weapons']}" for r in cau] or ["- none"])
-    L += ["", "Run these cross-streak and supernatant-inhibition assays first: the gate rests",
-          "on them and gene content cannot settle them.", "",
-          "## Confirming the predictions", "", "| prediction | assay |", "|---|---|",
-          "| uncountered weapon (blocked) | cross-streak and cell-free supernatant inhibition, both directions |",
-          "| weapon with no known immunity | co-culture growth curves with strain-specific qPCR |",
-          "| signal interference | reporter assay for the quenched signal, or trait expression in co-culture |",
-          "| objective traits | the assay for that trait in the mixture, not only in its members |",
-          "| admissibility veto | dedicated virulence and resistance screening before anything else |", ""]
+    L += ([f"- {r['producer']} -> {r['target']}: uncountered {r['uncountered_traits']}, "
+           f"unresolved {r['unresolved_traits']}" for r in cau] or ["- none"])
+    L += ["", "## What this report is, and is not", "",
+          "Every verdict above is read from gene content and nothing else. A",
+          "biosynthetic cluster that is present may be silent under the conditions",
+          "that matter, and an immunity determinant that is present may be",
+          "insufficient at the concentration a partner reaches. The verdicts are",
+          "therefore statements about genomes, not about phenotypes.", "",
+          "This report names the genes and the direction that remain open. It does",
+          "not say how to resolve them: the organisms, the conditions and the",
+          "methods are the reader's to choose.", ""]
     (outdir / "10_consortium_design_report.md").write_text("\n".join(L), encoding="utf-8")
 
     print(f"[consortium_design] {len(strains)} strains, {len(rows)} combinations ({args.context}); "

@@ -6,7 +6,7 @@ Pick bacterial consortia from annotated genomes by asking whether the members
 can tolerate each other **before** asking whether they are any good.
 
 Screening isolates one at a time measures traits. It cannot measure the thing
-that decides whether a consortium exists at all: a strain can top every assay
+that decides whether a consortium exists at all: a strain can lead on every trait
 and still suppress every partner you pair it with. That only shows up in
 co-culture, months later. This pipeline reads draft genomes and answers the
 question first, in seconds.
@@ -42,23 +42,23 @@ on whether *it* carries the matching immunity determinant. So `A -> B` and
 *(illustrative)* Here A carries subtilosin and bacilysin immunity and B does
 not, so B survives next to A while A does not survive next to B. A symmetric
 "compatible / incompatible" score cannot express this, and it changes the bench
-work: the informative assay for an asymmetric pair is a **one-way** inhibition
-test with a defined producer and lawn, not a symmetric co-culture.
+work: an asymmetric pair poses a question about one direction only, and the
+report names which direction and which gene.
 
 Three verdicts per ordered pair:
 
-- **clear** – every weapon the producer carries is countered in the partner
-- **caution** – only low-weight weapons are uncountered, or the weapon class has
+- **clear** – every antagonistic trait the producer carries is countered in the partner
+- **caution** – only low-weight antagonistic traits are uncountered, or the antagonistic trait class has
   no documented immunity determinant anywhere, so protection cannot be decided
   from gene content
-- **blocked** – a diagnostic weapon is uncountered
+- **blocked** – a diagnostic antagonistic trait is uncountered
 
 ---
 
 ## A system is not a gene
 
 Annotation text is written for people and is full of names that collide. Taken
-at face value, a single symbol or product match will call weapons and virulence
+at face value, a single symbol or product match will call antagonistic traits and virulence
 determinants that are not there. These are the collisions this panel is built to
 survive — every one of them is an ordinary feature of ordinary bacterial
 genomes:
@@ -82,11 +82,11 @@ remnants in annotation text at all, so the panel does not carry them. Confirm
 prophage with a dedicated tool instead.
 
 In a trait table a bad call is a wrong cell. In a gate it is not cosmetic: a
-false weapon call removes a strain from every combination it appears in, so the
+false antagonistic trait call removes a strain from every combination it appears in, so the
 whole result can collapse to "nothing is compatible" without anything being
 biologically wrong.
 
-So calls are made at the level of the **system**, not the gene. Every offensive
+So calls are made at the level of the **system**, not the gene. Every antagonistic
 and admissibility row declares a `min_loci` threshold — 2 for a biosynthetic
 operon, 3 for phenazine and for a T6SS, 1 for the genuinely single-gene
 bacteriocins — and the match must come from a gene symbol, EC number or KEGG
@@ -98,7 +98,7 @@ live in the panel file, not in the code, so you can inspect and change them.
 
 ## Sequence-level cross-check
 
-Annotation errors in a gate are not symmetric — a false weapon *and* a missed
+Annotation errors in a gate are not symmetric — a false antagonistic trait *and* a missed
 immunity both push the same way, toward blocking. Immunity determinants are the
 most likely thing to be missed: they are short, fast-evolving proteins that
 annotators routinely leave as `hypothetical protein`.
@@ -165,10 +165,10 @@ work. Step 3 additionally needs Bakta's `.faa` protein files.
 | `05_pathway_completeness.tsv` | completeness → auxotrophy → cross-feeding |
 | `06_admissibility_flags.tsv` | safety gates and negative traits |
 | `07_panel_unmatched.tsv` | panel rows nothing matched — check your annotation |
-| `11_compatibility_inventory.tsv` | weapons, immunity, and the confirmed/candidate call |
+| `11_compatibility_inventory.tsv` | antagonistic traits, immunity, and the confirmed/candidate call |
 | `08_pairwise_compatibility.tsv` | **the directional matrix, one row per ordered pair** |
 | `09_consortium_ranking.tsv` | every combination, gated then ranked |
-| `10_consortium_design_report.md` | the shortlist and the assays it implies |
+| `10_consortium_design_report.md` | the shortlist, and what gene content left open |
 | `12_immunity_crosscheck.tsv` | sequence-level protection, per producer × target × class |
 | `13_protection_override.tsv` | protections to feed back into the gate |
 
@@ -200,7 +200,7 @@ The pipeline reads annotations and inherits their errors; a cluster the
 annotator missed is invisible to the gate, and absence of a call is not absence
 of a gene. Immunity assignments come from the literature — firm for
 lanthipeptides and T6SS effector–immunity pairs, weaker for sactipeptides and
-efflux-mediated tolerance, and absent for five weapon classes that are reported
+efflux-mediated tolerance, and absent for five antagonistic trait classes that are reported
 as `unresolved` rather than guessed at. The panel covers documented systems,
 which biases it toward well-studied *Bacillus* and *Pseudomonas* biology.
 

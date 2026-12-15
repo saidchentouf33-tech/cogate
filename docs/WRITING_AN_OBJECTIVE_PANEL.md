@@ -133,7 +133,7 @@ running before acting on any ranking.
 
 ## 5. What not to put in an objective panel
 
-**Weapons and immunity.** They belong in Group 1, where the directional
+**Antagonistic traits and immunity.** They belong in Group 1, where the directional
 compatibility gate can use them. A bacteriocin in an objective panel is scored
 as a benefit and never checked against its partners' immunity, which is exactly
 the failure the two-layer split exists to prevent.

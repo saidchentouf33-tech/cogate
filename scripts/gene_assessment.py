@@ -17,7 +17,7 @@ Outputs (into --outdir):
   05_pathway_completeness.tsv    biosynthesis completeness (auxotrophy candidates)
   06_admissibility_flags.tsv     C7 product gates and objective negative traits
   07_panel_unmatched.tsv         panel rows found in no genome (verify by HMM)
-  11_compatibility_inventory.tsv per strain: weapons, immunity, resistance,
+  11_compatibility_inventory.tsv per strain: traits, immunity, resistance,
                                  signalling, quenching, exploitation
 
 Usage
@@ -409,13 +409,13 @@ def assess(core: list[PanelRow], objective: list[PanelRow],
                     "immunity_known_for_class", "notes"])
         for strain in strains:
             for r in core:
-                if r.role not in {"offensive", "immunity", "resistance",
+                if r.role not in {"antagonism", "immunity", "resistance",
                                   "signalling", "quenching", "exploitation"}:
                     continue
                 if not present(strain, r):
                     continue
                 known = "-"
-                if r.role == "offensive" and r.system_class:
+                if r.role == "antagonism" and r.system_class:
                     known = "yes" if r.system_class in defended else "no"
                 w.writerow([strain, r.role, r.group_id, r.gene or r.submodule,
                             r.system_class or "-", ",".join(r.counters) or "-",
@@ -426,14 +426,14 @@ def assess(core: list[PanelRow], objective: list[PanelRow],
     print(f"[gene_assessment] {len(strains)} strain(s); core panel {len(core)} rows, "
           f"objective panel {len(objective)} rows; {n_hits} feature hits -> {outdir}", file=sys.stderr)
     for s in strains:
-        off = sum(1 for r in core if r.role == "offensive"
+        off = sum(1 for r in core if r.role == "antagonism"
                   and present(s, r) and call_of(s, r) == "confirmed")
-        cand = sum(1 for r in core if r.role == "offensive"
+        cand = sum(1 for r in core if r.role == "antagonism"
                    and present(s, r) and call_of(s, r) == "candidate")
         imm = sum(1 for r in core if r.role in {"immunity", "resistance"} and present(s, r))
         obj = sum(1 for r in objective if present(s, r))
         print(f"  {s}\t{len(annotations[s])} features\t{obj} objective genes\t"
-              f"{off} confirmed + {cand} candidate weapons\t"
+              f"{off} confirmed + {cand} candidate traits\t"
               f"{imm} immunity/resistance", file=sys.stderr)
 
 

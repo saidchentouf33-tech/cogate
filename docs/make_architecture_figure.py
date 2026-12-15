@@ -50,8 +50,8 @@ ax.text(91.5, 83.4, "mandatory · fixed · domain-independent", ha="right", va="
         fontsize=7, style="italic", color="#45617F")
 ax.plot([8.5, 91.5], [80.3, 80.3], lw=.7, color="#8FAECB", zorder=3)
 ax.text(8.5, 76.4, "for every ORDERED pair  A → B :", ha="left", va="center", fontsize=8.5, color=NAVY)
-ax.text(11.5, 71.6, "does B carry the antidote", ha="left", va="center", fontsize=10.5, color="#15294A")
-ax.text(11.5, 67.0, "to each weapon A secretes?", ha="left", va="center", fontsize=10.5, color="#15294A")
+ax.text(11.5, 71.6, "does B carry an immunity determinant", ha="left", va="center", fontsize=10.0, color="#15294A")
+ax.text(11.5, 67.0, "for each antagonistic trait A produces?", ha="left", va="center", fontsize=10.0, color="#15294A")
 ax.text(8.5, 63.2, "A → B and B → A are different questions", ha="left", va="center",
         fontsize=7, style="italic", color="#45617F")
 
@@ -82,7 +82,7 @@ for k in range(16):
     ax.add_patch(Rectangle((sx + k * (sw + sg), 57.4), sw, 2.3,
                            fc=BLUE if k in kept else "#D8D8D8", ec="none", zorder=3))
 ax.text(sx, 54.6, "1,013 combinations", ha="left", va="center", fontsize=7, color="#7A7A7A")
-ax.text(sx + 15 * (sw + sg) + sw, 54.6, "a handful survive", ha="right", va="center",
+ax.text(sx + 15 * (sw + sg) + sw, 54.6, "a short list survives", ha="right", va="center",
         fontsize=7, color=BLUE)
 
 # Group 2
@@ -102,13 +102,13 @@ arrow(27.6, 21.5)
 
 # output
 box(13, 11.5, 87, 21.0, "#F2E3D0", "#C9A077", lw=1.1)
-ax.text(50, 17.6, "a short, justified list of combinations worth a plate",
+ax.text(50, 17.6, "consortia whose members can coexist",
         ha="center", va="center", fontsize=10, color="#5E3F18")
-ax.text(50, 13.7, "each with the assay it implies, and the gene that decides it",
+ax.text(50, 13.7, "and, for each, the genes gene content could not settle",
         ha="center", va="center", fontsize=7.5, style="italic", color="#866131")
 
 ax.plot([5, 95], [7.2, 7.2], ls=(0, (3, 2.5)), lw=.9, color="#C0C0C0")
-ax.text(5, 4.4, "everything above is computed from genome assemblies you already have",
+ax.text(5, 4.4, "computed from genome assemblies alone; how to resolve what is open is the reader's decision",
         ha="left", va="center", fontsize=7.5, style="italic", color=GREY)
 ax.text(95, 4.4, "CoGate", ha="right", va="center", fontsize=8.5, fontweight="bold", color=NAVY)
 

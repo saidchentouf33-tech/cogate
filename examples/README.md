@@ -52,10 +52,10 @@ A → B and B → A are separate rows and may disagree:
 | strain A | strain B | clear | srfAA, fenA, bacA | – |
 | strain B | strain A | blocked | srfAA, fenA | sboA, bacA |
 
-Read it as: *which of the producer's weapons does the target have the antidote
-for?* A `blocked` row names the weapon that has no answer in the partner — that
-is the gene to test, and the assay it implies is a **one-way** inhibition test
-with that producer and that target, not a symmetric co-culture.
+Read it as: *which of the producer's antagonistic traits does the target have the immunity determinant
+for?* A `blocked` row names the antagonistic trait that has no answer in the partner — that
+is the gene that remains open, and the report names the direction it
+matters in. How to resolve it is the reader's decision.
 
 Then **`09_consortium_ranking.tsv`**. Every combination, sorted by gate status
 first and objective score second, so nothing blocked can outrank anything clear.
@@ -64,7 +64,7 @@ whose best-scoring sets are all blocked is a normal and informative outcome
 rather than a failure.
 
 **`11_compatibility_inventory.tsv`** is where to look when a verdict surprises
-you. It gives, per strain, each weapon and immunity row with its locus count and
+you. It gives, per strain, each antagonistic trait and immunity row with its locus count and
 its `confirmed` / `candidate` call, so any gate decision traces back to the
 features that produced it.
 

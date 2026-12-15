@@ -45,18 +45,18 @@ Bakta and Prokka tables, generic CSV and GFF3 are all accepted; columns are dete
 ### Why a gate and not a penalty
 
 A strain that inhibits its partners cannot be compensated for by good traits. The
-weapon does not become less effective because the producer also solubilises
+antagonistic trait does not become less effective because the producer also solubilises
 phosphate. So Group 1 produces a verdict, not a score contribution.
 
 ### The directional model
 
-A weapon only matters if the partner is vulnerable to it. For each ordered pair
-(producer → target) and each offensive system in the producer, the target is checked
+A antagonistic trait only matters if the partner is vulnerable to it. For each ordered pair
+(producer → target) and each antagonistic system in the producer, the target is checked
 for the **cognate immunity determinant** or a **general resistance mechanism**
-covering that weapon class.
+covering that antagonistic trait class.
 
 ```
-producer A carries weapon of class c
+producer A carries antagonistic trait of class c
     target B has immunity or resistance covering c   ->  countered
     class c has no documented immunity determinant   ->  unresolved
     neither                                          ->  predicted inhibition
@@ -66,9 +66,9 @@ Per ordered pair:
 
 | verdict | meaning |
 |---|---|
-| `clear` | every weapon the producer carries is countered in the partner |
-| `caution` | only low-weight weapons uncountered, or the class has no known immunity, so gene content cannot decide |
-| `blocked` | a diagnostic (weight 3) weapon is uncountered in the partner |
+| `clear` | every antagonistic trait the producer carries is countered in the partner |
+| `caution` | only low-weight antagonistic traits uncountered, or the class has no known immunity, so gene content cannot decide |
+| `blocked` | a diagnostic (weight 3) antagonistic trait is uncountered in the partner |
 
 The `unresolved` category matters. For five classes in the shipped panel —
 difficidin, pyrrolnitrin, lytic enzymes, prophages and tailocins — no cognate
@@ -80,7 +80,7 @@ absence of a known immunity gene is not evidence of susceptibility.
 
 | group | role | contents |
 |---|---|---|
-| C1 | offensive | lipopeptides, lanthipeptides, class II bacteriocins, colicins, microcins, tailocins, DAPG, pyoluteorin, phenazine, pyrrolnitrin, bacilysin, difficidin, HCN, T6SS, CDI, lytic enzymes, prophage |
+| C1 | antagonistic | lipopeptides, lanthipeptides, class II bacteriocins, colicins, microcins, tailocins, DAPG, pyoluteorin, phenazine, pyrrolnitrin, bacilysin, difficidin, HCN, T6SS, CDI, lytic enzymes, prophage |
 | C2 | cognate immunity | `spaI`/`spaFEG`, `nisI`, `albF`, `sunI`, `plnI`, `pedB`, `cei`, `mcjD`, `tsi`/`tai`, `cdiI`, `swrC`, `bceAB`, `phlE`, `bacG`, `mexGHI`, `cioAB` |
 | C3 | general resistance | RND, MFS and ABC efflux, oxidative defence — each restricted to the classes for which efflux-mediated tolerance is documented |
 | C4 | signalling | AHL, peptide, AI-2 and DSF quorum sensing |
@@ -130,10 +130,10 @@ Ranking is by gate first, then score: every `clear` combination appears above ev
 | `05_pathway_completeness.tsv` | strain × pathway | auxotrophy candidates |
 | `06_admissibility_flags.tsv` | strain × gate hit | product vetoes and negative traits |
 | `07_panel_unmatched.tsv` | panel gene | the HMM/BLAST to-do list |
-| `11_compatibility_inventory.tsv` | strain × compatibility element | weapons, immunity, resistance, quenchers |
-| `08_pairwise_compatibility.tsv` | **ordered** pair | who inhibits whom, and which weapon |
+| `11_compatibility_inventory.tsv` | strain × compatibility element | antagonistic traits, immunity, resistance, quenchers |
+| `08_pairwise_compatibility.tsv` | **ordered** pair | who inhibits whom, and which antagonistic trait |
 | `09_consortium_ranking.tsv` | combination | gate verdict then objective score |
-| `10_consortium_design_report.md` | — | the shortlist and the assays it implies |
+| `10_consortium_design_report.md` | — | the shortlist, and what gene content left open |
 
 ---
 
@@ -143,7 +143,7 @@ Ranking is by gate first, then score: every `clear` combination appears above ev
    any trait does.
 2. **`08_pairwise_compatibility.tsv`, verdict `blocked`** — these pairs are why most
    combinations fail. Note the direction: A→B blocked does not imply B→A.
-3. **`08_...`, verdict `caution`** — the assays to run first, because gene content
+3. **`08_...`, verdict `caution`** — where gene content ran out, because it
    cannot resolve them.
 4. **`09_consortium_ranking.tsv`** — top of the `clear` block is where to start.
 5. **`03_module_coverage.tsv`** — where the whole set is thin, which tells you what
@@ -155,9 +155,9 @@ Ranking is by gate first, then score: every `clear` combination appears above ev
 
 | limit | consequence |
 |---|---|
-| presence ≠ expression | a weapon cluster may be silent under your conditions |
-| immunity is predicted, not measured | a gate verdict is a hypothesis with a named assay attached |
-| the immunity catalogue is incomplete | five weapon classes have no documented cognate immunity; those pairs are `caution` by construction |
+| presence ≠ expression | a antagonistic trait cluster may be silent under your conditions |
+| immunity is predicted, not measured | a gate verdict is a statement about genomes, not about phenotypes |
+| the immunity catalogue is incomplete | five antagonistic trait classes have no documented cognate immunity; those pairs are `caution` by construction |
 | panels are curated and finite | `07_panel_unmatched.tsv` is where to look before concluding absence |
 | weights are judgement | run a sensitivity analysis before acting on a ranking |
 
