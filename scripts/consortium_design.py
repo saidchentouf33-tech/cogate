@@ -11,11 +11,11 @@ Stage 1 - the gate (core compatibility panel, mandatory).
     is not a consortium, whatever its traits.
 
     Three outcomes per ordered pair:
-      clear     every antagonistic trait the producer carries is countered in the partner
-      caution   only low-weight traits are uncountered, or the antagonistic trait class has
+      clear     every antagonistic trait the producer carries is protected in the partner
+      caution   only low-weight traits are unprotected, or the antagonistic trait class has
                 no documented immunity determinant, so protection cannot be
                 decided from gene content
-      blocked   a diagnostic antagonistic trait is uncountered in the partner
+      blocked   a diagnostic antagonistic trait is unprotected in the partner
 
 Stage 2 - the ranking (objective panel, user-supplied).
     Combinations that pass the gate are ranked on functional coverage,
@@ -166,10 +166,10 @@ def main() -> None:
 
         Four outcomes per trait, and only two of them set the status.
 
-          countered    the target carries a determinant for this class
+          protected    the target carries a determinant for this class
           unresolved   the class has no immunity determinant described in any
                        organism, so gene content cannot settle it either way
-          uncountered  a confirmed trait the target has no determinant for
+          unprotected  a confirmed trait the target has no determinant for
           candidate    the trait itself rests on one locus or on product text
 
         Candidates are reported but do not set the status. They are weak
@@ -178,27 +178,27 @@ def main() -> None:
         loose match in one member would downgrade every pair it appears in,
         and the three statuses would collapse to two.
         """
-        uncountered, unresolved, candidates, countered, worst = [], [], [], [], 0.0
+        unprotected, unresolved, candidates, protected, worst = [], [], [], [], 0.0
         for trt in traits[a]:
             cls = trt["class"]
             if not cls or cls == "-":
                 continue
             if cls in protects[b] or "*" in protects[b]:
-                countered.append(trt["gene"])
+                protected.append(trt["gene"])
             elif trt["call"] != "confirmed":
                 candidates.append(trt["gene"])
             elif trt["known"] == "no":
                 unresolved.append(trt["gene"])
             else:
-                uncountered.append(trt["gene"])
+                unprotected.append(trt["gene"])
                 worst = max(worst, trt["weight"])
         status = ("blocked" if worst >= 3
-                   else "caution" if (uncountered or unresolved) else "clear")
+                   else "caution" if (unprotected or unresolved) else "clear")
         notes = []
         if quench[a] and signals[b]:
             notes.append(f"{a} may quench {b} signalling ({','.join(quench[a])})")
-        return {"unprotected": uncountered, "unresolved": unresolved,
-                "candidates": candidates, "countered": countered,
+        return {"unprotected": unprotected, "unresolved": unresolved,
+                "candidates": candidates, "protected": protected,
                 "status": status, "worst": worst, "notes": notes}
 
     pair_rows, pair_status = [], {}
@@ -207,11 +207,11 @@ def main() -> None:
         pair_status[(a, b)] = r["status"]
         pair_rows.append({
             "producer": a, "target": b, "status": r["status"],
-            "uncountered_traits": ",".join(r["unprotected"]) or "-",
+            "unprotected_traits": ",".join(r["unprotected"]) or "-",
             "unresolved_traits": ",".join(r["unresolved"]) or "-",
             "candidate_traits": ",".join(r["candidates"]) or "-",
-            "countered_traits": ",".join(r["countered"]) or "-",
-            "max_uncountered_weight": f"{r['worst']:.0f}",
+            "protected_traits": ",".join(r["protected"]) or "-",
+            "max_unprotected_weight": f"{r['worst']:.0f}",
             "signal_interference": "; ".join(r["notes"]) or "-",
             "settled_by_gene_content": "no" if r["status"] != "clear" else "yes",
         })
@@ -341,7 +341,7 @@ def main() -> None:
                 row = pr.get((a, b))
                 if not row:
                     continue
-                if row["unresolved_traits"] != "-" or row["uncountered_traits"] != "-":
+                if row["unresolved_traits"] != "-" or row["unprotected_traits"] != "-":
                     open_rows.append((a, b, row))
                 elif row["candidate_traits"] != "-":
                     cand_rows.append((a, b, row))
@@ -352,8 +352,8 @@ def main() -> None:
             L.append("| producer | target | trait | why it is open |")
             L.append("|---|---|---|---|")
             for a, b, row in open_rows:
-                if row["uncountered_traits"] != "-":
-                    L.append(f"| {a} | {b} | {row['uncountered_traits']} | "
+                if row["unprotected_traits"] != "-":
+                    L.append(f"| {a} | {b} | {row['unprotected_traits']} | "
                              f"the partner carries no determinant for this class |")
                 if row["unresolved_traits"] != "-":
                     L.append(f"| {a} | {b} | {row['unresolved_traits']} | "
@@ -379,10 +379,10 @@ def main() -> None:
     hi = [r for r in pair_rows if r["status"] == "blocked"]
     cau = [r for r in pair_rows if r["status"] == "caution"]
     L += ["", "## Predicted inhibition (blocked pairs)", ""]
-    L += ([f"- {r['producer']} -> {r['target']}: uncountered {r['uncountered_traits']}" for r in hi]
-          or ["- none: every antagonistic trait detected is countered in every partner"])
+    L += ([f"- {r['producer']} -> {r['target']}: unprotected {r['unprotected_traits']}" for r in hi]
+          or ["- none: every antagonistic trait detected is protected in every partner"])
     L += ["", "## Pairs that gene content cannot resolve", ""]
-    L += ([f"- {r['producer']} -> {r['target']}: uncountered {r['uncountered_traits']}, "
+    L += ([f"- {r['producer']} -> {r['target']}: unprotected {r['unprotected_traits']}, "
            f"unresolved {r['unresolved_traits']}" for r in cau] or ["- none"])
     L += ["", "## What this report is, and is not", "",
           "Every status above is read from gene content and nothing else. A",

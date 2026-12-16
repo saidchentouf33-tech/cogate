@@ -37,7 +37,7 @@ Inhibition runs from a producer to a target. Whether the target cares depends
 on whether *it* carries the matching immunity determinant. So `A -> B` and
 `B -> A` are different questions with different answers:
 
-| producer | target | status | countered in the target | uncountered |
+| producer | target | status | protected in the target | unprotected |
 |---|---|---|---|---|
 | strain A | strain B | **clear**   | srfAA, fenA, bacA | – |
 | strain B | strain A | **blocked** | srfAA, fenA       | **sboA, bacA** |
@@ -50,11 +50,11 @@ report names which direction and which gene.
 
 Three statuses per ordered pair:
 
-- **clear** – every antagonistic trait the producer carries is countered in the partner
-- **caution** – only low-weight antagonistic traits are uncountered, or the antagonistic trait class has
+- **clear** – every antagonistic trait the producer carries is protected in the partner
+- **caution** – only low-weight antagonistic traits are unprotected, or the antagonistic trait class has
   no documented immunity determinant anywhere, so protection cannot be decided
   from gene content
-- **blocked** – a diagnostic antagonistic trait is uncountered
+- **blocked** – a diagnostic antagonistic trait is unprotected
 
 ---
 

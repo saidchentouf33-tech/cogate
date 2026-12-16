@@ -57,7 +57,7 @@ covering that antagonistic trait class.
 
 ```
 producer A carries antagonistic trait of class c
-    target B has immunity or resistance covering c   ->  countered
+    target B has immunity or resistance covering c   ->  protected
     class c has no documented immunity determinant   ->  unresolved
     neither                                          ->  predicted inhibition
 ```
@@ -66,9 +66,9 @@ Per ordered pair:
 
 | status | meaning |
 |---|---|
-| `clear` | every antagonistic trait the producer carries is countered in the partner |
-| `caution` | only low-weight antagonistic traits uncountered, or the class has no known immunity, so gene content cannot decide |
-| `blocked` | a diagnostic (weight 3) antagonistic trait is uncountered in the partner |
+| `clear` | every antagonistic trait the producer carries is protected in the partner |
+| `caution` | only low-weight antagonistic traits unprotected, or the class has no known immunity, so gene content cannot decide |
+| `blocked` | a diagnostic (weight 3) antagonistic trait is unprotected in the partner |
 
 The `unresolved` category matters. For five classes in the shipped panel —
 difficidin, pyrrolnitrin, lytic enzymes, prophages and tailocins — no cognate

@@ -287,10 +287,10 @@ STATUS_FILL = {"clear": ("#D6EBC9", "#5E9E48"),
                 "blocked": ("#F6D2CE", "#C0504D")}
 # One colour per evidence class, dark to light in the order a reader should
 # worry about them.
-EVIDENCE = {"uncountered": ("#F6D2CE", "#C0504D"),
+EVIDENCE = {"unprotected": ("#F6D2CE", "#C0504D"),
             "unresolved": ("#FADFC0", "#E0801F"),
             "candidate": ("#FAEBC0", "#D9A33C"),
-            "countered": ("#D6EBC9", "#5E9E48")}
+            "protected": ("#D6EBC9", "#5E9E48")}
 # Gram-negative, Paenibacillus, Bacillus: three families, three hues.
 GENUS_FILL = {"gram_negative": ("#D3E6F5", "#4A7FA8"),
               "pseudomonas": ("#CFE9E3", "#3D8C7C"),
@@ -419,10 +419,10 @@ def figure_ranking(ranking, pairs, out):
         _chip(ax, 48.0, y, row["status"], *STATUS_FILL[row["status"]],
               h=2.6, bold=True)
         x = 58.5
-        for kind, column in (("uncountered", "uncountered_traits"),
+        for kind, column in (("unprotected", "unprotected_traits"),
                              ("unresolved", "unresolved_traits"),
                              ("candidate", "candidate_traits"),
-                             ("countered", "countered_traits")):
+                             ("protected", "protected_traits")):
             value = row[column]
             if not value or value == "-":
                 continue
@@ -437,10 +437,10 @@ def figure_ranking(ranking, pairs, out):
 
     ax.text(5.0, 8.5, "gene evidence", fontsize=7, color="#6B6B6B",
             va="center")
-    legend = ((9.5, (("uncountered", "uncountered - no determinant in the target"),
+    legend = ((9.5, (("unprotected", "unprotected - no determinant in the target"),
                       ("unresolved", "unresolved - none described in any organism"))),
               (6.3, (("candidate", "candidate - the trait rests on thin evidence"),
-                      ("countered", "countered - the target carries the determinant"))))
+                      ("protected", "protected - the target carries the determinant"))))
     for row_y, entries in legend:
         x = 22.0
         for kind, label in entries:

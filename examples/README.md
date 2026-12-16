@@ -47,7 +47,7 @@ Strain labels come from the file names unless you pass `--names`. With no
 Start with **`08_pairwise_compatibility.tsv`**. One row per *ordered* pair, so
 A → B and B → A are separate rows and may disagree:
 
-| producer | target | status | countered | uncountered |
+| producer | target | status | protected | unprotected |
 |---|---|---|---|---|
 | strain A | strain B | clear | srfAA, fenA, bacA | – |
 | strain B | strain A | blocked | srfAA, fenA | sboA, bacA |

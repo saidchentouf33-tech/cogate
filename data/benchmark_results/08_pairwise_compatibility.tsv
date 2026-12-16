@@ -1,4 +1,4 @@
-producer	target	status	uncountered_traits	unresolved_traits	candidate_traits	countered_traits	max_uncountered_weight	signal_interference	settled_by_gene_content
+producer	target	status	unprotected_traits	unresolved_traits	candidate_traits	protected_traits	max_unprotected_weight	signal_interference	settled_by_gene_content
 Avinelandii_DJ	Bamyloliquefaciens_DSM7	clear	-	-	-	phzA,tssB,vgrG	0	Avinelandii_DJ may quench Bamyloliquefaciens_DSM7 signalling (aiiA,pvdQ)	yes
 Avinelandii_DJ	Bcereus_ATCC14579	clear	-	-	-	phzA,tssB,vgrG	0	Avinelandii_DJ may quench Bcereus_ATCC14579 signalling (aiiA,pvdQ)	yes
 Avinelandii_DJ	Bsubtilis_168	clear	-	-	-	phzA,tssB,vgrG	0	Avinelandii_DJ may quench Bsubtilis_168 signalling (aiiA,pvdQ)	yes
