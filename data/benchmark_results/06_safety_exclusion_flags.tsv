@@ -9,9 +9,9 @@ Bamyloliquefaciens_DSM7	C	C7	hemolysin	hlyA	gate	2.0	3	3	confirmed	symbol	HlyD f
 Bamyloliquefaciens_DSM7	C	C7	mobile_element	intI	gate	1.0	13	13	confirmed	symbol	Bacillus transposase YokI	review	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome
 Bamyloliquefaciens_DSM7	O	O3	denitrification	norB	negative	2.0	1	1	candidate	product	Activator of nitric oxide reductase	review	
 Bamyloliquefaciens_DSM7	O	O3	urea	ureC	negative	2.0	3	3	confirmed	symbol	urease subunit alpha	review	Urease raises rhizosphere pH; in an already alkaline soil this works against P solubilisation
-Bcereus_ATCC14579	C	C7	enterotoxin	nheA	gate	3.0	3	3	confirmed	symbol	non-hemolytic enterotoxin NHE subunit A	VETO_CHECK	Mandatory gate: a strain carrying these cannot become a product whatever it does for the plant
-Bcereus_ATCC14579	C	C7	enterotoxin	hblA	gate	3.0	4	4	confirmed	symbol	hemolytic enterotoxin HBL binding subunit HblA	VETO_CHECK	
-Bcereus_ATCC14579	C	C7	enterotoxin	cytK	gate	3.0	1	1	confirmed	symbol	enterotoxin EntFM	VETO_CHECK	
+Bcereus_ATCC14579	C	C7	enterotoxin	nheA	gate	3.0	3	3	confirmed	symbol	non-hemolytic enterotoxin NHE subunit A	EXCLUDE_CHECK	Mandatory gate: a strain carrying these cannot become a product whatever it does for the plant
+Bcereus_ATCC14579	C	C7	enterotoxin	hblA	gate	3.0	4	4	confirmed	symbol	hemolytic enterotoxin HBL binding subunit HblA	EXCLUDE_CHECK	
+Bcereus_ATCC14579	C	C7	enterotoxin	cytK	gate	3.0	1	1	confirmed	symbol	enterotoxin EntFM	EXCLUDE_CHECK	
 Bcereus_ATCC14579	C	C7	toxin_regulator	plcR	gate	2.0	2	2	confirmed	symbol	PapR protein	review	Switches the toxin genes on; report with them
 Bcereus_ATCC14579	C	C7	maceration	pelA	gate	2.0	2	2	candidate	product	Pectate lyase superfamily protein domain-containing protein	review	Soft-rot enzymes
 Bcereus_ATCC14579	C	C7	hemolysin	hlyA	gate	2.0	6	6	candidate	product	beta-channel forming cytolysin CytK2	review	

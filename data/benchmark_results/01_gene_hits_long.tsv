@@ -875,166 +875,166 @@ Avinelandii_DJ	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	prod
 Avinelandii_DJ	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	GHOGEG_00972	fiu	TonB-dependent siderophore receptor	contig_1
 Avinelandii_DJ	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	GHOGEG_02309	fiu	TonB-dependent siderophore receptor	contig_1
 Avinelandii_DJ	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	GHOGEG_03576	fiu	TonB-dependent siderophore receptor	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	GHOGEG_01568	hlyD	HlyD family secretion protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	GHOGEG_02465	hlyD	Secretion protein, HlyD family	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	GHOGEG_00959	fhaC	Hemolysin activation/secretion protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	GHOGEG_01571		Thermostable hemolysin	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	GHOGEG_03108	mpfA	Hemolysin-like protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	GHOGEG_03387	fhaC	Hemolysin activation/secretion protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	GHOGEG_04708	yqfA	Hemolysin III	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_00708	istA	IS21 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_00709	istB	IS21-like element helper ATPase IstB	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_02793	istB	IS21-like element helper ATPase IstB	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_02794	istA	IS21 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_03253	istB	IS21-like element helper ATPase IstB	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_03254	istA	IS21 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_03265	xerC	Phage integrase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_04331	xerC	tyrosine recombinase XerC	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_04513	istA	IS21 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_04514	istB	IS21-like element helper ATPase IstB	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00233		integrase arm-type DNA-binding domain-containing protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00379	tnpB	Transposase IS891/IS1136/IS1341	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00670	tnp	IS481 family ISAzvi11 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00706		IS701 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00707		Transposase IS4-like domain-containing protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00710		IS630 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00711	tnp	IS110 family ISAzvi2 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00712		IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00713		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00715		IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00727		IS3 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00728	tnp	IS110 family ISAzvi4 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00729	tnp	IS3 family transposase ORF A	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00827		IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00828		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00871	tnp	IS481 family ISAzvi11 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00956	tnp	IS1595 family ISAzvi1 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_00957	tnp	IS4 family ISAzvi7 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01078		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01080		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01083	tnp	IS110 family ISAzvi2 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01084		IS630 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01086		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01093	tnp	IS1595 family ISAzvi1 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01153		IS110 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01222		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01223		IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01297	tnpB	Transposase, IS891/IS1136/IS1341	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01298	tnp	IS481 family ISAzvi11 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01329		Transposase IS200-like domain-containing protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01367		Integrase-like protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01374		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01377	tnp	IS3 family ISAzvi9 transposase ORF A	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01378		IS3 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01379	insH	Transposase InsH N-terminal domain-containing protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01386	iS5	IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01388	tnp	IS701 family ISAzvi8 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01400	tnpB	Transposase, IS891/IS1136/IS1341	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01443		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01444	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01543	tnp	IS4 family ISAzvi7 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01549	tnp	IS4 family ISAzvi7 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01553	tnp	IS110 family ISAzvi3 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01766		IS3 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01767	tnp	IS3 family ISAzvi9 transposase ORF A	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01783		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01811	tnp	IS481 family ISAzvi11 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01875		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01876	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_01927	tnp	IS481 family ISAzvi11 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02075	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02076		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02077		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02078		IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02138		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02140		IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02145	iS5	IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02151	iS5	IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02192		IS630 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02228		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02230		IS5/IS1182 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02231		Transposase, IS4	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02232		IS4 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02233		Integrase, catalytic domain-containing protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02234	insO	Transposase InsO family protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02247	xerD	Phage integrase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02351	iS5	IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02462		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02466		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02488		Transposase inactivated derivative	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02583	orfB	Transposase of insertion sequence ISRm10-1, orfB C-terminus protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02584	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02663		IS630 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02664	tnp	IS110 family ISAzvi2 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02723		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02773	tnp	IS4 family ISAzvi7 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02838	tnp	IS701 family ISAzvi8 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02847		IS4 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02856	tnp	IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02866	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02867	orfB	Transposase of insertion sequence ISRm10-1, orfB C-terminus protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02956		IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02957		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02958	tnp	IS4 family ISAzvi7 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02959		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02960	rAYT	REP-associated tyrosine transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02968		Integrase, catalytic core	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02975	tnp	IS481 family ISAzvi11 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02976		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_02977	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03138		Integrase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03165	tnp	IS110 family ISAzvi2 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03166	csa3	Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03216	fimB	Prophage CPS-53 integrase,integrase,Site-specific recombinase XerD,Phage integrase family	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03217		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03218	tnp	IS701 family ISAzvi10 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03220		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03221		IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03222		(pseudo) Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03248		IS630 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03251	iS5	IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03252	tnp	IS3 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03255		IS3 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03631	fimB	Phage integrase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03632		IS3 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03633		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03634	tnp	IS110 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03635	tnp	IS3 family transposase ORF A	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03733		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03759		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03760		IS3 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03761		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03762	tnp	IS110 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03763	tnp	IS3 family transposase ORF A	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03766		IS4 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03797		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03806	tnpB	Transposase, IS891/IS1136/IS1341	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03890		Phage integrase-like protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_03980		Transposase IS3/IS911	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04032	tnp	IS110 family ISAzvi2 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04033		IS630 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04095	tnp	IS4 family ISAzvi6 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04142	tnp	IS110 family ISAzvi2 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04143		IS630 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04158	tnp	IS4-like element ISAzvi5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04431	tnp	IS110 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04453	intI1	class 1 integron integrase IntI1	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04512		tyrosine-type recombinase/integrase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04519		Site-specific integrase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04521		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04529	iS5	IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04536		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04537		IS5 family transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04604	tnp	IS481 family ISAzvi11 transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04650		site-specific integrase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04763		Integrase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04773	fimB	Phage integrase family protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04845		Transposase	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04846	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	GHOGEG_04849	tnpB	Transposase, IS891/IS1136/IS1341	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	gall_formation	virB4	gate	2.0	-	symbol	GHOGEG_03180	virD4	Conjugal transfer protein TraG	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	gall_formation	virB4	gate	2.0	-	symbol	GHOGEG_03198	virD2	Type VI secretion protein	contig_1
-Avinelandii_DJ	C	C7	Admissibility_gate	gall_formation	virB4	gate	2.0	-	symbol	GHOGEG_03233	virB4	conjugative transfer ATPase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	GHOGEG_01568	hlyD	HlyD family secretion protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	GHOGEG_02465	hlyD	Secretion protein, HlyD family	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	GHOGEG_00959	fhaC	Hemolysin activation/secretion protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	GHOGEG_01571		Thermostable hemolysin	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	GHOGEG_03108	mpfA	Hemolysin-like protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	GHOGEG_03387	fhaC	Hemolysin activation/secretion protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	GHOGEG_04708	yqfA	Hemolysin III	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_00708	istA	IS21 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_00709	istB	IS21-like element helper ATPase IstB	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_02793	istB	IS21-like element helper ATPase IstB	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_02794	istA	IS21 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_03253	istB	IS21-like element helper ATPase IstB	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_03254	istA	IS21 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_03265	xerC	Phage integrase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_04331	xerC	tyrosine recombinase XerC	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_04513	istA	IS21 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	GHOGEG_04514	istB	IS21-like element helper ATPase IstB	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00233		integrase arm-type DNA-binding domain-containing protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00379	tnpB	Transposase IS891/IS1136/IS1341	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00670	tnp	IS481 family ISAzvi11 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00706		IS701 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00707		Transposase IS4-like domain-containing protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00710		IS630 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00711	tnp	IS110 family ISAzvi2 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00712		IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00713		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00715		IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00727		IS3 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00728	tnp	IS110 family ISAzvi4 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00729	tnp	IS3 family transposase ORF A	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00827		IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00828		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00871	tnp	IS481 family ISAzvi11 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00956	tnp	IS1595 family ISAzvi1 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_00957	tnp	IS4 family ISAzvi7 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01078		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01080		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01083	tnp	IS110 family ISAzvi2 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01084		IS630 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01086		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01093	tnp	IS1595 family ISAzvi1 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01153		IS110 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01222		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01223		IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01297	tnpB	Transposase, IS891/IS1136/IS1341	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01298	tnp	IS481 family ISAzvi11 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01329		Transposase IS200-like domain-containing protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01367		Integrase-like protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01374		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01377	tnp	IS3 family ISAzvi9 transposase ORF A	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01378		IS3 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01379	insH	Transposase InsH N-terminal domain-containing protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01386	iS5	IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01388	tnp	IS701 family ISAzvi8 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01400	tnpB	Transposase, IS891/IS1136/IS1341	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01443		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01444	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01543	tnp	IS4 family ISAzvi7 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01549	tnp	IS4 family ISAzvi7 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01553	tnp	IS110 family ISAzvi3 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01766		IS3 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01767	tnp	IS3 family ISAzvi9 transposase ORF A	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01783		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01811	tnp	IS481 family ISAzvi11 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01875		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01876	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_01927	tnp	IS481 family ISAzvi11 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02075	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02076		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02077		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02078		IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02138		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02140		IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02145	iS5	IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02151	iS5	IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02192		IS630 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02228		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02230		IS5/IS1182 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02231		Transposase, IS4	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02232		IS4 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02233		Integrase, catalytic domain-containing protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02234	insO	Transposase InsO family protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02247	xerD	Phage integrase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02351	iS5	IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02462		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02466		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02488		Transposase inactivated derivative	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02583	orfB	Transposase of insertion sequence ISRm10-1, orfB C-terminus protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02584	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02663		IS630 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02664	tnp	IS110 family ISAzvi2 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02723		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02773	tnp	IS4 family ISAzvi7 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02838	tnp	IS701 family ISAzvi8 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02847		IS4 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02856	tnp	IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02866	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02867	orfB	Transposase of insertion sequence ISRm10-1, orfB C-terminus protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02956		IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02957		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02958	tnp	IS4 family ISAzvi7 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02959		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02960	rAYT	REP-associated tyrosine transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02968		Integrase, catalytic core	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02975	tnp	IS481 family ISAzvi11 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02976		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_02977	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03138		Integrase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03165	tnp	IS110 family ISAzvi2 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03166	csa3	Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03216	fimB	Prophage CPS-53 integrase,integrase,Site-specific recombinase XerD,Phage integrase family	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03217		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03218	tnp	IS701 family ISAzvi10 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03220		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03221		IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03222		(pseudo) Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03248		IS630 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03251	iS5	IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03252	tnp	IS3 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03255		IS3 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03631	fimB	Phage integrase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03632		IS3 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03633		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03634	tnp	IS110 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03635	tnp	IS3 family transposase ORF A	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03733		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03759		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03760		IS3 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03761		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03762	tnp	IS110 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03763	tnp	IS3 family transposase ORF A	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03766		IS4 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03797		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03806	tnpB	Transposase, IS891/IS1136/IS1341	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03890		Phage integrase-like protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_03980		Transposase IS3/IS911	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04032	tnp	IS110 family ISAzvi2 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04033		IS630 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04095	tnp	IS4 family ISAzvi6 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04142	tnp	IS110 family ISAzvi2 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04143		IS630 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04158	tnp	IS4-like element ISAzvi5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04431	tnp	IS110 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04453	intI1	class 1 integron integrase IntI1	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04512		tyrosine-type recombinase/integrase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04519		Site-specific integrase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04521		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04529	iS5	IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04536		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04537		IS5 family transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04604	tnp	IS481 family ISAzvi11 transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04650		site-specific integrase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04763		Integrase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04773	fimB	Phage integrase family protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04845		Transposase	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04846	orfA	Transposase of insertion sequence ISRm10-1, orfA protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	GHOGEG_04849	tnpB	Transposase, IS891/IS1136/IS1341	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	gall_formation	virB4	gate	2.0	-	symbol	GHOGEG_03180	virD4	Conjugal transfer protein TraG	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	gall_formation	virB4	gate	2.0	-	symbol	GHOGEG_03198	virD2	Type VI secretion protein	contig_1
+Avinelandii_DJ	C	C7	Safety_exclusion	gall_formation	virB4	gate	2.0	-	symbol	GHOGEG_03233	virB4	conjugative transfer ATPase	contig_1
 Avinelandii_DJ	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	GHOGEG_01301	gyrA	DNA gyrase subunit A	contig_1
 Avinelandii_DJ	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	GHOGEG_01679	atpD	F0F1 ATP synthase subunit beta	contig_1
 Avinelandii_DJ	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	GHOGEG_03449	recA	recombinase RecA	contig_1
@@ -2460,23 +2460,23 @@ Bamyloliquefaciens_DSM7	C	C4	Signalling	AI2_signalling	luxS	signalling	1.0	ai2_q
 Bamyloliquefaciens_DSM7	C	C5	Signal_interference	quorum_quenching_lactonase	aiiA	quenching	3.0	-	product	HNIBPI_01533		6-phosphogluconolactonase	contig_1
 Bamyloliquefaciens_DSM7	C	C6	Exploitation	public_good_consumption		exploitation	1.0	-	product	HNIBPI_03888		Minor extracellular protease	contig_1
 Bamyloliquefaciens_DSM7	C	C6	Exploitation	public_good_consumption		exploitation	1.0	-	product	HNIBPI_03925		Minor extracellular protease	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	HNIBPI_01134	hlyD	HlyD family secretion protein	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	HNIBPI_02252		Hemolysin-3 like protein	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	HNIBPI_02508		Putative hemolysin	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	HNIBPI_00914	xerC	Tyrosine recombinase xerC	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	HNIBPI_01838	xerC	tyrosine recombinase XerC	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	HNIBPI_03343	xerC	Tyrosine recombinase xerC	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	HNIBPI_00753	yokI	Bacillus transposase YokI	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	HNIBPI_00931		Transposase	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	HNIBPI_01399		Transposase	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	HNIBPI_01969		Integrase	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	HNIBPI_01994		Tn3 family transposase	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	HNIBPI_02134		Tn3 family transposase	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	HNIBPI_03156		Transposase	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	HNIBPI_03707		Transposase or phage integrase	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	HNIBPI_04063		Tn3 family transposase	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	HNIBPI_04179	spoIIIJ	YidC family membrane integrase SpoIIIJ	contig_1
-Bamyloliquefaciens_DSM7	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	ec	HNIBPI_00795		Pectate lyase	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	HNIBPI_01134	hlyD	HlyD family secretion protein	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	HNIBPI_02252		Hemolysin-3 like protein	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	HNIBPI_02508		Putative hemolysin	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	HNIBPI_00914	xerC	Tyrosine recombinase xerC	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	HNIBPI_01838	xerC	tyrosine recombinase XerC	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	HNIBPI_03343	xerC	Tyrosine recombinase xerC	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	HNIBPI_00753	yokI	Bacillus transposase YokI	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	HNIBPI_00931		Transposase	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	HNIBPI_01399		Transposase	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	HNIBPI_01969		Integrase	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	HNIBPI_01994		Tn3 family transposase	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	HNIBPI_02134		Tn3 family transposase	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	HNIBPI_03156		Transposase	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	HNIBPI_03707		Transposase or phage integrase	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	HNIBPI_04063		Tn3 family transposase	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	HNIBPI_04179	spoIIIJ	YidC family membrane integrase SpoIIIJ	contig_1
+Bamyloliquefaciens_DSM7	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	ec	HNIBPI_00795		Pectate lyase	contig_1
 Bamyloliquefaciens_DSM7	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	HNIBPI_00006	gyrB	DNA gyrase subunit B	contig_1
 Bamyloliquefaciens_DSM7	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	HNIBPI_00007	gyrA	DNA gyrase subunit A	contig_1
 Bamyloliquefaciens_DSM7	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	HNIBPI_00139	rpoB	DNA-directed RNA polymerase subunit beta	contig_1
@@ -4877,57 +4877,57 @@ Bcereus_ATCC14579	C	C5	Signal_interference	quorum_quenching_lactonase	aiiA	quenc
 Bcereus_ATCC14579	C	C5	Signal_interference	quorum_quenching_acylase	pvdQ	quenching	2.0	-	symbol	IFBPDN_03307	pvdQ	Penicillin acylase II	contig_1
 Bcereus_ATCC14579	C	C6	Exploitation	public_good_consumption		exploitation	1.0	-	product	IFBPDN_04422	aprE	Minor extracellular protease VpR	contig_1
 Bcereus_ATCC14579	C	C6	Exploitation	public_good_consumption		exploitation	1.0	-	product	IFBPDN_04946	aprE	Minor extracellular protease vpr	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	enterotoxin	cytK	gate	3.0	-	symbol	IFBPDN_01993	entFM	enterotoxin EntFM	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	enterotoxin	hblA	gate	3.0	-	symbol	IFBPDN_03162	hblA	hemolytic enterotoxin HBL binding subunit HblA	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	enterotoxin	hblA	gate	3.0	-	symbol	IFBPDN_03163	hblB	hemolytic enterotoxin HBL binding subunit HblB	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	enterotoxin	hblA	gate	3.0	-	symbol	IFBPDN_03164	hblD	hemolytic enterotoxin HBL lytic component L1	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	enterotoxin	hblA	gate	3.0	-	symbol	IFBPDN_03165	hblC	hemolytic enterotoxin HBL lytic component L2	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_01132	cytK2	beta-channel forming cytolysin CytK2	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_02244	hly-III	Hemolysin-3	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_03577	hlyIIR	hemolysin II regulator HlyIIR	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_03578	hlyII	hemolysin II HlyII	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_05178	alo	anthrolysin O/cereolysin O family cholesterol-dependent cytolysin Alo	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_05535	yqfA	Hemolysin	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	IFBPDN_03888	xerC	tyrosine recombinase XerC	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_00607	tnp	IS200/IS605 family ISBce3 transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_00957		site-specific integrase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_01480	xerD	Site-specific recombinase, phage integrase family	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_01569	tnp	IS200/IS605 family ISBce3 transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_01850	tnp	IS3 family ISBce18 transposase ORF A	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_01851	tnp	IS3 family transposase ORF B	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_02389	tnp	IS3 family transposase ORF B	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_02390	tnp	IS3 family ISBce18 transposase ORF A	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_02392	tnp	IS200/IS605 family ISBce3 transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_02536	tnp	IS3 family ISBce18 transposase ORF A	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_02537	tnp	IS3 family transposase ORF B	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_02663	tnp	IS200/IS605 family ISBce3 transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_02692		IS4 family transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_02776		Transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_02873	tnp	IS3 family ISBce19 transposase ORF A	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_02874	tnp	IS3 family transposase ORF B	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_02898		Integrase catalytic domain-containing protein	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_03227		Transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_03369		(pseudo) Transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_03399		Transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_03936		Integrase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_04519		Site-specific integrase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_04521		Phage integrase family protein	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_04877		IS3 family transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_04880	tnp	IS3 family transposase ORF B	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_05188		Transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_05192		Transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_05206		IS6 family transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_05260	tnp	IS3 family ISBce18 transposase ORF A	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_05261	tnp	IS3 family transposase ORF B	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_05277	tnp	IS200/IS605 family ISBce3 transposase	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	IFBPDN_05573	spoIIIJ	YidC family membrane integrase SpoIIIJ	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	enterotoxin	nheA	gate	3.0	-	symbol	IFBPDN_01835	nheA	non-hemolytic enterotoxin NHE subunit A	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	enterotoxin	nheA	gate	3.0	-	symbol	IFBPDN_01836	nheB	non-hemolytic enterotoxin NHE subunit B	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	enterotoxin	nheA	gate	3.0	-	symbol	IFBPDN_01837	nheC	non-hemolytic enterotoxin NHE subunit C	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	product	IFBPDN_01615		Pectate lyase superfamily protein domain-containing protein	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	product	IFBPDN_02747		Pectate lyase superfamily protein domain-containing protein	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	toxin_regulator	plcR	gate	2.0	-	symbol	IFBPDN_05437	papR	PapR protein	contig_1
-Bcereus_ATCC14579	C	C7	Admissibility_gate	toxin_regulator	plcR	gate	2.0	-	symbol	IFBPDN_05438	plcR	transcriptional regulator PlcR	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	enterotoxin	cytK	gate	3.0	-	symbol	IFBPDN_01993	entFM	enterotoxin EntFM	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	enterotoxin	hblA	gate	3.0	-	symbol	IFBPDN_03162	hblA	hemolytic enterotoxin HBL binding subunit HblA	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	enterotoxin	hblA	gate	3.0	-	symbol	IFBPDN_03163	hblB	hemolytic enterotoxin HBL binding subunit HblB	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	enterotoxin	hblA	gate	3.0	-	symbol	IFBPDN_03164	hblD	hemolytic enterotoxin HBL lytic component L1	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	enterotoxin	hblA	gate	3.0	-	symbol	IFBPDN_03165	hblC	hemolytic enterotoxin HBL lytic component L2	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_01132	cytK2	beta-channel forming cytolysin CytK2	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_02244	hly-III	Hemolysin-3	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_03577	hlyIIR	hemolysin II regulator HlyIIR	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_03578	hlyII	hemolysin II HlyII	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_05178	alo	anthrolysin O/cereolysin O family cholesterol-dependent cytolysin Alo	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	IFBPDN_05535	yqfA	Hemolysin	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	IFBPDN_03888	xerC	tyrosine recombinase XerC	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_00607	tnp	IS200/IS605 family ISBce3 transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_00957		site-specific integrase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_01480	xerD	Site-specific recombinase, phage integrase family	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_01569	tnp	IS200/IS605 family ISBce3 transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_01850	tnp	IS3 family ISBce18 transposase ORF A	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_01851	tnp	IS3 family transposase ORF B	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_02389	tnp	IS3 family transposase ORF B	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_02390	tnp	IS3 family ISBce18 transposase ORF A	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_02392	tnp	IS200/IS605 family ISBce3 transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_02536	tnp	IS3 family ISBce18 transposase ORF A	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_02537	tnp	IS3 family transposase ORF B	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_02663	tnp	IS200/IS605 family ISBce3 transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_02692		IS4 family transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_02776		Transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_02873	tnp	IS3 family ISBce19 transposase ORF A	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_02874	tnp	IS3 family transposase ORF B	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_02898		Integrase catalytic domain-containing protein	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_03227		Transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_03369		(pseudo) Transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_03399		Transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_03936		Integrase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_04519		Site-specific integrase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_04521		Phage integrase family protein	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_04877		IS3 family transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_04880	tnp	IS3 family transposase ORF B	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_05188		Transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_05192		Transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_05206		IS6 family transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_05260	tnp	IS3 family ISBce18 transposase ORF A	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_05261	tnp	IS3 family transposase ORF B	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_05277	tnp	IS200/IS605 family ISBce3 transposase	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	IFBPDN_05573	spoIIIJ	YidC family membrane integrase SpoIIIJ	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	enterotoxin	nheA	gate	3.0	-	symbol	IFBPDN_01835	nheA	non-hemolytic enterotoxin NHE subunit A	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	enterotoxin	nheA	gate	3.0	-	symbol	IFBPDN_01836	nheB	non-hemolytic enterotoxin NHE subunit B	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	enterotoxin	nheA	gate	3.0	-	symbol	IFBPDN_01837	nheC	non-hemolytic enterotoxin NHE subunit C	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	product	IFBPDN_01615		Pectate lyase superfamily protein domain-containing protein	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	product	IFBPDN_02747		Pectate lyase superfamily protein domain-containing protein	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	toxin_regulator	plcR	gate	2.0	-	symbol	IFBPDN_05437	papR	PapR protein	contig_1
+Bcereus_ATCC14579	C	C7	Safety_exclusion	toxin_regulator	plcR	gate	2.0	-	symbol	IFBPDN_05438	plcR	transcriptional regulator PlcR	contig_1
 Bcereus_ATCC14579	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	IFBPDN_00005	gyrB	DNA topoisomerase (ATP-hydrolyzing) subunit B	contig_1
 Bcereus_ATCC14579	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	IFBPDN_00006	gyrA	DNA gyrase subunit A	contig_1
 Bcereus_ATCC14579	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	IFBPDN_00126	rpoB	DNA-directed RNA polymerase subunit beta	contig_1
@@ -5864,19 +5864,19 @@ Bsubtilis_168	C	C4	Signalling	AI2_signalling	luxS	signalling	1.0	ai2_qs	symbol	K
 Bsubtilis_168	C	C5	Signal_interference	quorum_quenching_lactonase	aiiA	quenching	3.0	-	product	KBPOGL_01426	pgl	6-phosphogluconolactonase	contig_1
 Bsubtilis_168	C	C5	Signal_interference	quorum_quenching_lactonase	aiiA	quenching	3.0	-	product	KBPOGL_03202	ytnP	putative quorum-quenching lactonase YtnP	contig_1
 Bsubtilis_168	C	C5	Signal_interference	quorum_quenching_lactonase	aiiA	quenching	3.0	-	product	KBPOGL_03564	yvrE	Putative sugar lactone lactonase YvrE	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	KBPOGL_02362	yplQ	Hemolysin-3-like protein	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	KBPOGL_01755	xerC	tyrosine recombinase XerC	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	KBPOGL_00548	int	ICEBs1 integrase	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	KBPOGL_00849		Integrase	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	KBPOGL_01264		Transposase IS204/IS1001/IS1096/IS1165 DDE domain-containing protein	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	KBPOGL_01915		Transposase	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	KBPOGL_01995	yoeC	putative integrase/recombinase YoeC	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	KBPOGL_02254	yopP	SPbeta prophage-derived putative integrase/recombinase YopP	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	KBPOGL_02349	yokA	serine-type integrase SprA	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	KBPOGL_04376	spoIIIJ	YidC family membrane integrase SpoIIIJ	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	KBPOGL_02022	pelB	Pectin lyase	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	KBPOGL_03744	pelC	Pectate lyase C	contig_1
-Bsubtilis_168	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	ec	KBPOGL_00844	pel	pectate lyase	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	KBPOGL_02362	yplQ	Hemolysin-3-like protein	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	KBPOGL_01755	xerC	tyrosine recombinase XerC	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	KBPOGL_00548	int	ICEBs1 integrase	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	KBPOGL_00849		Integrase	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	KBPOGL_01264		Transposase IS204/IS1001/IS1096/IS1165 DDE domain-containing protein	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	KBPOGL_01915		Transposase	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	KBPOGL_01995	yoeC	putative integrase/recombinase YoeC	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	KBPOGL_02254	yopP	SPbeta prophage-derived putative integrase/recombinase YopP	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	KBPOGL_02349	yokA	serine-type integrase SprA	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	KBPOGL_04376	spoIIIJ	YidC family membrane integrase SpoIIIJ	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	KBPOGL_02022	pelB	Pectin lyase	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	KBPOGL_03744	pelC	Pectate lyase C	contig_1
+Bsubtilis_168	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	ec	KBPOGL_00844	pel	pectate lyase	contig_1
 Bsubtilis_168	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	KBPOGL_00006	gyrB	DNA gyrase subunit B	contig_1
 Bsubtilis_168	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	KBPOGL_00007	gyrA	DNA gyrase subunit A	contig_1
 Bsubtilis_168	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	KBPOGL_00138	rpoB	DNA-directed RNA polymerase subunit beta	contig_1
@@ -7114,22 +7114,22 @@ Bvelezensis_FZB42	C	C4	Signalling	AI2_signalling	luxS	signalling	1.0	ai2_qs	symb
 Bvelezensis_FZB42	C	C5	Signal_interference	quorum_quenching_lactonase	aiiA	quenching	3.0	-	product	NBGLPC_01314		6-phosphogluconolactonase	contig_1
 Bvelezensis_FZB42	C	C6	Exploitation	public_good_consumption		exploitation	1.0	-	product	NBGLPC_03584		Minor extracellular protease	contig_1
 Bvelezensis_FZB42	C	C6	Exploitation	public_good_consumption		exploitation	1.0	-	product	NBGLPC_03618		Minor extracellular protease	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	NBGLPC_00944	hlyD	HlyD family secretion protein	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	NBGLPC_02024		Hemolysin-3 like protein	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	NBGLPC_02298		Putative hemolysin	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	NBGLPC_01631	xerC	tyrosine recombinase XerC	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	NBGLPC_01205		Transposase	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	NBGLPC_01763		N-terminal phage integrase SAM-like domain-containing protein	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	NBGLPC_01898		Transposase	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	NBGLPC_02368	tnp	IS3 family transposase ORF A	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	NBGLPC_02369	tnp	IS3 family transposase ORF B	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	NBGLPC_02883		Transposase	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	NBGLPC_03586	tnp	IS3 family transposase ORF A	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	NBGLPC_03587	tnp	IS3 family transposase ORF B	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	NBGLPC_03710	tnp	IS3 family transposase ORF A	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	NBGLPC_03711	tnp	IS3 family transposase ORF B	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	NBGLPC_03868	spoIIIJ	YidC family membrane integrase SpoIIIJ	contig_1
-Bvelezensis_FZB42	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	ec	NBGLPC_00786		Pectate lyase	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	NBGLPC_00944	hlyD	HlyD family secretion protein	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	NBGLPC_02024		Hemolysin-3 like protein	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	NBGLPC_02298		Putative hemolysin	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	NBGLPC_01631	xerC	tyrosine recombinase XerC	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	NBGLPC_01205		Transposase	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	NBGLPC_01763		N-terminal phage integrase SAM-like domain-containing protein	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	NBGLPC_01898		Transposase	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	NBGLPC_02368	tnp	IS3 family transposase ORF A	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	NBGLPC_02369	tnp	IS3 family transposase ORF B	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	NBGLPC_02883		Transposase	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	NBGLPC_03586	tnp	IS3 family transposase ORF A	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	NBGLPC_03587	tnp	IS3 family transposase ORF B	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	NBGLPC_03710	tnp	IS3 family transposase ORF A	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	NBGLPC_03711	tnp	IS3 family transposase ORF B	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	NBGLPC_03868	spoIIIJ	YidC family membrane integrase SpoIIIJ	contig_1
+Bvelezensis_FZB42	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	ec	NBGLPC_00786		Pectate lyase	contig_1
 Bvelezensis_FZB42	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	NBGLPC_00006	gyrB	DNA gyrase subunit B	contig_1
 Bvelezensis_FZB42	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	NBGLPC_00007	gyrA	DNA gyrase subunit A	contig_1
 Bvelezensis_FZB42	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	NBGLPC_00135	rpoB	DNA-directed RNA polymerase subunit beta	contig_1
@@ -9619,78 +9619,78 @@ Pfluorescens_SBW25	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	
 Pfluorescens_SBW25	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	OGPOLJ_01037		TonB-dependent siderophore receptor	contig_1
 Pfluorescens_SBW25	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	OGPOLJ_04080		Ferric siderophore receptor	contig_1
 Pfluorescens_SBW25	C	C6	Exploitation	nutrient_competition		exploitation	1.0	-	product	OGPOLJ_02740		Carbohydrate ABC transporter permease	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_00661		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_01380		Hemolysin-like protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_01381		Hemolysin	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_02436		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_03115		Thermostable hemolysin	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_03183		Hemolysin activation/secretion protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_03236		Hemolysin activation/secretion protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_05756		Hemolysin III	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	symbol	OGPOLJ_00736	sctC	type III secretion system outer membrane ring subunit SctC	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	symbol	OGPOLJ_04596	sctC	type III secretion system outer membrane ring subunit SctC	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00730	sctR	type III secretion system export apparatus subunit SctR	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00731	sctS	type III secretion system export apparatus subunit SctS	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00732	sctT	type III secretion system export apparatus subunit SctT	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00733	sctU	type III secretion system export apparatus subunit SctU	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00735	hrpT	HrpT family type III secretion system protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00738	sctL	type III secretion system stator protein SctL	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00740	sctJ	type III secretion system inner membrane ring lipoprotein SctJ	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00742		Type III secretion system, regulatory protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00970	cesT	CesT family type III secretion system chaperone	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGPOLJ_01900	tnpA	IS66-like element accessory protein TnpA	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGPOLJ_01903	istA	IS21 family transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGPOLJ_01904	istB	IS21-like element helper ATPase IstB	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGPOLJ_05315	tnpA	IS66-like element accessory protein TnpA	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGPOLJ_05970	xerC	tyrosine recombinase XerC	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_00155		Transposase IS200-like domain-containing protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_00186		Tyrosine-type recombinase/integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_00224		transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_00228		Integrase catalytic domain-containing protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01464		Site-specific integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01603		integrase core domain-containing protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01894		Prophage CP4-57 integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01901		Integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01925	tnpC	IS66 family transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01948		Transposase DDE domain-containing protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01969		Transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01970		Transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01985		Integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02163		Transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02174		REP-associated tyrosine transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02202	intA	Prophage integrase IntA	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02265		(pseudo) Integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02406	tnp	IS3 family ISPa107 transposase ORF A	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02407		IS3 family transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02435	insH	Transposase InsH N-terminal domain-containing protein	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02480		Transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02484	tnpC	IS66 family transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02507		Transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02508		IS3 family transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02515		Integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02686		Transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02812		Site-specific integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02819		Transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_03072		Transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_03335		tyrosine-type recombinase/integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_03663		Integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_03927		REP-associated tyrosine transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_04129		Integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_04143		Transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_04241		Transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_04256		REP-associated tyrosine transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05000		Integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05076		Integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05292		Prophage CP4-57 integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05295		Integrase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05298		Transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05302		IS3 family transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05303	tnp	IS3 family ISPa107 transposase ORF A	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05316	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05317	tnpC	IS66 family transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05873		IS3 family transposase	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05874	tnp	IS3 family ISPa107 transposase ORF A	contig_1
-Pfluorescens_SBW25	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	ec	OGPOLJ_03220		Pectate lyase domain-containing protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_00661		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_01380		Hemolysin-like protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_01381		Hemolysin	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_02436		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_03115		Thermostable hemolysin	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_03183		Hemolysin activation/secretion protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_03236		Hemolysin activation/secretion protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGPOLJ_05756		Hemolysin III	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	symbol	OGPOLJ_00736	sctC	type III secretion system outer membrane ring subunit SctC	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	symbol	OGPOLJ_04596	sctC	type III secretion system outer membrane ring subunit SctC	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00730	sctR	type III secretion system export apparatus subunit SctR	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00731	sctS	type III secretion system export apparatus subunit SctS	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00732	sctT	type III secretion system export apparatus subunit SctT	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00733	sctU	type III secretion system export apparatus subunit SctU	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00735	hrpT	HrpT family type III secretion system protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00738	sctL	type III secretion system stator protein SctL	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00740	sctJ	type III secretion system inner membrane ring lipoprotein SctJ	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00742		Type III secretion system, regulatory protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGPOLJ_00970	cesT	CesT family type III secretion system chaperone	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGPOLJ_01900	tnpA	IS66-like element accessory protein TnpA	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGPOLJ_01903	istA	IS21 family transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGPOLJ_01904	istB	IS21-like element helper ATPase IstB	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGPOLJ_05315	tnpA	IS66-like element accessory protein TnpA	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGPOLJ_05970	xerC	tyrosine recombinase XerC	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_00155		Transposase IS200-like domain-containing protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_00186		Tyrosine-type recombinase/integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_00224		transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_00228		Integrase catalytic domain-containing protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01464		Site-specific integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01603		integrase core domain-containing protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01894		Prophage CP4-57 integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01901		Integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01925	tnpC	IS66 family transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01948		Transposase DDE domain-containing protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01969		Transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01970		Transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_01985		Integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02163		Transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02174		REP-associated tyrosine transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02202	intA	Prophage integrase IntA	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02265		(pseudo) Integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02406	tnp	IS3 family ISPa107 transposase ORF A	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02407		IS3 family transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02435	insH	Transposase InsH N-terminal domain-containing protein	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02480		Transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02484	tnpC	IS66 family transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02507		Transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02508		IS3 family transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02515		Integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02686		Transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02812		Site-specific integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_02819		Transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_03072		Transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_03335		tyrosine-type recombinase/integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_03663		Integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_03927		REP-associated tyrosine transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_04129		Integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_04143		Transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_04241		Transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_04256		REP-associated tyrosine transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05000		Integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05076		Integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05292		Prophage CP4-57 integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05295		Integrase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05298		Transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05302		IS3 family transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05303	tnp	IS3 family ISPa107 transposase ORF A	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05316	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05317	tnpC	IS66 family transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05873		IS3 family transposase	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGPOLJ_05874	tnp	IS3 family ISPa107 transposase ORF A	contig_1
+Pfluorescens_SBW25	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	ec	OGPOLJ_03220		Pectate lyase domain-containing protein	contig_1
 Pfluorescens_SBW25	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	OGPOLJ_00004	gyrB	DNA topoisomerase (ATP-hydrolyzing) subunit B	contig_1
 Pfluorescens_SBW25	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	OGPOLJ_01200	recA	recombinase RecA	contig_1
 Pfluorescens_SBW25	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	OGPOLJ_01647	gyrA	DNA gyrase subunit A	contig_1
@@ -11445,73 +11445,73 @@ Ppolymyxa_E681	C	C5	Signal_interference	quorum_quenching_lactonase	aiiA	quenchin
 Ppolymyxa_E681	C	C5	Signal_interference	quorum_quenching_lactonase	aiiA	quenching	3.0	-	product	COFGLE_00474		6-phosphogluconolactonase	contig_1
 Ppolymyxa_E681	C	C5	Signal_interference	quorum_quenching_lactonase	aiiA	quenching	3.0	-	product	COFGLE_02062	pgl	6-phosphogluconolactonase 6-P-gluconolactonase	contig_1
 Ppolymyxa_E681	C	C5	Signal_interference	quorum_quenching_lactonase	aiiA	quenching	3.0	-	product	COFGLE_04412		SMP-30/gluconolactonase/LRE family protein	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	COFGLE_01884	yqfA	Hemolysin D	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	COFGLE_02667	emrA	Hemolysin D	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	COFGLE_00833	xerC	Recombinase XerC	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	COFGLE_02513	xerC	Recombinase XerC	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_00015		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_00545		transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_00582		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_00832		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_00894		IS3 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_00895		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_00989		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_00990		IS3 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_01071		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_01075		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_01206		IS5 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_01492		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_01493		IS3 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_01553		IS30 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_01555		Site-specific integrase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02207		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02208		(pseudo) IS5 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02294		transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02308		IS30 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02360		(pseudo) IS5 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02361		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02413		IS5 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02443		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02509		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02510		IS3 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02613		IS3 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02617		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02618		IS3 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02621		transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02622		IS3 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02628		Transposase IS116/IS110/IS902 C-terminal domain-containing protein	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02701		IS30 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02767		IS1182 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02858		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02956		IS1182 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02988		IS3 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_02989		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03026		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03051	insH	Transposase InsH N-terminal domain-containing protein	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03052		IS1182 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03095		IS5 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03197		IS3 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03198		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03339		(pseudo) IS5 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03340		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03341		IS5 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03344		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03345		(pseudo) IS5 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03363	xerA	site-specific tyrosine recombinase/integron integrase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03491		transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03528		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_03529		IS3 family transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_04244		Mu transposase C-terminal domain-containing protein	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_04245	tnsA	heteromeric transposase endonuclease subunit TnsA	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	COFGLE_04544		Transposase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	COFGLE_01395	pelB	Pectin lyase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	COFGLE_01602	pelA	pectate lyase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	COFGLE_02530	celZ	CelZ protein	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	COFGLE_03495	pelB	Pectate lyase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	ec	COFGLE_00249		Pectate lyase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	ec	COFGLE_04750	pel9A	Pectate lyase L	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	product	COFGLE_00912		Pectate lyase	contig_1
-Ppolymyxa_E681	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	product	COFGLE_02841		Rhamnogalacturonase A/B/Epimerase-like pectate lyase domain-containing protein	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	COFGLE_01884	yqfA	Hemolysin D	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	COFGLE_02667	emrA	Hemolysin D	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	COFGLE_00833	xerC	Recombinase XerC	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	COFGLE_02513	xerC	Recombinase XerC	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_00015		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_00545		transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_00582		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_00832		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_00894		IS3 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_00895		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_00989		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_00990		IS3 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_01071		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_01075		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_01206		IS5 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_01492		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_01493		IS3 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_01553		IS30 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_01555		Site-specific integrase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02207		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02208		(pseudo) IS5 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02294		transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02308		IS30 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02360		(pseudo) IS5 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02361		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02413		IS5 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02443		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02509		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02510		IS3 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02613		IS3 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02617		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02618		IS3 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02621		transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02622		IS3 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02628		Transposase IS116/IS110/IS902 C-terminal domain-containing protein	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02701		IS30 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02767		IS1182 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02858		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02956		IS1182 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02988		IS3 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_02989		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03026		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03051	insH	Transposase InsH N-terminal domain-containing protein	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03052		IS1182 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03095		IS5 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03197		IS3 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03198		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03339		(pseudo) IS5 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03340		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03341		IS5 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03344		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03345		(pseudo) IS5 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03363	xerA	site-specific tyrosine recombinase/integron integrase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03491		transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03528		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_03529		IS3 family transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_04244		Mu transposase C-terminal domain-containing protein	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_04245	tnsA	heteromeric transposase endonuclease subunit TnsA	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	COFGLE_04544		Transposase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	COFGLE_01395	pelB	Pectin lyase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	COFGLE_01602	pelA	pectate lyase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	COFGLE_02530	celZ	CelZ protein	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	COFGLE_03495	pelB	Pectate lyase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	ec	COFGLE_00249		Pectate lyase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	ec	COFGLE_04750	pel9A	Pectate lyase L	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	product	COFGLE_00912		Pectate lyase	contig_1
+Ppolymyxa_E681	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	product	COFGLE_02841		Rhamnogalacturonase A/B/Epimerase-like pectate lyase domain-containing protein	contig_1
 Ppolymyxa_E681	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	COFGLE_00006	gyrB	DNA topoisomerase (ATP-hydrolyzing) subunit B	contig_1
 Ppolymyxa_E681	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	COFGLE_00008	gyrA	DNA gyrase subunit A	contig_1
 Ppolymyxa_E681	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	COFGLE_01990	recA	recombinase RecA	contig_1
@@ -13831,35 +13831,35 @@ Pprotegens_CHA0	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	sym
 Pprotegens_CHA0	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	symbol	LBEHOP_05740	fhuA	TonB-dependent outermembrane ferrichrome receptor FhuA	contig_1
 Pprotegens_CHA0	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	LBEHOP_02395		TonB-dependent siderophore receptor	contig_1
 Pprotegens_CHA0	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	LBEHOP_04189		Outer membrane ferric siderophore receptor	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_00150	hlyD	HlyD family secretion protein	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_00174	hlyB	Haemolysin activator HlyB C-terminal domain-containing protein	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_00509	hlyB	Hemolysin secretion protein HlyB	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_02514	hlyB	Hemolysin secretion protein HlyB	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_02649	hlyD	HlyD family efflux transporter periplasmic adaptor subunit	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_03431	hlyB	Hemolysin secretion protein HlyB	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_04421	hlyB	Hemolysin secretion protein HlyB	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_04743	hlyD	HlyD family secretion protein	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_05436	hlyB	Hemolysin secretion protein HlyB	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_00725		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_01614		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_02927		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_04367	shlB	Hemolysin transporter protein ShlB	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_04368		Hemolysin	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_05849		Hemolysin III	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	LBEHOP_03118	xerC	Site-specific recombinase XerC	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	LBEHOP_06060	xerC	tyrosine recombinase XerC	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	LBEHOP_00322		Integrase	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	LBEHOP_02011		Transposase	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	LBEHOP_02012		IS3 family transposase	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	LBEHOP_02283		Transposase	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	LBEHOP_02492		Integrase	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	LBEHOP_02926	insH	Transposase InsH N-terminal domain-containing protein	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	LBEHOP_03543		Putative site-specific recombinase, integrase family	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	LBEHOP_03902		Putative site-specific recombinase, integrase family	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	LBEHOP_05207		Integrase	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	LBEHOP_03064	pelB	Biofilm formation protein PelB	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	LBEHOP_03065	pelC	Polysaccharide auxiliary transport protein PelC	contig_1
-Pprotegens_CHA0	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	LBEHOP_03066	pelD	Putative polysaccharide auxiliary transport protein PelD	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_00150	hlyD	HlyD family secretion protein	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_00174	hlyB	Haemolysin activator HlyB C-terminal domain-containing protein	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_00509	hlyB	Hemolysin secretion protein HlyB	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_02514	hlyB	Hemolysin secretion protein HlyB	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_02649	hlyD	HlyD family efflux transporter periplasmic adaptor subunit	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_03431	hlyB	Hemolysin secretion protein HlyB	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_04421	hlyB	Hemolysin secretion protein HlyB	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_04743	hlyD	HlyD family secretion protein	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	LBEHOP_05436	hlyB	Hemolysin secretion protein HlyB	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_00725		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_01614		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_02927		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_04367	shlB	Hemolysin transporter protein ShlB	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_04368		Hemolysin	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	LBEHOP_05849		Hemolysin III	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	LBEHOP_03118	xerC	Site-specific recombinase XerC	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	LBEHOP_06060	xerC	tyrosine recombinase XerC	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	LBEHOP_00322		Integrase	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	LBEHOP_02011		Transposase	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	LBEHOP_02012		IS3 family transposase	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	LBEHOP_02283		Transposase	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	LBEHOP_02492		Integrase	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	LBEHOP_02926	insH	Transposase InsH N-terminal domain-containing protein	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	LBEHOP_03543		Putative site-specific recombinase, integrase family	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	LBEHOP_03902		Putative site-specific recombinase, integrase family	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	LBEHOP_05207		Integrase	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	LBEHOP_03064	pelB	Biofilm formation protein PelB	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	LBEHOP_03065	pelC	Polysaccharide auxiliary transport protein PelC	contig_1
+Pprotegens_CHA0	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	LBEHOP_03066	pelD	Putative polysaccharide auxiliary transport protein PelD	contig_1
 Pprotegens_CHA0	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	LBEHOP_00004	gyrB	DNA topoisomerase (ATP-hydrolyzing) subunit B	contig_1
 Pprotegens_CHA0	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	LBEHOP_01287	recA	recombinase RecA	contig_1
 Pprotegens_CHA0	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	LBEHOP_04454	gyrA	DNA gyrase subunit A	contig_1
@@ -16278,40 +16278,40 @@ Pprotegens_Pf5	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	symb
 Pprotegens_Pf5	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	symbol	OPEBAA_05873	fhuA	TonB-dependent outermembrane ferrichrome receptor FhuA	contig_1
 Pprotegens_Pf5	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	OPEBAA_02350		TonB-dependent siderophore receptor	contig_1
 Pprotegens_Pf5	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	OPEBAA_04177		Outer membrane ferric siderophore receptor	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_00149	hlyD	HlyD family secretion protein	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_00172	hlyB	Haemolysin activator HlyB C-terminal domain-containing protein	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_00505	hlyB	Hemolysin secretion protein HlyB	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_02468	hlyB	Hemolysin secretion protein HlyB	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_02603	hlyD	HlyD family efflux transporter periplasmic adaptor subunit	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_03430	hlyB	Hemolysin secretion protein HlyB	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_04405	hlyB	Hemolysin secretion protein HlyB	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_04723	hlyD	HlyD family secretion protein	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_05552	hlyB	Hemolysin secretion protein HlyB	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_00721		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_01586		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_02892		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_04352	shlB	Hemolysin transporter protein ShlB	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_04353		Hemolysin	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_05979		Hemolysin III	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OPEBAA_03116	xerC	Site-specific recombinase XerC	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OPEBAA_06190	xerC	tyrosine recombinase XerC	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_00320		Integrase	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_01588		(pseudo) IS5 family transposase	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_01882		Min27-like integrase DNA-binding domain-containing protein	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_02019		Site-specific recombinase, phage integrase family	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_02166		Phage integrase family protein	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_03083		Site-specific recombinase, phage integrase family	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_03084		Site-specific recombinase, phage integrase family	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_03085		Integrase	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_03236		Transposase	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_03237		(pseudo) REP-associated tyrosine transposase	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_03906		Transposase, IS5 family	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_04796		Integrase regulator R	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_04901		Site-specific recombinase, phage integrase family	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OPEBAA_05130		Integrase	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	OPEBAA_03047	pelB	Biofilm formation protein PelB	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	OPEBAA_03048	pelC	Polysaccharide auxiliary transport protein PelC	contig_1
-Pprotegens_Pf5	C	C7	Admissibility_gate	maceration	pelA	gate	2.0	-	symbol	OPEBAA_03049	pelD	Putative polysaccharide auxiliary transport protein PelD	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_00149	hlyD	HlyD family secretion protein	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_00172	hlyB	Haemolysin activator HlyB C-terminal domain-containing protein	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_00505	hlyB	Hemolysin secretion protein HlyB	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_02468	hlyB	Hemolysin secretion protein HlyB	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_02603	hlyD	HlyD family efflux transporter periplasmic adaptor subunit	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_03430	hlyB	Hemolysin secretion protein HlyB	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_04405	hlyB	Hemolysin secretion protein HlyB	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_04723	hlyD	HlyD family secretion protein	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	symbol	OPEBAA_05552	hlyB	Hemolysin secretion protein HlyB	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_00721		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_01586		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_02892		ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_04352	shlB	Hemolysin transporter protein ShlB	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_04353		Hemolysin	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OPEBAA_05979		Hemolysin III	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OPEBAA_03116	xerC	Site-specific recombinase XerC	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OPEBAA_06190	xerC	tyrosine recombinase XerC	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_00320		Integrase	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_01588		(pseudo) IS5 family transposase	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_01882		Min27-like integrase DNA-binding domain-containing protein	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_02019		Site-specific recombinase, phage integrase family	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_02166		Phage integrase family protein	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_03083		Site-specific recombinase, phage integrase family	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_03084		Site-specific recombinase, phage integrase family	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_03085		Integrase	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_03236		Transposase	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_03237		(pseudo) REP-associated tyrosine transposase	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_03906		Transposase, IS5 family	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_04796		Integrase regulator R	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_04901		Site-specific recombinase, phage integrase family	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OPEBAA_05130		Integrase	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	OPEBAA_03047	pelB	Biofilm formation protein PelB	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	OPEBAA_03048	pelC	Polysaccharide auxiliary transport protein PelC	contig_1
+Pprotegens_Pf5	C	C7	Safety_exclusion	maceration	pelA	gate	2.0	-	symbol	OPEBAA_03049	pelD	Putative polysaccharide auxiliary transport protein PelD	contig_1
 Pprotegens_Pf5	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	OPEBAA_00004	gyrB	DNA topoisomerase (ATP-hydrolyzing) subunit B	contig_1
 Pprotegens_Pf5	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	OPEBAA_01264	recA	recombinase RecA	contig_1
 Pprotegens_Pf5	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	OPEBAA_04434	gyrA	DNA gyrase subunit A	contig_1
@@ -18505,111 +18505,111 @@ Pputida_KT2440	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	prod
 Pputida_KT2440	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	OGNELE_02746	fiu	Outer membrane ferric siderophore receptor	contig_1
 Pputida_KT2440	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	OGNELE_03341	cirA	TonB-dependent siderophore receptor	contig_1
 Pputida_KT2440	C	C6	Exploitation	siderophore_piracy	fhuA	exploitation	2.0	-	product	OGNELE_03772	fiu	TonB-dependent siderophore receptor	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	phytotoxin	cmaA	gate	3.0	-	product	OGNELE_03989		Syringomycin biosynthesis enzyme 2	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGNELE_00605	fhaC	ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGNELE_02427	xhlA	Hemolysin XhlA	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGNELE_02771	tssD	Hemolysin-coregulated protein	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGNELE_02864		Thermostable hemolysin	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGNELE_04060		Calcium-binding protein, hemolysin-type	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGNELE_04297	tssD	Hemolysin-coregulated protein	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	hemolysin	hlyA	gate	2.0	-	product	OGNELE_05272	yqfA	Hemolysin III	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGNELE_04063		EscE/YscE/SsaE family type III secretion system needle protein co-chaperone	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGNELE_02997	xerC	Tyrosine recombinase XerC	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGNELE_03694	tnpA	IS66-like element accessory protein TnpA	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGNELE_03998	xerC	Site-specific recombinase, phage integrase family	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGNELE_04182	tnpA	IS66-like element accessory protein TnpA	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGNELE_04195	tnpA	IS66-like element accessory protein TnpA	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGNELE_04666	tnpA	IS66-like element accessory protein TnpA	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGNELE_04669	tnpA	IS66-like element accessory protein TnpA	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGNELE_05521	xerC	tyrosine recombinase XerC	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	symbol	OGNELE_05700	tnpA	IS66-like element accessory protein TnpA	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_00006		Integrase catalytic domain-containing protein	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_00349	tnp	IS110 family transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_00403		Integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_00557	tnp	IS110 family ISPpu10 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_00600	rAYT	REP-associated tyrosine transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_00683	tnp	IS66 family ISPpu15 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_00684	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_01170		Integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_01193	tnp	IS110 family ISPpu9 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_01331	tnp	IS110 family ISPpu9 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_01602	xerD	Phage integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_01629	fimB	Phage integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_01730	tnp	IS110 family ISPpu10 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_01948	tnp	IS4 family ISPpu8 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02025	tnp	IS1182 family ISPpu16 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02066	fimB	Site-specific recombinase, phage integrase family	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02067		Integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02101	tnp	IS4 family ISPpu8 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02232	tnp	IS4 family ISPpu8 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02254	tnp	IS110 family ISPpu10 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02337	tnp	IS4 family ISPpu8 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02437	xerD	Integrative genetic element Ppu40, integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02654		Phage integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02681	tnp	IS4 family ISPpu8 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02727	tnp	IS110 family ISPpu9 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_02981		Integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03030		Transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03091		Integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03120		Tn3 family transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03121	tnpC	Tn3 family transposase post-transcriptional regulator TnpC	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03128	tnp	IS5 family transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03131	tnp	IS3 family transposase ORF A	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03132	tnp	IS3 family ISPpu33 transposase ORF A	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03133		IS3 family transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03172		AP2-like integrase N-terminal domain-containing protein	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03295	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03296	tnp	IS66 family ISPpu13 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03576	tnp	IS110 family ISPpu9 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03665		IS1479 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03693	tnp	IS110 family transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03695	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03696	tnp	IS66 family ISPsko1 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03697	tnp	IS110 family ISPpu10 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03783	tnp	IS110 family ISPpu9 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03873		Integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_03886		Transposase IS66 C-terminal domain-containing protein	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04000	tnp	IS5 family transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04103	fimB	Phage integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04138		Phage integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04180	tnp	IS66 family ISPsko1 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04181	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04196	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04197	tnp	IS66 family ISPsko1 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04201	tnp	IS66 family ISPpu13 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04202	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04203		Site-specific recombinase, phage integrase family	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04240	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04241	tnp	IS66 family ISPpu15 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04308	tnp	IS66 family ISPpu15 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04309	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04541	tnp	IS4 family ISPpu8 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04635		IS5 family transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04636		IS5 family transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04637		Site-specific recombinase, phage integrase family	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04638		Integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04639		Integrase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04648		Transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04649		IS3 family transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04667	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04668	tnp	IS66 family ISPsko1 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04670	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04671	tnp	IS66 family ISPpu14 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04672	tnp	IS3 family transposase ORF A	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04673		IS3 family transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04694		Tc1-like transposase DDE domain-containing protein	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04704		Transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04854	tnp	IS110 family ISPpu10 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_04859	tnp	IS110 family ISPpu9 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_05022	tnp	IS66 family ISPpu15 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_05023	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_05071	tnp	IS110 family ISPpu9 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_05335	tnp	IS110 family ISPpu10 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_05590	tnp	IS110 family ISPpu10 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_05698	tnp	IS66 family ISPpu14 transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_05699	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_05712		Transposase	contig_1
-Pputida_KT2440	C	C7	Admissibility_gate	mobile_element	intI	gate	1.0	-	product	OGNELE_05713		Transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	phytotoxin	cmaA	gate	3.0	-	product	OGNELE_03989		Syringomycin biosynthesis enzyme 2	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGNELE_00605	fhaC	ShlB/FhaC/HecB family hemolysin secretion/activation protein	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGNELE_02427	xhlA	Hemolysin XhlA	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGNELE_02771	tssD	Hemolysin-coregulated protein	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGNELE_02864		Thermostable hemolysin	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGNELE_04060		Calcium-binding protein, hemolysin-type	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGNELE_04297	tssD	Hemolysin-coregulated protein	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	hemolysin	hlyA	gate	2.0	-	product	OGNELE_05272	yqfA	Hemolysin III	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	gate	3.0	-	product	OGNELE_04063		EscE/YscE/SsaE family type III secretion system needle protein co-chaperone	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGNELE_02997	xerC	Tyrosine recombinase XerC	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGNELE_03694	tnpA	IS66-like element accessory protein TnpA	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGNELE_03998	xerC	Site-specific recombinase, phage integrase family	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGNELE_04182	tnpA	IS66-like element accessory protein TnpA	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGNELE_04195	tnpA	IS66-like element accessory protein TnpA	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGNELE_04666	tnpA	IS66-like element accessory protein TnpA	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGNELE_04669	tnpA	IS66-like element accessory protein TnpA	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGNELE_05521	xerC	tyrosine recombinase XerC	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	symbol	OGNELE_05700	tnpA	IS66-like element accessory protein TnpA	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_00006		Integrase catalytic domain-containing protein	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_00349	tnp	IS110 family transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_00403		Integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_00557	tnp	IS110 family ISPpu10 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_00600	rAYT	REP-associated tyrosine transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_00683	tnp	IS66 family ISPpu15 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_00684	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_01170		Integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_01193	tnp	IS110 family ISPpu9 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_01331	tnp	IS110 family ISPpu9 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_01602	xerD	Phage integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_01629	fimB	Phage integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_01730	tnp	IS110 family ISPpu10 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_01948	tnp	IS4 family ISPpu8 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02025	tnp	IS1182 family ISPpu16 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02066	fimB	Site-specific recombinase, phage integrase family	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02067		Integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02101	tnp	IS4 family ISPpu8 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02232	tnp	IS4 family ISPpu8 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02254	tnp	IS110 family ISPpu10 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02337	tnp	IS4 family ISPpu8 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02437	xerD	Integrative genetic element Ppu40, integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02654		Phage integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02681	tnp	IS4 family ISPpu8 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02727	tnp	IS110 family ISPpu9 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_02981		Integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03030		Transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03091		Integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03120		Tn3 family transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03121	tnpC	Tn3 family transposase post-transcriptional regulator TnpC	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03128	tnp	IS5 family transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03131	tnp	IS3 family transposase ORF A	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03132	tnp	IS3 family ISPpu33 transposase ORF A	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03133		IS3 family transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03172		AP2-like integrase N-terminal domain-containing protein	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03295	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03296	tnp	IS66 family ISPpu13 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03576	tnp	IS110 family ISPpu9 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03665		IS1479 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03693	tnp	IS110 family transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03695	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03696	tnp	IS66 family ISPsko1 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03697	tnp	IS110 family ISPpu10 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03783	tnp	IS110 family ISPpu9 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03873		Integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_03886		Transposase IS66 C-terminal domain-containing protein	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04000	tnp	IS5 family transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04103	fimB	Phage integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04138		Phage integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04180	tnp	IS66 family ISPsko1 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04181	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04196	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04197	tnp	IS66 family ISPsko1 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04201	tnp	IS66 family ISPpu13 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04202	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04203		Site-specific recombinase, phage integrase family	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04240	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04241	tnp	IS66 family ISPpu15 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04308	tnp	IS66 family ISPpu15 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04309	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04541	tnp	IS4 family ISPpu8 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04635		IS5 family transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04636		IS5 family transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04637		Site-specific recombinase, phage integrase family	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04638		Integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04639		Integrase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04648		Transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04649		IS3 family transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04667	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04668	tnp	IS66 family ISPsko1 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04670	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04671	tnp	IS66 family ISPpu14 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04672	tnp	IS3 family transposase ORF A	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04673		IS3 family transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04694		Tc1-like transposase DDE domain-containing protein	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04704		Transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04854	tnp	IS110 family ISPpu10 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_04859	tnp	IS110 family ISPpu9 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_05022	tnp	IS66 family ISPpu15 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_05023	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_05071	tnp	IS110 family ISPpu9 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_05335	tnp	IS110 family ISPpu10 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_05590	tnp	IS110 family ISPpu10 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_05698	tnp	IS66 family ISPpu14 transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_05699	tnpB	IS66 family insertion sequence element accessory protein TnpB	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_05712		Transposase	contig_1
+Pputida_KT2440	C	C7	Safety_exclusion	mobile_element	intI	gate	1.0	-	product	OGNELE_05713		Transposase	contig_1
 Pputida_KT2440	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	OGNELE_00004	gyrB	DNA topoisomerase (ATP-hydrolyzing) subunit B	contig_1
 Pputida_KT2440	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	OGNELE_01706	recA	recombinase RecA	contig_1
 Pputida_KT2440	C	C8	Identity_and_quality	housekeeping	rpoB	qc	1.0	-	symbol	OGNELE_01846	gyrA	DNA gyrase subunit A	contig_1

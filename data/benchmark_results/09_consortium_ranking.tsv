@@ -1,4 +1,4 @@
-rank	consortium	size	gate	blocked_pairs	caution_pairs	admissibility_veto	objective_coverage	complementarity	crossfeeding_links	redundancy_mean_jaccard	objective_score	recommendation
+rank	consortium	size	gate	blocked_pairs	caution_pairs	safety_exclusion	objective_coverage	complementarity	crossfeeding_links	redundancy_mean_jaccard	objective_score	recommendation
 1	Avinelandii_DJ+Ppolymyxa_E681+Pputida_KT2440	3	clear	-	-	-	0.898	0.074	1	0.706	0.532	test
 2	Avinelandii_DJ+Ppolymyxa_E681	2	clear	-	-	-	0.871	0.073	1	0.631	0.526	test
 3	Avinelandii_DJ+Pfluorescens_SBW25+Ppolymyxa_E681	3	clear	-	-	-	0.880	0.049	1	0.713	0.514	test

@@ -8,8 +8,8 @@ Avinelandii_DJ	immunity	C2	cioA	volatile_hcn	volatile_hcn	3.0	ec	8	1	confirmed	-
 Avinelandii_DJ	resistance	C3	acrB	-	antibiotic_dapg,antibiotic_pyoluteorin,antibiotic_phenazine	2.0	symbol	30	1	confirmed	-	Efflux-mediated tolerance is documented for these small-molecule antibiotics; it is not evidence of protection against peptides or contact-delivered effectors
 Avinelandii_DJ	resistance	C3	emrB	-	antibiotic_dapg,antibiotic_phenazine	1.0	symbol	8	1	confirmed	-	
 Avinelandii_DJ	resistance	C3	katA	-	antibiotic_phenazine	1.0	symbol	10	1	confirmed	-	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection
-Avinelandii_DJ	resistance	C3	bla	-	-	1.0	symbol	10	1	confirmed	-	Reported for the record and for the admissibility gate rather than for consortium compatibility
-Avinelandii_DJ	resistance	C3	ermB	-	-	1.0	product	209	1	candidate	-	Acquired resistance is an admissibility concern; see C7
+Avinelandii_DJ	resistance	C3	bla	-	-	1.0	symbol	10	1	confirmed	-	Reported for the record and for the safety exclusion gate rather than for consortium compatibility
+Avinelandii_DJ	resistance	C3	ermB	-	-	1.0	product	209	1	candidate	-	Acquired resistance is an safety exclusion concern; see C7
 Avinelandii_DJ	signalling	C4	luxI	ahl_qs	-	2.0	symbol	1	1	confirmed	-	Many weapons and traits are quorum-regulated, so signalling genes decide whether they are expressed at all
 Avinelandii_DJ	signalling	C4	comQ	peptide_qs	-	1.0	symbol	1	1	confirmed	-	Governs surfactin and competence in Bacillus; cross-talk between members can be constructive or disruptive
 Avinelandii_DJ	signalling	C4	rpfF	dsf_qs	-	1.0	symbol	2	1	confirmed	-	
@@ -28,8 +28,8 @@ Bamyloliquefaciens_DSM7	immunity	C2	cioA	volatile_hcn	volatile_hcn	3.0	ec	1	1	co
 Bamyloliquefaciens_DSM7	resistance	C3	acrB	-	antibiotic_dapg,antibiotic_pyoluteorin,antibiotic_phenazine	2.0	product	5	1	candidate	-	Efflux-mediated tolerance is documented for these small-molecule antibiotics; it is not evidence of protection against peptides or contact-delivered effectors
 Bamyloliquefaciens_DSM7	resistance	C3	macB	-	lipopeptide_surfactin,lipopeptide_fengycin,lipopeptide_iturin	2.0	symbol	2	1	confirmed	-	BceAB-type peptide-detoxification modules confer partial protection against lipopeptides; they are not evidence of protection against lanthipeptides or contact systems
 Bamyloliquefaciens_DSM7	resistance	C3	katA	-	antibiotic_phenazine	1.0	symbol	10	1	confirmed	-	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection
-Bamyloliquefaciens_DSM7	resistance	C3	bla	-	-	1.0	symbol	8	1	confirmed	-	Reported for the record and for the admissibility gate rather than for consortium compatibility
-Bamyloliquefaciens_DSM7	resistance	C3	ermB	-	-	1.0	product	235	1	candidate	-	Acquired resistance is an admissibility concern; see C7
+Bamyloliquefaciens_DSM7	resistance	C3	bla	-	-	1.0	symbol	8	1	confirmed	-	Reported for the record and for the safety exclusion gate rather than for consortium compatibility
+Bamyloliquefaciens_DSM7	resistance	C3	ermB	-	-	1.0	product	235	1	candidate	-	Acquired resistance is an safety exclusion concern; see C7
 Bamyloliquefaciens_DSM7	signalling	C4	comQ	peptide_qs	-	1.0	symbol	1	1	confirmed	-	Governs surfactin and competence in Bacillus; cross-talk between members can be constructive or disruptive
 Bamyloliquefaciens_DSM7	signalling	C4	luxS	ai2_qs	-	1.0	symbol	1	1	confirmed	-	Interspecies signal, so a shared language between otherwise unrelated members
 Bamyloliquefaciens_DSM7	quenching	C5	aiiA	-	ahl_qs	3.0	product	1	1	candidate	-	A quencher silences a partner's quorum-regulated traits without inhibiting its growth: an incompatibility that a co-culture growth curve will not show
@@ -45,8 +45,8 @@ Bcereus_ATCC14579	resistance	C3	acrB	-	antibiotic_dapg,antibiotic_pyoluteorin,an
 Bcereus_ATCC14579	resistance	C3	emrB	-	antibiotic_dapg,antibiotic_phenazine	1.0	symbol	1	1	confirmed	-	
 Bcereus_ATCC14579	resistance	C3	macB	-	lipopeptide_surfactin,lipopeptide_fengycin,lipopeptide_iturin	2.0	product	1	1	candidate	-	BceAB-type peptide-detoxification modules confer partial protection against lipopeptides; they are not evidence of protection against lanthipeptides or contact systems
 Bcereus_ATCC14579	resistance	C3	katA	-	antibiotic_phenazine	1.0	symbol	11	1	confirmed	-	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection
-Bcereus_ATCC14579	resistance	C3	bla	-	-	1.0	symbol	28	1	confirmed	-	Reported for the record and for the admissibility gate rather than for consortium compatibility
-Bcereus_ATCC14579	resistance	C3	ermB	-	-	1.0	product	382	1	candidate	-	Acquired resistance is an admissibility concern; see C7
+Bcereus_ATCC14579	resistance	C3	bla	-	-	1.0	symbol	28	1	confirmed	-	Reported for the record and for the safety exclusion gate rather than for consortium compatibility
+Bcereus_ATCC14579	resistance	C3	ermB	-	-	1.0	product	382	1	candidate	-	Acquired resistance is an safety exclusion concern; see C7
 Bcereus_ATCC14579	signalling	C4	agrA	peptide_qs	-	1.0	symbol	1	1	confirmed	-	
 Bcereus_ATCC14579	signalling	C4	comQ	peptide_qs	-	1.0	symbol	9	1	confirmed	-	Governs surfactin and competence in Bacillus; cross-talk between members can be constructive or disruptive
 Bcereus_ATCC14579	signalling	C4	luxS	ai2_qs	-	1.0	symbol	2	1	confirmed	-	Interspecies signal, so a shared language between otherwise unrelated members
@@ -69,8 +69,8 @@ Bsubtilis_168	immunity	C2	cioA	volatile_hcn	volatile_hcn	3.0	ec	1	1	confirmed	-	
 Bsubtilis_168	resistance	C3	acrB	-	antibiotic_dapg,antibiotic_pyoluteorin,antibiotic_phenazine	2.0	product	11	1	candidate	-	Efflux-mediated tolerance is documented for these small-molecule antibiotics; it is not evidence of protection against peptides or contact-delivered effectors
 Bsubtilis_168	resistance	C3	emrB	-	antibiotic_dapg,antibiotic_phenazine	1.0	symbol	4	1	confirmed	-	
 Bsubtilis_168	resistance	C3	katA	-	antibiotic_phenazine	1.0	symbol	10	1	confirmed	-	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection
-Bsubtilis_168	resistance	C3	bla	-	-	1.0	symbol	2	1	confirmed	-	Reported for the record and for the admissibility gate rather than for consortium compatibility
-Bsubtilis_168	resistance	C3	ermB	-	-	1.0	product	195	1	candidate	-	Acquired resistance is an admissibility concern; see C7
+Bsubtilis_168	resistance	C3	bla	-	-	1.0	symbol	2	1	confirmed	-	Reported for the record and for the safety exclusion gate rather than for consortium compatibility
+Bsubtilis_168	resistance	C3	ermB	-	-	1.0	product	195	1	candidate	-	Acquired resistance is an safety exclusion concern; see C7
 Bsubtilis_168	signalling	C4	comQ	peptide_qs	-	1.0	symbol	4	1	confirmed	-	Governs surfactin and competence in Bacillus; cross-talk between members can be constructive or disruptive
 Bsubtilis_168	signalling	C4	luxS	ai2_qs	-	1.0	symbol	1	1	confirmed	-	Interspecies signal, so a shared language between otherwise unrelated members
 Bsubtilis_168	quenching	C5	aiiA	-	ahl_qs	3.0	product	3	1	candidate	-	A quencher silences a partner's quorum-regulated traits without inhibiting its growth: an incompatibility that a co-culture growth curve will not show
@@ -86,8 +86,8 @@ Bvelezensis_FZB42	immunity	C2	cioA	volatile_hcn	volatile_hcn	3.0	ec	1	1	confirme
 Bvelezensis_FZB42	resistance	C3	acrB	-	antibiotic_dapg,antibiotic_pyoluteorin,antibiotic_phenazine	2.0	product	5	1	candidate	-	Efflux-mediated tolerance is documented for these small-molecule antibiotics; it is not evidence of protection against peptides or contact-delivered effectors
 Bvelezensis_FZB42	resistance	C3	macB	-	lipopeptide_surfactin,lipopeptide_fengycin,lipopeptide_iturin	2.0	symbol	2	1	confirmed	-	BceAB-type peptide-detoxification modules confer partial protection against lipopeptides; they are not evidence of protection against lanthipeptides or contact systems
 Bvelezensis_FZB42	resistance	C3	katA	-	antibiotic_phenazine	1.0	symbol	10	1	confirmed	-	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection
-Bvelezensis_FZB42	resistance	C3	bla	-	-	1.0	symbol	11	1	confirmed	-	Reported for the record and for the admissibility gate rather than for consortium compatibility
-Bvelezensis_FZB42	resistance	C3	ermB	-	-	1.0	product	221	1	candidate	-	Acquired resistance is an admissibility concern; see C7
+Bvelezensis_FZB42	resistance	C3	bla	-	-	1.0	symbol	11	1	confirmed	-	Reported for the record and for the safety exclusion gate rather than for consortium compatibility
+Bvelezensis_FZB42	resistance	C3	ermB	-	-	1.0	product	221	1	candidate	-	Acquired resistance is an safety exclusion concern; see C7
 Bvelezensis_FZB42	signalling	C4	luxR	ahl_qs	-	1.0	symbol	1	1	confirmed	-	Orphan LuxR receivers let a strain eavesdrop on a partner's signals
 Bvelezensis_FZB42	signalling	C4	comQ	peptide_qs	-	1.0	symbol	2	1	confirmed	-	Governs surfactin and competence in Bacillus; cross-talk between members can be constructive or disruptive
 Bvelezensis_FZB42	signalling	C4	luxS	ai2_qs	-	1.0	symbol	1	1	confirmed	-	Interspecies signal, so a shared language between otherwise unrelated members
@@ -105,8 +105,8 @@ Pfluorescens_SBW25	immunity	C2	cioA	volatile_hcn	volatile_hcn	3.0	ec	11	1	confir
 Pfluorescens_SBW25	resistance	C3	acrB	-	antibiotic_dapg,antibiotic_pyoluteorin,antibiotic_phenazine	2.0	symbol	21	1	confirmed	-	Efflux-mediated tolerance is documented for these small-molecule antibiotics; it is not evidence of protection against peptides or contact-delivered effectors
 Pfluorescens_SBW25	resistance	C3	macB	-	lipopeptide_surfactin,lipopeptide_fengycin,lipopeptide_iturin	2.0	symbol	3	1	confirmed	-	BceAB-type peptide-detoxification modules confer partial protection against lipopeptides; they are not evidence of protection against lanthipeptides or contact systems
 Pfluorescens_SBW25	resistance	C3	katA	-	antibiotic_phenazine	1.0	symbol	11	1	confirmed	-	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection
-Pfluorescens_SBW25	resistance	C3	bla	-	-	1.0	symbol	10	1	confirmed	-	Reported for the record and for the admissibility gate rather than for consortium compatibility
-Pfluorescens_SBW25	resistance	C3	ermB	-	-	1.0	symbol	352	1	confirmed	-	Acquired resistance is an admissibility concern; see C7
+Pfluorescens_SBW25	resistance	C3	bla	-	-	1.0	symbol	10	1	confirmed	-	Reported for the record and for the safety exclusion gate rather than for consortium compatibility
+Pfluorescens_SBW25	resistance	C3	ermB	-	-	1.0	symbol	352	1	confirmed	-	Acquired resistance is an safety exclusion concern; see C7
 Pfluorescens_SBW25	signalling	C4	luxR	ahl_qs	-	1.0	symbol	3	1	confirmed	-	Orphan LuxR receivers let a strain eavesdrop on a partner's signals
 Pfluorescens_SBW25	quenching	C5	aiiA	-	ahl_qs	3.0	product	11	1	candidate	-	A quencher silences a partner's quorum-regulated traits without inhibiting its growth: an incompatibility that a co-culture growth curve will not show
 Pfluorescens_SBW25	quenching	C5	pvdQ	-	ahl_qs	2.0	symbol	2	1	confirmed	-	
@@ -123,8 +123,8 @@ Ppolymyxa_E681	immunity	C2	cioA	volatile_hcn	volatile_hcn	3.0	ec	1	1	confirmed	-
 Ppolymyxa_E681	resistance	C3	acrB	-	antibiotic_dapg,antibiotic_pyoluteorin,antibiotic_phenazine	2.0	symbol	7	1	confirmed	-	Efflux-mediated tolerance is documented for these small-molecule antibiotics; it is not evidence of protection against peptides or contact-delivered effectors
 Ppolymyxa_E681	resistance	C3	emrB	-	antibiotic_dapg,antibiotic_phenazine	1.0	symbol	5	1	confirmed	-	
 Ppolymyxa_E681	resistance	C3	katA	-	antibiotic_phenazine	1.0	symbol	6	1	confirmed	-	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection
-Ppolymyxa_E681	resistance	C3	bla	-	-	1.0	symbol	9	1	confirmed	-	Reported for the record and for the admissibility gate rather than for consortium compatibility
-Ppolymyxa_E681	resistance	C3	ermB	-	-	1.0	product	364	1	candidate	-	Acquired resistance is an admissibility concern; see C7
+Ppolymyxa_E681	resistance	C3	bla	-	-	1.0	symbol	9	1	confirmed	-	Reported for the record and for the safety exclusion gate rather than for consortium compatibility
+Ppolymyxa_E681	resistance	C3	ermB	-	-	1.0	product	364	1	candidate	-	Acquired resistance is an safety exclusion concern; see C7
 Ppolymyxa_E681	signalling	C4	luxR	ahl_qs	-	1.0	product	1	1	candidate	-	Orphan LuxR receivers let a strain eavesdrop on a partner's signals
 Ppolymyxa_E681	signalling	C4	agrA	peptide_qs	-	1.0	symbol	2	1	confirmed	-	
 Ppolymyxa_E681	signalling	C4	comQ	peptide_qs	-	1.0	symbol	7	1	confirmed	-	Governs surfactin and competence in Bacillus; cross-talk between members can be constructive or disruptive
@@ -146,8 +146,8 @@ Pprotegens_CHA0	resistance	C3	acrB	-	antibiotic_dapg,antibiotic_pyoluteorin,anti
 Pprotegens_CHA0	resistance	C3	emrB	-	antibiotic_dapg,antibiotic_phenazine	1.0	symbol	2	1	confirmed	-	
 Pprotegens_CHA0	resistance	C3	macB	-	lipopeptide_surfactin,lipopeptide_fengycin,lipopeptide_iturin	2.0	symbol	3	1	confirmed	-	BceAB-type peptide-detoxification modules confer partial protection against lipopeptides; they are not evidence of protection against lanthipeptides or contact systems
 Pprotegens_CHA0	resistance	C3	katA	-	antibiotic_phenazine	1.0	symbol	12	1	confirmed	-	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection
-Pprotegens_CHA0	resistance	C3	bla	-	-	1.0	symbol	6	1	confirmed	-	Reported for the record and for the admissibility gate rather than for consortium compatibility
-Pprotegens_CHA0	resistance	C3	ermB	-	-	1.0	product	339	1	candidate	-	Acquired resistance is an admissibility concern; see C7
+Pprotegens_CHA0	resistance	C3	bla	-	-	1.0	symbol	6	1	confirmed	-	Reported for the record and for the safety exclusion gate rather than for consortium compatibility
+Pprotegens_CHA0	resistance	C3	ermB	-	-	1.0	product	339	1	candidate	-	Acquired resistance is an safety exclusion concern; see C7
 Pprotegens_CHA0	signalling	C4	luxR	ahl_qs	-	1.0	symbol	9	1	confirmed	-	Orphan LuxR receivers let a strain eavesdrop on a partner's signals
 Pprotegens_CHA0	signalling	C4	rpfF	dsf_qs	-	1.0	symbol	1	1	confirmed	-	
 Pprotegens_CHA0	quenching	C5	aiiA	-	ahl_qs	3.0	product	4	1	candidate	-	A quencher silences a partner's quorum-regulated traits without inhibiting its growth: an incompatibility that a co-culture growth curve will not show
@@ -169,8 +169,8 @@ Pprotegens_Pf5	resistance	C3	acrB	-	antibiotic_dapg,antibiotic_pyoluteorin,antib
 Pprotegens_Pf5	resistance	C3	emrB	-	antibiotic_dapg,antibiotic_phenazine	1.0	symbol	2	1	confirmed	-	
 Pprotegens_Pf5	resistance	C3	macB	-	lipopeptide_surfactin,lipopeptide_fengycin,lipopeptide_iturin	2.0	symbol	3	1	confirmed	-	BceAB-type peptide-detoxification modules confer partial protection against lipopeptides; they are not evidence of protection against lanthipeptides or contact systems
 Pprotegens_Pf5	resistance	C3	katA	-	antibiotic_phenazine	1.0	symbol	13	1	confirmed	-	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection
-Pprotegens_Pf5	resistance	C3	bla	-	-	1.0	symbol	6	1	confirmed	-	Reported for the record and for the admissibility gate rather than for consortium compatibility
-Pprotegens_Pf5	resistance	C3	ermB	-	-	1.0	product	344	1	candidate	-	Acquired resistance is an admissibility concern; see C7
+Pprotegens_Pf5	resistance	C3	bla	-	-	1.0	symbol	6	1	confirmed	-	Reported for the record and for the safety exclusion gate rather than for consortium compatibility
+Pprotegens_Pf5	resistance	C3	ermB	-	-	1.0	product	344	1	candidate	-	Acquired resistance is an safety exclusion concern; see C7
 Pprotegens_Pf5	signalling	C4	luxR	ahl_qs	-	1.0	symbol	8	1	confirmed	-	Orphan LuxR receivers let a strain eavesdrop on a partner's signals
 Pprotegens_Pf5	signalling	C4	rpfF	dsf_qs	-	1.0	symbol	1	1	confirmed	-	
 Pprotegens_Pf5	quenching	C5	aiiA	-	ahl_qs	3.0	product	4	1	candidate	-	A quencher silences a partner's quorum-regulated traits without inhibiting its growth: an incompatibility that a co-culture growth curve will not show
@@ -185,8 +185,8 @@ Pputida_KT2440	immunity	C2	cioA	volatile_hcn	volatile_hcn	3.0	ec	9	1	confirmed	-
 Pputida_KT2440	resistance	C3	acrB	-	antibiotic_dapg,antibiotic_pyoluteorin,antibiotic_phenazine	2.0	symbol	44	1	confirmed	-	Efflux-mediated tolerance is documented for these small-molecule antibiotics; it is not evidence of protection against peptides or contact-delivered effectors
 Pputida_KT2440	resistance	C3	emrB	-	antibiotic_dapg,antibiotic_phenazine	1.0	symbol	20	1	confirmed	-	
 Pputida_KT2440	resistance	C3	katA	-	antibiotic_phenazine	1.0	symbol	10	1	confirmed	-	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection
-Pputida_KT2440	resistance	C3	bla	-	-	1.0	symbol	8	1	confirmed	-	Reported for the record and for the admissibility gate rather than for consortium compatibility
-Pputida_KT2440	resistance	C3	ermB	-	-	1.0	product	320	1	candidate	-	Acquired resistance is an admissibility concern; see C7
+Pputida_KT2440	resistance	C3	bla	-	-	1.0	symbol	8	1	confirmed	-	Reported for the record and for the safety exclusion gate rather than for consortium compatibility
+Pputida_KT2440	resistance	C3	ermB	-	-	1.0	product	320	1	candidate	-	Acquired resistance is an safety exclusion concern; see C7
 Pputida_KT2440	signalling	C4	luxR	ahl_qs	-	1.0	product	3	1	candidate	-	Orphan LuxR receivers let a strain eavesdrop on a partner's signals
 Pputida_KT2440	signalling	C4	comQ	peptide_qs	-	1.0	symbol	3	1	confirmed	-	Governs surfactin and competence in Bacillus; cross-talk between members can be constructive or disruptive
 Pputida_KT2440	signalling	C4	rpfF	dsf_qs	-	1.0	symbol	1	1	confirmed	-	

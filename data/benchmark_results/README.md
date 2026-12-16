@@ -33,7 +33,7 @@ bash examples/run_benchmark.sh             # annotation dominates the runtime
 | `03_module_coverage.tsv` | 100 | objective-panel module coverage per strain |
 | `04_trait_scores.tsv` | 120 | aggregate trait scores per strain |
 | `05_pathway_completeness.tsv` | 290 | pathway completeness, used for the cross-feeding term |
-| `06_admissibility_flags.tsv` | 54 | admissibility determinants found, with locus counts and the resulting action |
+| `06_safety_exclusion_flags.tsv` | 54 | safety exclusion determinants found, with locus counts and the resulting action |
 | `07_panel_unmatched.tsv` | — | panel rows that matched nothing in any genome |
 | `08_pairwise_compatibility.tsv` | 90 | the directional gate: one row per ordered pair, with the status and the traits behind it |
 | `09_consortium_ranking.tsv` | 1,013 | every multi-strain combination, its gate status and its score |
@@ -47,7 +47,7 @@ bash examples/run_benchmark.sh             # annotation dominates the runtime
 - 1,013 combinations: 104 pass the gate (12 clear, 92 caution), 909 blocked
 - Passing by size: 25 at two members, 36 at three, 29 at four, 12 at five, 2 at six, none at seven or more
 - Without the sequence cross-check, 80 combinations pass; with it, 104
-- *Bacillus cereus* ATCC 14579 is vetoed on `nheA`, `hblA` and `cytK`, and appears in none of the 104
+- *Bacillus cereus* ATCC 14579 is excluded on `nheA`, `hblA` and `cytK`, and appears in none of the 104
 
 ## Reuse
 

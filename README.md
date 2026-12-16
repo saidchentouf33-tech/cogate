@@ -90,7 +90,7 @@ whole result can collapse to "nothing is compatible" without anything being
 biologically wrong.
 
 So calls are made at the level of the **system**, not the gene. Every antagonistic
-and admissibility row declares a `min_loci` threshold — 2 for a biosynthetic
+and safety exclusion row declares a `min_loci` threshold — 2 for a biosynthetic
 operon, 3 for phenazine and for a T6SS, 1 for the genuinely single-gene
 bacteriocins — and the match must come from a gene symbol, EC number or KEGG
 orthology identifier rather than a product phrase alone. Anything weaker is a
@@ -166,7 +166,7 @@ work. Step 3 additionally needs Bakta's `.faa` protein files.
 | `03_module_coverage.tsv` | weighted coverage per objective module |
 | `04_trait_scores.tsv` | per-strain objective scores |
 | `05_pathway_completeness.tsv` | completeness → auxotrophy → cross-feeding |
-| `06_admissibility_flags.tsv` | safety gates and negative traits |
+| `06_safety_exclusion_flags.tsv` | safety gates and negative traits |
 | `07_panel_unmatched.tsv` | panel rows nothing matched — check your annotation |
 | `11_compatibility_inventory.tsv` | antagonistic traits, immunity, and the confirmed/candidate call |
 | `08_pairwise_compatibility.tsv` | **the directional matrix, one row per ordered pair** |

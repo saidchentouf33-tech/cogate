@@ -4,7 +4,7 @@ Two-layer genome scoring for consortium design.
 
 Layer 1, the core compatibility panel, is mandatory and the same for every
 study: it decides whether a set of strains can coexist, and whether each strain
-is admissible as a product at all. Layer 2, the objective panel, is supplied by
+is safe to use as a product at all. Layer 2, the objective panel, is supplied by
 the user and decides what the consortium is being selected for.
 
     genomes + core panel + objective panel  ->  trait tables
@@ -15,7 +15,7 @@ Outputs (into --outdir):
   03_module_coverage.tsv         strain x objective group, weighted coverage
   04_trait_scores.tsv            strain x headline objective trait
   05_pathway_completeness.tsv    biosynthesis completeness (auxotrophy candidates)
-  06_admissibility_flags.tsv     C7 product gates and objective negative traits
+  06_safety_exclusion_flags.tsv     C7 product gates and objective negative traits
   07_panel_unmatched.tsv         panel rows found in no genome (verify by HMM)
   11_compatibility_inventory.tsv per strain: traits, immunity, resistance,
                                  signalling, quenching, exploitation
@@ -367,8 +367,8 @@ def assess(core: list[PanelRow], objective: list[PanelRow],
         strong = best_ev(strain, r) in {"symbol", "ec", "ko"}
         return "confirmed" if (n_loci(strain, r) >= r.min_loci and strong) else "candidate"
 
-    # 06 admissibility gates and negative traits -----------------------------
-    with open(outdir / "06_admissibility_flags.tsv", "w", newline="", encoding="utf-8") as fh:
+    # 06 safety exclusion gates and negative traits -----------------------------
+    with open(outdir / "06_safety_exclusion_flags.tsv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, delimiter="\t")
         w.writerow(["strain", "layer", "group_id", "submodule", "gene", "role", "weight",
                     "n_features", "n_loci", "call", "best_evidence", "example_product",
@@ -381,7 +381,7 @@ def assess(core: list[PanelRow], objective: list[PanelRow],
                 if not fs:
                     continue
                 call = call_of(strain, r)
-                action = ("VETO_CHECK" if (r.role == "gate" and r.weight >= 3
+                action = ("EXCLUDE_CHECK" if (r.role == "gate" and r.weight >= 3
                                            and call == "confirmed") else "review")
                 w.writerow([strain, r.layer, r.group_id, r.submodule, r.gene, r.role, r.weight,
                             len(fs), n_loci(strain, r), call, best_ev(strain, r),

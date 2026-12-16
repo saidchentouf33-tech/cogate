@@ -6,7 +6,7 @@ The pipeline has two panels and they answer two different questions:
 
 | | file | who writes it | question it answers |
 |---|---|---|---|
-| **Group 1** | `panels/panel_core_compatibility.tsv` | shipped, mandatory | Can these strains live together, and is each one admissible as a product? |
+| **Group 1** | `panels/panel_core_compatibility.tsv` | shipped, mandatory | Can these strains live together, and is each one safe to use as a product? |
 | **Group 2** | `resources/panel_objective_*.tsv` | **you** | What is this consortium being selected *for*? |
 
 Group 1 is domain-independent. Bacteriocins, immunity determinants, type VI

@@ -3,7 +3,7 @@
 Ten complete, publicly available soil and rhizosphere genomes, chosen so that a
 run exercises every part of the pipeline: antagonistic trait-rich producers, defenceless
 targets, near-sibling pairs, a class with no documented immunity, and a strain
-that the admissibility gate should refuse outright.
+that the safety exclusion gate should refuse outright.
 
 Nothing here is ours. Every accession is RefSeq, every assembly is complete, and
 anyone can reproduce a run from scratch.
@@ -20,7 +20,7 @@ past what anyone screens by hand, which is the point.
 | 5 | *Pseudomonas protegens* CHA0 | `GCF_900560965.1` | 6.9 | near-identical to 4; the clearest redundancy case in the set |
 | 6 | *Pseudomonas* [*fluorescens*] SBW25 | `GCF_931907645.1` | 6.7 | rhizosphere coloniser without the antibiotic suite — a likely target rather than a producer |
 | 7 | *Pseudomonas putida* KT2440 | `GCF_045571375.1` | 6.2 | soil generalist, T6SS but no DAPG — partial protection |
-| 8 | *Bacillus cereus* ATCC 14579 | `GCF_006094295.1` | 5.4 | **positive control for the safety gate**: the enterotoxin determinants the C7 rows exist to catch. It should be vetoed out of every combination |
+| 8 | *Bacillus cereus* ATCC 14579 | `GCF_006094295.1` | 5.4 | **positive control for the safety gate**: the enterotoxin determinants the C7 rows exist to catch. It should be excluded out of every combination |
 | 9 | *Paenibacillus polymyxa* E681 | `GCF_014706575.1` | 5.4 | polymyxin and fusaricidin — antagonistic trait chemistry outside both suites above, so a good test of the `unresolved` path |
 | 10 | *Azotobacter vinelandii* DJ | `GCF_036687375.1` | 5.4 | nitrogen fixation for the objective panel, few antagonistic traits — expect a universal target |
 

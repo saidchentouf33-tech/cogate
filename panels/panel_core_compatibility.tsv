@@ -19,7 +19,7 @@
 # layer          C = core compatibility
 # group_id       C1 antagonism, C2 cognate immunity, C3 general resistance,
 #                C4 signalling, C5 signal interference, C6 exploitation,
-#                C7 admissibility gate, C8 identity and assembly quality
+#                C7 safety exclusion gate, C8 identity and assembly quality
 # gene           canonical symbol, matched case-insensitively
 # aliases        other symbols, comma-separated
 # ec, ko         EC number and KEGG orthology id where one applies
@@ -77,8 +77,8 @@ C	C3	General_resistance	efflux_RND	acrB	acrA,tolC,mexB,oprM,mexF,adeB	-	K18138	m
 C	C3	General_resistance	efflux_MFS	emrB	emrA,mdtG,norA,bmr	-	-	multidrug efflux MFS|EmrB	resistance	1	-	antibiotic_dapg,antibiotic_phenazine	-	1
 C	C3	General_resistance	efflux_ABC	macB	macA,bceAB,yvcRS	-	-	macrolide ABC transporter|MacB	resistance	2	-	lipopeptide_surfactin,lipopeptide_fengycin,lipopeptide_iturin	BceAB-type peptide-detoxification modules confer partial protection against lipopeptides; they are not evidence of protection against lanthipeptides or contact systems	1
 C	C3	General_resistance	oxidative_defence	katA	katE,sodA,sodB,ahpC	-	-	catalase|superoxide dismutase|alkyl hydroperoxide reductase	resistance	1	-	antibiotic_phenazine	Phenazine toxicity is oxidative, so a strong oxidative-stress system is genuine partial protection	1
-C	C3	General_resistance	enzymatic_inactivation	bla	ampC,blaZ,oxa	3.5.2.6	-	beta-lactamase	resistance	1	-	-	Reported for the record and for the admissibility gate rather than for consortium compatibility	1
-C	C3	General_resistance	target_modification	ermB	ermC,tetM,vanA,cat,aac,aph	-	-	erm|tet|van|chloramphenicol acetyltransferase|aminoglycoside	resistance	1	-	-	Acquired resistance is an admissibility concern; see C7	1
+C	C3	General_resistance	enzymatic_inactivation	bla	ampC,blaZ,oxa	3.5.2.6	-	beta-lactamase	resistance	1	-	-	Reported for the record and for the safety exclusion gate rather than for consortium compatibility	1
+C	C3	General_resistance	target_modification	ermB	ermC,tetM,vanA,cat,aac,aph	-	-	erm|tet|van|chloramphenicol acetyltransferase|aminoglycoside	resistance	1	-	-	Acquired resistance is an safety exclusion concern; see C7	1
 C	C4	Signalling	AHL_quorum_sensing	luxI	lasI,rhlI,cepI,traI,phzI	2.3.1.184	-	acyl-homoserine-lactone synthase|LuxI family	signalling	2	ahl_qs	-	Many antagonistic traits are quorum-regulated, so signalling genes decide whether they are expressed at all	1
 C	C4	Signalling	AHL_quorum_sensing	luxR	lasR,rhlR,cepR,traR	-	K10913	LuxR family transcriptional regulator|AHL receptor	signalling	1	ahl_qs	-	Orphan LuxR receivers let a strain eavesdrop on a partner's signals	1
 C	C4	Signalling	peptide_quorum_sensing	agrA	agrB,agrC,agrD	-	-	accessory gene regulator|AgrBDCA	signalling	1	peptide_qs	-	-	1
@@ -91,18 +91,18 @@ C	C5	Signal_interference	quorum_quenching_oxidoreductase	bpiB	qsdR	-	-	AHL oxido
 C	C6	Exploitation	siderophore_piracy	fhuA	fhuE,fecA,fepA,pupA,fpvA	-	K02014	TonB-dependent siderophore receptor|ferric siderophore receptor	exploitation	2	-	-	A receptor without a matching biosynthesis cluster marks a cheater that consumes a partner's siderophores; the pipeline compares this against the objective panel's biosynthesis rows	1
 C	C6	Exploitation	public_good_consumption	-	-	-	-	extracellular protease|secreted phosphatase	exploitation	1	-	-	Degrading a partner's secreted enzymes is interference without inhibition	1
 C	C6	Exploitation	nutrient_competition	-	-	-	-	carbohydrate ABC transporter|sugar permease	exploitation	1	-	-	Catabolic overlap is computed from the objective panel's catabolism rows, not scored here	1
-C	C7	Admissibility_gate	enterotoxin	nheA	nheB,nheC	-	-	non-hemolytic enterotoxin Nhe	gate	3	-	-	Mandatory gate: a strain carrying these cannot become a product whatever it does for the plant	1
-C	C7	Admissibility_gate	enterotoxin	hblA	hblC,hblD,hblB	-	-	hemolysin BL|HBL	gate	3	-	-	-	1
-C	C7	Admissibility_gate	enterotoxin	cytK	entFM,bceT,piplc	-	-	cytotoxin K|enterotoxin FM	gate	3	-	-	-	1
-C	C7	Admissibility_gate	emetic_toxin	cesA	cesB,cesC,cesD	-	-	cereulide synthetase	gate	3	-	-	-	1
-C	C7	Admissibility_gate	toxin_regulator	plcR	papR	-	-	transcriptional activator PlcR|PapR	gate	2	-	-	Switches the toxin genes on; report with them	1
-C	C7	Admissibility_gate	phytopathogen_T3SS	hrcC	hrpZ,hrcV,hrpL,sctC	-	-	^(?!.*flagell).*(type III secretion system|hrp pilus)	gate	2	-	-	A type III secretion injectisome is machinery, not a virulence determinant on its own: non-pathogenic rhizosphere strains such as Pseudomonas fluorescens SBW25 carry a complete one. Reported for review; the veto is reserved for the effectors and toxins it would deliver.	2
-C	C7	Admissibility_gate	maceration	pelA	pelB,pelC,pelD,pelE,peh,celZ	4.2.2.2	-	pectate lyase|polygalacturonase	gate	2	-	-	Soft-rot enzymes	2
-C	C7	Admissibility_gate	phytotoxin	txtA	txtB,txtC,txtD,txtH,nec1	-	-	thaxtomin|Nec1	gate	3	-	-	Common scab toxin; disqualifying for any potato-directed product	1
-C	C7	Admissibility_gate	phytotoxin	cmaA	syrB,syrE,corR,corS	-	-	coronafacic acid|coronatine|syringomycin	gate	3	-	-	Coronatine and syringomycin clusters. The bare symbol cfa is not used: cyclopropane fatty acid synthase carries the same symbol in most bacteria and is not a virulence determinant	2
-C	C7	Admissibility_gate	gall_formation	virB4	virB11,virD2,virD4,virE2	-	-	type IV secretion system VirB|VirD	gate	2	-	-	Read with the objective panel's auxin and cytokinin rows: that combination on a plasmid is the crown-gall signature	2
-C	C7	Admissibility_gate	hemolysin	hlyA	hlyB,hlyC,hlyD,tlyA	-	-	hemolysin|cytolysin	gate	2	-	-	-	2
-C	C7	Admissibility_gate	mobile_element	intI	tnpA,istA,istB,xerC	-	-	integrase|transposase|insertion sequence	gate	1	-	-	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome	2
+C	C7	Safety_exclusion	enterotoxin	nheA	nheB,nheC	-	-	non-hemolytic enterotoxin Nhe	gate	3	-	-	Mandatory gate: a strain carrying these cannot become a product whatever it does for the plant	1
+C	C7	Safety_exclusion	enterotoxin	hblA	hblC,hblD,hblB	-	-	hemolysin BL|HBL	gate	3	-	-	-	1
+C	C7	Safety_exclusion	enterotoxin	cytK	entFM,bceT,piplc	-	-	cytotoxin K|enterotoxin FM	gate	3	-	-	-	1
+C	C7	Safety_exclusion	emetic_toxin	cesA	cesB,cesC,cesD	-	-	cereulide synthetase	gate	3	-	-	-	1
+C	C7	Safety_exclusion	toxin_regulator	plcR	papR	-	-	transcriptional activator PlcR|PapR	gate	2	-	-	Switches the toxin genes on; report with them	1
+C	C7	Safety_exclusion	phytopathogen_T3SS	hrcC	hrpZ,hrcV,hrpL,sctC	-	-	^(?!.*flagell).*(type III secretion system|hrp pilus)	gate	2	-	-	A type III secretion injectisome is machinery, not a virulence determinant on its own: non-pathogenic rhizosphere strains such as Pseudomonas fluorescens SBW25 carry a complete one. Reported for review; the exclusion is reserved for the effectors and toxins it would deliver.	2
+C	C7	Safety_exclusion	maceration	pelA	pelB,pelC,pelD,pelE,peh,celZ	4.2.2.2	-	pectate lyase|polygalacturonase	gate	2	-	-	Soft-rot enzymes	2
+C	C7	Safety_exclusion	phytotoxin	txtA	txtB,txtC,txtD,txtH,nec1	-	-	thaxtomin|Nec1	gate	3	-	-	Common scab toxin; disqualifying for any potato-directed product	1
+C	C7	Safety_exclusion	phytotoxin	cmaA	syrB,syrE,corR,corS	-	-	coronafacic acid|coronatine|syringomycin	gate	3	-	-	Coronatine and syringomycin clusters. The bare symbol cfa is not used: cyclopropane fatty acid synthase carries the same symbol in most bacteria and is not a virulence determinant	2
+C	C7	Safety_exclusion	gall_formation	virB4	virB11,virD2,virD4,virE2	-	-	type IV secretion system VirB|VirD	gate	2	-	-	Read with the objective panel's auxin and cytokinin rows: that combination on a plasmid is the crown-gall signature	2
+C	C7	Safety_exclusion	hemolysin	hlyA	hlyB,hlyC,hlyD,tlyA	-	-	hemolysin|cytolysin	gate	2	-	-	-	2
+C	C7	Safety_exclusion	mobile_element	intI	tnpA,istA,istB,xerC	-	-	integrase|transposase|insertion sequence	gate	1	-	-	Resistance or virulence genes beside a mobile element are far more serious than the same genes in the core genome	2
 C	C8	Identity_and_quality	taxonomy	-	-	-	-	16S ribosomal RNA	qc	3	-	-	Species assignment must be settled before any dossier; confirm with a dedicated taxonomy tool and deposit the strain	1
 C	C8	Identity_and_quality	housekeeping	rpoB	gyrA,gyrB,recA,atpD	-	-	DNA-directed RNA polymerase subunit beta|DNA gyrase subunit	qc	1	-	-	Multi-locus backup for the taxonomy call	1
 C	C8	Identity_and_quality	assembly	-	-	-	-	completeness|contamination	qc	3	-	-	A contaminated assembly invalidates every row in every panel	1

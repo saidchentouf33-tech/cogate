@@ -95,7 +95,7 @@ def main() -> None:
     matrix = read_tsv(indir / "02_gene_presence_matrix.tsv")
     coverage = read_tsv(indir / "03_module_coverage.tsv")
     pathways = read_tsv(indir / "05_pathway_completeness.tsv")
-    flags = read_tsv(indir / "06_admissibility_flags.tsv")
+    flags = read_tsv(indir / "06_safety_exclusion_flags.tsv")
     inventory = read_tsv(indir / "11_compatibility_inventory.tsv")
 
     strains = sorted({r["strain"] for r in coverage})
@@ -155,10 +155,10 @@ def main() -> None:
         print(f"[consortium_design] {n_override} sequence-level protection(s) "
               f"added from {args.protection_override}", file=sys.stderr)
 
-    veto: dict[str, list[str]] = defaultdict(list)
+    exclusion: dict[str, list[str]] = defaultdict(list)
     for r in flags:
-        if r.get("action") == "VETO_CHECK":
-            veto[r["strain"]].append(r["gene"])
+        if r.get("action") == "EXCLUDE_CHECK":
+            exclusion[r["strain"]].append(r["gene"])
 
     # ---- directional gate -------------------------------------------------
     def assess(a: str, b: str) -> dict:
@@ -238,8 +238,8 @@ def main() -> None:
                              if pair_status[(a, b)] == "blocked"]
             caution_pairs = [f"{a}->{b}" for a, b in itertools.permutations(combo, 2)
                              if pair_status[(a, b)] == "caution"]
-            vetoes = sorted({g for s in combo for g in veto[s]})
-            gate = "blocked" if (vetoes or blocked_pairs) else ("caution" if caution_pairs else "clear")
+            excludes = sorted({g for s in combo for g in exclusion[s]})
+            gate = "blocked" if (excludes or blocked_pairs) else ("caution" if caution_pairs else "clear")
 
             union: set[tuple[str, str]] = set()
             for s in combo:
@@ -279,7 +279,7 @@ def main() -> None:
                 "consortium": "+".join(combo), "size": len(combo), "gate": gate,
                 "blocked_pairs": ",".join(blocked_pairs) or "-",
                 "caution_pairs": ",".join(caution_pairs) or "-",
-                "admissibility_veto": ",".join(vetoes) or "-",
+                "safety_exclusion": ",".join(excludes) or "-",
                 "objective_coverage": f"{cov:.3f}", "complementarity": f"{complement:.3f}",
                 "crossfeeding_links": cf, "redundancy_mean_jaccard": f"{redundancy:.3f}",
                 "objective_score": f"{score:.3f}",
@@ -306,13 +306,13 @@ def main() -> None:
          "to inhibit another is not ranked on its traits, because those traits are not",
          "available to a consortium that does not hold together. Stage 2 ranks what passes.",
          "", "## Strains", "",
-         "| strain | traits | protected against | quenchers | admissibility |",
+         "| strain | traits | protected against | quenchers | safety exclusion |",
          "|---|---|---|---|---|"]
     for s in strains:
         L.append(f"| {s} | {', '.join(w['gene'] for w in traits[s]) or '-'} "
                  f"| {', '.join(sorted(protects[s])) or '-'} "
                  f"| {', '.join(quench[s]) or '-'} "
-                 f"| {'VETO: ' + ', '.join(veto[s]) if veto[s] else 'clear'} |")
+                 f"| {'EXCLUDED: ' + ', '.join(exclusion[s]) if exclusion[s] else 'clear'} |")
     L += ["", f"## Top {min(args.top, len(passing))} combinations that passed the gate", "",
           "| rank | consortium | n | gate | coverage | complementarity | score |",
           "|---|---|---|---|---|---|---|"]

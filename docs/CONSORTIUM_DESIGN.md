@@ -7,7 +7,7 @@ The method has two layers, and they are not interchangeable.
 
 | | panel | mandatory? | question |
 |---|---|---|---|
-| **Group 1** | `panels/panel_core_compatibility.tsv` | yes, always | Can these strains coexist? Is each admissible as a product? |
+| **Group 1** | `panels/panel_core_compatibility.tsv` | yes, always | Can these strains coexist? Is each one safe to use as a product? |
 | **Group 2** | `resources/panel_objective_*.tsv` | you supply it | What is the consortium selected *for*? |
 
 Group 1 runs as a **gate**. Group 2 runs as a **ranking**. A combination that fails
@@ -86,10 +86,10 @@ absence of a known immunity gene is not evidence of susceptibility.
 | C4 | signalling | AHL, peptide, AI-2 and DSF quorum sensing |
 | C5 | signal interference | lactonases, acylases, oxidoreductases — a quencher silences a partner's regulated traits without inhibiting growth |
 | C6 | exploitation | siderophore piracy, public-good consumption, nutrient competition |
-| C7 | admissibility gate | enterotoxins, emetic toxin, T3SS, maceration enzymes, phytotoxins, gall formation, hemolysins, mobile elements |
+| C7 | safety exclusion gate | enterotoxins, emetic toxin, T3SS, maceration enzymes, phytotoxins, gall formation, hemolysins, mobile elements |
 | C8 | identity and quality | 16S, housekeeping markers, assembly completeness |
 
-A C7 hit of weight 3 vetoes every combination containing that strain. Confirm with
+A C7 hit of weight 3 excludes every combination containing that strain. Confirm with
 dedicated virulence and resistance tools before accepting or discarding a strain on
 symbol matching alone.
 
@@ -128,7 +128,7 @@ Ranking is by gate first, then score: every `clear` combination appears above ev
 | `03_module_coverage.tsv` | strain × objective group | the heat-map table |
 | `04_trait_scores.tsv` | strain × headline trait | `present` / `check` / `absent` |
 | `05_pathway_completeness.tsv` | strain × pathway | auxotrophy candidates |
-| `06_admissibility_flags.tsv` | strain × gate hit | product vetoes and negative traits |
+| `06_safety_exclusion_flags.tsv` | strain × gate hit | product excludes and negative traits |
 | `07_panel_unmatched.tsv` | panel gene | the HMM/BLAST to-do list |
 | `11_compatibility_inventory.tsv` | strain × compatibility element | antagonistic traits, immunity, resistance, quenchers |
 | `08_pairwise_compatibility.tsv` | **ordered** pair | who inhibits whom, and which antagonistic trait |
@@ -139,7 +139,7 @@ Ranking is by gate first, then score: every `clear` combination appears above ev
 
 ## 5. Reading the result
 
-1. **`06_admissibility_flags.tsv`, action `VETO_CHECK`** — settles the question before
+1. **`06_safety_exclusion_flags.tsv`, action `EXCLUDE_CHECK`** — settles the question before
    any trait does.
 2. **`08_pairwise_compatibility.tsv`, status `blocked`** — these pairs are why most
    combinations fail. Note the direction: A→B blocked does not imply B→A.
