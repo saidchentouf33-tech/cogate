@@ -74,7 +74,7 @@ for k, (lab, col) in enumerate([("clear", BLUE), ("caution", AMBER), ("blocked",
 arrow(61.1, 55.4, color=RED, lw=1.5)
 ax.text(52.5, 58.2, "combinations that fail are", ha="left", va="center", fontsize=8, color="#5A5A5A")
 ax.text(52.5, 55.4, "REMOVED,", ha="left", va="center", fontsize=8.5, fontweight="bold", color=RED)
-ax.text(63.0, 55.4, "not penalised", ha="left", va="center", fontsize=8, color="#5A5A5A")
+ax.text(63.0, 55.4, "not down-weighted", ha="left", va="center", fontsize=8, color="#5A5A5A")
 
 sx, sw, sg = 6.0, 2.05, 0.55
 kept = {2, 9, 14}

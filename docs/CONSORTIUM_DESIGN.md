@@ -42,11 +42,11 @@ Bakta and Prokka tables, generic CSV and GFF3 are all accepted; columns are dete
 
 ## 2. Group 1 — the compatibility gate
 
-### Why a gate and not a penalty
+### Why a gate and not a deduction
 
 A strain that inhibits its partners cannot be compensated for by good traits. The
 antagonistic trait does not become less effective because the producer also solubilises
-phosphate. So Group 1 produces a verdict, not a score contribution.
+phosphate. So Group 1 produces a status, not a score contribution.
 
 ### The directional model
 
@@ -64,7 +64,7 @@ producer A carries antagonistic trait of class c
 
 Per ordered pair:
 
-| verdict | meaning |
+| status | meaning |
 |---|---|
 | `clear` | every antagonistic trait the producer carries is countered in the partner |
 | `caution` | only low-weight antagonistic traits uncountered, or the class has no known immunity, so gene content cannot decide |
@@ -101,7 +101,7 @@ Combinations that pass the gate are scored:
 
 ```
 score = 0.55·coverage + 0.30·complementarity + 0.15·cross-feeding
-        − size penalty − 0.10·max(0, redundancy − 0.7)
+        − size deduction − 0.10·max(0, redundancy − 0.7)
 ```
 
 - **coverage** — context-weighted mean of union coverage across objective groups
@@ -111,7 +111,7 @@ score = 0.55·coverage + 0.30·complementarity + 0.15·cross-feeding
 - **cross-feeding** — count of (member is auxotrophy candidate, another member
   completes that pathway)
 - **redundancy** — mean pairwise Jaccard of member functional gene sets
-- **size penalty** — 0 for two or three members, 0.03 for four, 0.08 for five,
+- **size deduction** — 0 for two or three members, 0.03 for four, 0.08 for five,
   0.15 for six
 
 Ranking is by gate first, then score: every `clear` combination appears above every
@@ -132,7 +132,7 @@ Ranking is by gate first, then score: every `clear` combination appears above ev
 | `07_panel_unmatched.tsv` | panel gene | the HMM/BLAST to-do list |
 | `11_compatibility_inventory.tsv` | strain × compatibility element | antagonistic traits, immunity, resistance, quenchers |
 | `08_pairwise_compatibility.tsv` | **ordered** pair | who inhibits whom, and which antagonistic trait |
-| `09_consortium_ranking.tsv` | combination | gate verdict then objective score |
+| `09_consortium_ranking.tsv` | combination | gate status then objective score |
 | `10_consortium_design_report.md` | — | the shortlist, and what gene content left open |
 
 ---
@@ -141,9 +141,9 @@ Ranking is by gate first, then score: every `clear` combination appears above ev
 
 1. **`06_admissibility_flags.tsv`, action `VETO_CHECK`** — settles the question before
    any trait does.
-2. **`08_pairwise_compatibility.tsv`, verdict `blocked`** — these pairs are why most
+2. **`08_pairwise_compatibility.tsv`, status `blocked`** — these pairs are why most
    combinations fail. Note the direction: A→B blocked does not imply B→A.
-3. **`08_...`, verdict `caution`** — where gene content ran out, because it
+3. **`08_...`, status `caution`** — where gene content ran out, because it
    cannot resolve them.
 4. **`09_consortium_ranking.tsv`** — top of the `clear` block is where to start.
 5. **`03_module_coverage.tsv`** — where the whole set is thin, which tells you what
@@ -156,7 +156,7 @@ Ranking is by gate first, then score: every `clear` combination appears above ev
 | limit | consequence |
 |---|---|
 | presence ≠ expression | a antagonistic trait cluster may be silent under your conditions |
-| immunity is predicted, not measured | a gate verdict is a statement about genomes, not about phenotypes |
+| immunity is predicted, not measured | a gate status is a statement about genomes, not about phenotypes |
 | the immunity catalogue is incomplete | five antagonistic trait classes have no documented cognate immunity; those pairs are `caution` by construction |
 | panels are curated and finite | `07_panel_unmatched.tsv` is where to look before concluding absence |
 | weights are judgement | run a sensitivity analysis before acting on a ranking |

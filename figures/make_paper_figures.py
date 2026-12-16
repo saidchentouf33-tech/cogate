@@ -42,7 +42,7 @@ STYLE = {
     "pdf.fonttype": 42, "ps.fonttype": 42,
 }
 
-VERDICT = {"clear": "#4F8FC0", "caution": "#E8C25A", "blocked": "#B03A2E"}
+STATUS = {"clear": "#4F8FC0", "caution": "#E8C25A", "blocked": "#B03A2E"}
 SOLID = {"clear": "#2E6B8A", "caution": "#E8A33D", "blocked": "#B03A2E"}
 TRAIT = "#B03A2E"
 IMMUNITY = "#2E6B8A"
@@ -91,8 +91,8 @@ def panel_letter(ax, letter, dx, dy):
 
 def figure_gate(pairs, inventory, out):
     """Fig. 2 - the directional gate, and the trait/immunity grid behind it."""
-    verdicts = {(r["producer"], r["target"]): r["verdict"] for r in pairs}
-    counts = collections.Counter(r["verdict"] for r in pairs)
+    statuses = {(r["producer"], r["target"]): r["status"] for r in pairs}
+    counts = collections.Counter(r["status"] for r in pairs)
 
     traits, immunity = collections.defaultdict(dict), collections.defaultdict(set)
     for row in inventory:
@@ -118,7 +118,7 @@ def figure_gate(pairs, inventory, out):
             # The diagonal is a strain against itself, which the gate does not
             # evaluate: greyed, not scored.
             face = ("#E4E4E4" if i == j
-                    else VERDICT[verdicts[(producer, target)]])
+                    else STATUS[statuses[(producer, target)]])
             ax_a.add_patch(Rectangle((j, n - 1 - i), 1, 1,
                                      facecolor=face, edgecolor="white", lw=1.0))
     ax_a.set_xlim(0, n)
@@ -135,7 +135,7 @@ def figure_gate(pairs, inventory, out):
     for spine in ax_a.spines.values():
         spine.set_visible(False)
     ax_a.legend(
-        handles=[Patch(facecolor=VERDICT[k], label=f"{k} ({counts[k]})")
+        handles=[Patch(facecolor=STATUS[k], label=f"{k} ({counts[k]})")
                  for k in ("clear", "caution", "blocked")],
         loc="upper center", bbox_to_anchor=(0.5, -0.42), ncol=3,
         handlelength=1.1, columnspacing=1.0)
@@ -188,12 +188,12 @@ def figure_gate(pairs, inventory, out):
 
 
 def figure_outcome(ranking, pairs, out):
-    """Fig. 3 - what the gate returns, and the ceiling it puts on size.
+    """Supplementary Figure S1 - what the gate returns, and the ceiling on size.
 
     The ceiling is not read off the bars: it is computed here from the blocked
     ordered pairs, so the annotation cannot drift from the table it describes.
     """
-    blockers = {r["producer"] for r in pairs if r["verdict"] == "blocked"}
+    blockers = {r["producer"] for r in pairs if r["status"] == "blocked"}
     members = sorted({s for r in ranking for s in r["consortium"].split("+")})
     innocent = [m for m in members if m not in blockers]
     gate = collections.Counter(r["gate"] for r in ranking)
@@ -211,7 +211,7 @@ def figure_outcome(ranking, pairs, out):
     ax_b = fig.add_axes([0.495, 0.235, 0.455, 0.575])
 
     # (a) The effect of the calling rule. The left bar is what the gate returns
-    # when a single-locus candidate is allowed to set the verdict, which makes
+    # when a single-locus candidate is allowed to set the status, which makes
     # "clear" unreachable; the right bar is the rule the tool ships with.
     strict = {"clear": 0, "caution": 49, "blocked": 964}
     shipped = {"clear": gate["clear"], "caution": gate["caution"],
@@ -282,7 +282,7 @@ def figure_outcome(ranking, pairs, out):
 # darker edge of the same hue, which is how this journal draws schematics.
 # --------------------------------------------------------------------------
 PANEL_BG, PANEL_EDGE = "#FDF6EC", "#E8873A"
-VERDICT_FILL = {"clear": ("#D6EBC9", "#5E9E48"),
+STATUS_FILL = {"clear": ("#D6EBC9", "#5E9E48"),
                 "caution": ("#FAEBC0", "#D9A33C"),
                 "blocked": ("#F6D2CE", "#C0504D")}
 # One colour per evidence class, dark to light in the order a reader should
@@ -357,7 +357,7 @@ def _strain_chip(ax, x, y, strain, h=2.5, fs=7):
 
 
 def figure_ranking(ranking, pairs, out):
-    """Fig. 4 - the ranking the gate produces, and the genes behind it."""
+    """Fig. 3 - the ranking the gate produces, and the genes behind it."""
     by_rank = {int(r["rank"]): r for r in ranking if int(r["rank"]) in SHOWN_RANKS}
     by_pair = {(r["producer"], r["target"]): r for r in pairs}
 
@@ -389,11 +389,11 @@ def figure_ranking(ranking, pairs, out):
         x = 8.0
         for member in row["consortium"].split("+"):
             x += _strain_chip(ax, x, y, member) + 0.8
-        _chip(ax, 83.0, y, row["gate"], *VERDICT_FILL[row["gate"]],
+        _chip(ax, 83.0, y, row["gate"], *STATUS_FILL[row["gate"]],
               h=2.6, bold=True)
         coverage = float(row["objective_coverage"])
         ax.text(96.5, y, f"{coverage:.3f}", fontsize=8, va="center", ha="right",
-                weight="bold", color=VERDICT_FILL[row["gate"]][1])
+                weight="bold", color=STATUS_FILL[row["gate"]][1])
         # Extra room between the clear block and the caution block, so the
         # boundary below has somewhere to sit.
         y -= 8.0 if rank == 12 else 5.4
@@ -407,7 +407,7 @@ def figure_ranking(ranking, pairs, out):
     _box(ax, 2, 3.0, 96, 46, PANEL_BG, PANEL_EDGE, lw=1.2, ls=(0, (5, 3)),
          r=0.015, z=1)
     ax.text(2.2, 50.2, "(b)", fontsize=10, weight="bold", va="bottom")
-    ax.text(7.0, 50.2, "The gene evidence behind each verdict, for one ordered "
+    ax.text(7.0, 50.2, "The gene evidence behind each status, for one ordered "
             "pair at a time", fontsize=9, va="bottom")
     y = 42.0
     for producer, target in SHOWN_PAIRS:
@@ -416,7 +416,7 @@ def figure_ranking(ranking, pairs, out):
         ax.annotate("", xy=(5.0 + w + 4.2, y), xytext=(5.0 + w + 0.6, y),
                     arrowprops=dict(arrowstyle="-|>", lw=1.0, color="#8A8A8A"))
         _strain_chip(ax, 5.0 + w + 5.0, y, target)
-        _chip(ax, 48.0, y, row["verdict"], *VERDICT_FILL[row["verdict"]],
+        _chip(ax, 48.0, y, row["status"], *STATUS_FILL[row["status"]],
               h=2.6, bold=True)
         x = 58.5
         for kind, column in (("uncountered", "uncountered_traits"),
@@ -477,14 +477,14 @@ def main(argv=None):
         ranking = read_tsv(args.data / needed[2])
         pairs = read_tsv(args.data / needed[0])
         gate, survived, biggest = figure_outcome(
-            ranking, pairs, args.out / "Fig3_outcome.png")
+            ranking, pairs, args.out / "FigS1_outcome.png")
         shown = figure_ranking(ranking, pairs,
-                               args.out / "Fig4_ranking.png")
+                               args.out / "Fig3_ranking.png")
 
     print(f"Fig2_gate.png      ordered pairs: "
           + ", ".join(f"{k} {counts[k]}"
                       for k in ("clear", "caution", "blocked")))
-    print(f"Fig3_outcome.png   combinations: "
+    print(f"FigS1_outcome.png  combinations: "
           f"{gate['clear'] + gate['caution']} passed "
           f"({gate['clear']} clear, {gate['caution']} caution), "
           f"{gate['blocked']} blocked")
@@ -492,7 +492,7 @@ def main(argv=None):
           + ", ".join(f"{s}->{survived[s]}" for s in sorted(survived))
           + f"; ceiling {biggest}")
     best = shown[max(k for k in shown if shown[k]["gate"] == "caution")]
-    print(f"Fig4_ranking.png   best caution combination shown: rank "
+    print(f"Fig3_ranking.png   best caution combination shown: rank "
           f"{best['rank']}, coverage {float(best['objective_coverage']):.3f} "
           f"- above every clear one")
     print(f"written to {args.out}")

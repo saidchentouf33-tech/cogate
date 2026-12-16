@@ -35,7 +35,7 @@ bash examples/run_benchmark.sh             # annotation dominates the runtime
 | `05_pathway_completeness.tsv` | 290 | pathway completeness, used for the cross-feeding term |
 | `06_admissibility_flags.tsv` | 54 | admissibility determinants found, with locus counts and the resulting action |
 | `07_panel_unmatched.tsv` | — | panel rows that matched nothing in any genome |
-| `08_pairwise_compatibility.tsv` | 90 | the directional gate: one row per ordered pair, with the verdict and the traits behind it |
+| `08_pairwise_compatibility.tsv` | 90 | the directional gate: one row per ordered pair, with the status and the traits behind it |
 | `09_consortium_ranking.tsv` | 1,013 | every multi-strain combination, its gate status and its score |
 | `11_compatibility_inventory.tsv` | 194 | antagonistic traits and immunity determinants per strain, with confirmed/candidate calls |
 | `12_immunity_crosscheck.tsv` | 216 | the sequence-level check: producer x target x class, with protected / not_protected / undetermined |

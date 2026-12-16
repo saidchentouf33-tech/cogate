@@ -13,7 +13,7 @@
 # the cognate immunity determinant or a general resistance mechanism covering
 # that antagonism class. If B carries neither, the pair is scored as predicted
 # inhibition of B by A, and a consortium containing both is gated, not merely
-# penalised.
+# down-weighted.
 #
 # Columns
 # layer          C = core compatibility

@@ -14,7 +14,7 @@ past what anyone screens by hand, which is the point.
 | # | strain | accession | Mb | what it is there to test |
 |---|---|---|---|---|
 | 1 | *Bacillus velezensis* FZB42 | `GCF_000015785.2` | 3.9 | the reference PGPR; expected to be the richest antagonistic trait genome in the set, with its own immunity |
-| 2 | *Bacillus amyloliquefaciens* DSM 7 | `GCF_000196735.1` | 4.0 | close relative of 1 with an overlapping repertoire — near-sibling mutual immunity, and the redundancy penalty |
+| 2 | *Bacillus amyloliquefaciens* DSM 7 | `GCF_000196735.1` | 4.0 | close relative of 1 with an overlapping repertoire — near-sibling mutual immunity, and the redundancy deduction |
 | 3 | *Bacillus subtilis* subsp. *subtilis* 168 | `GCF_000009045.1` | 4.2 | same lineage, weaker repertoire (168 is *sfp*-deficient) — should give asymmetric pairs against 1 and 2 |
 | 4 | *Pseudomonas protegens* Pf-5 | `GCF_000012265.1` | 7.1 | the biocontrol reference; the Pseudomonas suite — DAPG, pyoluteorin, pyrrolnitrin, HCN — plus a T6SS |
 | 5 | *Pseudomonas protegens* CHA0 | `GCF_900560965.1` | 6.9 | near-identical to 4; the clearest redundancy case in the set |

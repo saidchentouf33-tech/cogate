@@ -47,7 +47,7 @@ Strain labels come from the file names unless you pass `--names`. With no
 Start with **`08_pairwise_compatibility.tsv`**. One row per *ordered* pair, so
 A → B and B → A are separate rows and may disagree:
 
-| producer | target | verdict | countered | uncountered |
+| producer | target | status | countered | uncountered |
 |---|---|---|---|---|
 | strain A | strain B | clear | srfAA, fenA, bacA | – |
 | strain B | strain A | blocked | srfAA, fenA | sboA, bacA |
@@ -63,7 +63,7 @@ Expect the gate to remove most combinations: that is the point, and a collection
 whose best-scoring sets are all blocked is a normal and informative outcome
 rather than a failure.
 
-**`11_compatibility_inventory.tsv`** is where to look when a verdict surprises
+**`11_compatibility_inventory.tsv`** is where to look when a status surprises
 you. It gives, per strain, each antagonistic trait and immunity row with its locus count and
 its `confirmed` / `candidate` call, so any gate decision traces back to the
 features that produced it.

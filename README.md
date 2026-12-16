@@ -37,7 +37,7 @@ Inhibition runs from a producer to a target. Whether the target cares depends
 on whether *it* carries the matching immunity determinant. So `A -> B` and
 `B -> A` are different questions with different answers:
 
-| producer | target | verdict | countered in the target | uncountered |
+| producer | target | status | countered in the target | uncountered |
 |---|---|---|---|---|
 | strain A | strain B | **clear**   | srfAA, fenA, bacA | – |
 | strain B | strain A | **blocked** | srfAA, fenA       | **sboA, bacA** |
@@ -48,7 +48,7 @@ not, so B survives next to A while A does not survive next to B. A symmetric
 work: an asymmetric pair poses a question about one direction only, and the
 report names which direction and which gene.
 
-Three verdicts per ordered pair:
+Three statuses per ordered pair:
 
 - **clear** – every antagonistic trait the producer carries is countered in the partner
 - **caution** – only low-weight antagonistic traits are uncountered, or the antagonistic trait class has
@@ -224,7 +224,7 @@ which Group 1 is untouched and Group 2 is replaced wholesale.
 
 ## Documentation
 
-- [docs/CONSORTIUM_DESIGN.md](docs/CONSORTIUM_DESIGN.md) — the two-layer model, gate verdicts, scoring, how to read the outputs
+- [docs/CONSORTIUM_DESIGN.md](docs/CONSORTIUM_DESIGN.md) — the two-layer model, gate statuses, scoring, how to read the outputs
 - [docs/WRITING_AN_OBJECTIVE_PANEL.md](docs/WRITING_AN_OBJECTIVE_PANEL.md) — writing a Group 2 panel for your own domain
 - [docs/IMMUNITY_CROSSCHECK.md](docs/IMMUNITY_CROSSCHECK.md) — the sequence-level tier
 - [examples/benchmark_set.md](examples/benchmark_set.md) — ten public genomes to reproduce a run on
@@ -241,7 +241,7 @@ which biases it toward well-studied *Bacillus* and *Pseudomonas* biology.
 
 Gene content is not expression: a complete cluster may be silent, and an
 immunity gene that is present may be insufficient at the concentration a
-partner achieves. **Every verdict is a hypothesis with an experiment attached.**
+partner achieves. **Every status is a hypothesis with an experiment attached.**
 The output is a prioritised experimental programme, not a substitute for one.
 
 ## Archived release

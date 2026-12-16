@@ -7,7 +7,7 @@ Stage 1 - the gate (core compatibility panel, mandatory).
     producer, the partner is checked for the cognate immunity determinant or a
     general resistance mechanism covering that antagonistic trait class. A partner with
     neither is predicted to be inhibited. A combination containing such a pair
-    is blocked, not merely penalised: a set of strains that suppress each other
+    is blocked, not merely down-weighted: a set of strains that suppress each other
     is not a consortium, whatever its traits.
 
     Three outcomes per ordered pair:
@@ -55,7 +55,7 @@ CONTEXT_WEIGHTS = {
 }
 
 W_COVERAGE, W_COMPLEMENT, W_CROSSFEED = 0.55, 0.30, 0.15
-SIZE_PENALTY = {2: 0.00, 3: 0.00, 4: 0.03, 5: 0.08, 6: 0.15}
+SIZE_DEDUCTION = {2: 0.00, 3: 0.00, 4: 0.03, 5: 0.08, 6: 0.15}
 GATE_ORDER = {"clear": 0, "caution": 1, "blocked": 2}
 
 
@@ -164,7 +164,7 @@ def main() -> None:
     def assess(a: str, b: str) -> dict:
         """Can B live next to A?
 
-        Four outcomes per trait, and only two of them set the verdict.
+        Four outcomes per trait, and only two of them set the status.
 
           countered    the target carries a determinant for this class
           unresolved   the class has no immunity determinant described in any
@@ -172,11 +172,11 @@ def main() -> None:
           uncountered  a confirmed trait the target has no determinant for
           candidate    the trait itself rests on one locus or on product text
 
-        Candidates are reported but do not set the verdict. They are weak
+        Candidates are reported but do not set the status. They are weak
         evidence that the system is present at all, and letting them decide
         would make `clear` unreachable in any diverse collection: a single
         loose match in one member would downgrade every pair it appears in,
-        and the three verdicts would collapse to two.
+        and the three statuses would collapse to two.
         """
         uncountered, unresolved, candidates, countered, worst = [], [], [], [], 0.0
         for trt in traits[a]:
@@ -192,28 +192,28 @@ def main() -> None:
             else:
                 uncountered.append(trt["gene"])
                 worst = max(worst, trt["weight"])
-        verdict = ("blocked" if worst >= 3
+        status = ("blocked" if worst >= 3
                    else "caution" if (uncountered or unresolved) else "clear")
         notes = []
         if quench[a] and signals[b]:
             notes.append(f"{a} may quench {b} signalling ({','.join(quench[a])})")
         return {"unprotected": uncountered, "unresolved": unresolved,
                 "candidates": candidates, "countered": countered,
-                "verdict": verdict, "worst": worst, "notes": notes}
+                "status": status, "worst": worst, "notes": notes}
 
-    pair_rows, pair_verdict = [], {}
+    pair_rows, pair_status = [], {}
     for a, b in itertools.permutations(strains, 2):
         r = assess(a, b)
-        pair_verdict[(a, b)] = r["verdict"]
+        pair_status[(a, b)] = r["status"]
         pair_rows.append({
-            "producer": a, "target": b, "verdict": r["verdict"],
+            "producer": a, "target": b, "status": r["status"],
             "uncountered_traits": ",".join(r["unprotected"]) or "-",
             "unresolved_traits": ",".join(r["unresolved"]) or "-",
             "candidate_traits": ",".join(r["candidates"]) or "-",
             "countered_traits": ",".join(r["countered"]) or "-",
             "max_uncountered_weight": f"{r['worst']:.0f}",
             "signal_interference": "; ".join(r["notes"]) or "-",
-            "settled_by_gene_content": "no" if r["verdict"] != "clear" else "yes",
+            "settled_by_gene_content": "no" if r["status"] != "clear" else "yes",
         })
     with open(outdir / "08_pairwise_compatibility.tsv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(pair_rows[0]), delimiter="\t")
@@ -235,9 +235,9 @@ def main() -> None:
     for size in range(max(2, args.min_size), max_size + 1):
         for combo in itertools.combinations(strains, size):
             blocked_pairs = [f"{a}->{b}" for a, b in itertools.permutations(combo, 2)
-                             if pair_verdict[(a, b)] == "blocked"]
+                             if pair_status[(a, b)] == "blocked"]
             caution_pairs = [f"{a}->{b}" for a, b in itertools.permutations(combo, 2)
-                             if pair_verdict[(a, b)] == "caution"]
+                             if pair_status[(a, b)] == "caution"]
             vetoes = sorted({g for s in combo for g in veto[s]})
             gate = "blocked" if (vetoes or blocked_pairs) else ("caution" if caution_pairs else "clear")
 
@@ -272,7 +272,7 @@ def main() -> None:
             cf_norm = min(1.0, cf / (3.0 * len(combo)))
 
             score = (W_COVERAGE * cov + W_COMPLEMENT * complement + W_CROSSFEED * cf_norm
-                     - SIZE_PENALTY.get(len(combo), 0.2)
+                     - SIZE_DEDUCTION.get(len(combo), 0.2)
                      - 0.10 * max(0.0, redundancy - 0.7))
 
             rows.append({
@@ -376,8 +376,8 @@ def main() -> None:
             L += ["", "### Settled by gene content - nothing open", "",
                   "".join(f"- {a} -> {b}\n" for a, b in clear_rows).rstrip()]
 
-    hi = [r for r in pair_rows if r["verdict"] == "blocked"]
-    cau = [r for r in pair_rows if r["verdict"] == "caution"]
+    hi = [r for r in pair_rows if r["status"] == "blocked"]
+    cau = [r for r in pair_rows if r["status"] == "caution"]
     L += ["", "## Predicted inhibition (blocked pairs)", ""]
     L += ([f"- {r['producer']} -> {r['target']}: uncountered {r['uncountered_traits']}" for r in hi]
           or ["- none: every antagonistic trait detected is countered in every partner"])
@@ -385,10 +385,10 @@ def main() -> None:
     L += ([f"- {r['producer']} -> {r['target']}: uncountered {r['uncountered_traits']}, "
            f"unresolved {r['unresolved_traits']}" for r in cau] or ["- none"])
     L += ["", "## What this report is, and is not", "",
-          "Every verdict above is read from gene content and nothing else. A",
+          "Every status above is read from gene content and nothing else. A",
           "biosynthetic cluster that is present may be silent under the conditions",
           "that matter, and an immunity determinant that is present may be",
-          "insufficient at the concentration a partner reaches. The verdicts are",
+          "insufficient at the concentration a partner reaches. The statuses are",
           "therefore statements about genomes, not about phenotypes.", "",
           "This report names the genes and the direction that remain open. It does",
           "not say how to resolve them: the organisms, the conditions and the",
