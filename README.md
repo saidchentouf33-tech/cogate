@@ -187,10 +187,15 @@ free to download and reuse under the MIT licence.
 | Ten-genome benchmark: accessions and fetch script | `examples/benchmark_set.md`, `examples/fetch_benchmark_genomes.sh` |
 | Benchmark results, all twelve output tables | `data/benchmark_results/` |
 | Code that draws the paper's result figures | `figures/make_paper_figures.py` |
+| One-page schema of the whole pipeline | `docs/pipeline_schema.png` |
 
 The panels are plain tab-separated files. Open them in a spreadsheet, edit a
 weight, add a row for a system your organisms use, and pass the file back with
 `--panel` or `--objective`. Nothing is compiled in.
+
+`docs/pipeline_schema.png` puts every rule and threshold in the pipeline on one
+page: what each script reads, what it decides and what it writes. Print it
+beside the code. `docs/make_pipeline_schema.py` redraws it.
 
 `figures/make_paper_figures.py` redraws Figures 2 and 3 of the paper straight
 from those tables. Every number in them is counted at draw time rather than
