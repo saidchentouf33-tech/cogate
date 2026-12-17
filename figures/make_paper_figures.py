@@ -2,8 +2,10 @@
 """Draw the result figures of the CoGate paper from the benchmark tables.
 
 Reads the tables in data/benchmark_results/ and writes three PNGs next to this
-script. Nothing is hard-coded: every number in the figures is counted from the
-tables, so a change to a panel shows up in the figures after a re-run.
+script. Every number is counted from the tables, so a change to a panel shows
+up in the figures after a re-run. The one exception is the two counterfactual
+bars of Supplementary Figure S1, which no table holds; the command that
+produces each is given beside it in figure_outcome().
 
     python3 figures/make_paper_figures.py                 # from the repo root
     python3 figures/make_paper_figures.py --data DIR --out DIR
@@ -190,15 +192,32 @@ def figure_gate(pairs, inventory, out):
 def figure_outcome(ranking, pairs, out):
     """Supplementary Figure S1 - what the gate returns, and the ceiling on size.
 
-    The ceiling is not read off the bars: it is computed here from the blocked
-    ordered pairs, so the annotation cannot drift from the table it describes.
+    Panels (a) and (b) each put the shipped run beside a counterfactual one.
+    A counterfactual cannot be read off the shipped tables, so the two sets of
+    three numbers below are the only hard-coded values in this file; the
+    command that produced each one is given with it, and the shipped bar
+    beside it is counted from the tables, so a mismatch is visible.
+
+    The ceiling in (c) is not read off the bars either: it is computed from the
+    blocked ordered pairs, so the annotation cannot drift from the table.
     """
+    # (a) What the gate returns when a single-locus candidate is allowed to
+    # set the status, which makes "clear" unreachable. Produced by re-running
+    # consortium_design.py with call_of() in gene_assessment.py returning
+    # "confirmed" for every match.
+    CANDIDATES_DECIDE = {"clear": 0, "caution": 49, "blocked": 964}
+    # (b) What the gate returns from annotation alone. Produced by re-running
+    # consortium_design.py over the same tables without --protection-override.
+    ANNOTATION_ONLY = {"clear": 11, "caution": 69, "blocked": 933}
+
     blockers = {r["producer"] for r in pairs if r["status"] == "blocked"}
     members = sorted({s for r in ranking for s in r["consortium"].split("+")})
     innocent = [m for m in members if m not in blockers]
     gate = collections.Counter(r["gate"] for r in ranking)
+    shipped = {k: gate[k] for k in ("clear", "caution", "blocked")}
     passed = gate["clear"] + gate["caution"]
     total = len(ranking)
+    recovered = passed - (ANNOTATION_ONLY["clear"] + ANNOTATION_ONLY["caution"])
 
     enumerated = collections.Counter(int(r["size"]) for r in ranking)
     survived = collections.Counter(int(r["size"]) for r in ranking
@@ -206,56 +225,68 @@ def figure_outcome(ranking, pairs, out):
     sizes = sorted(enumerated)
     biggest = max(s for s in sizes if survived[s]) if survived else 0
 
-    fig = plt.figure(figsize=(7.1, 2.95))
-    ax_a = fig.add_axes([0.085, 0.235, 0.295, 0.575])
-    ax_b = fig.add_axes([0.495, 0.235, 0.455, 0.575])
+    fig = plt.figure(figsize=(7.1, 5.0))
+    ax_a = fig.add_axes([0.085, 0.655, 0.255, 0.285])
+    ax_b = fig.add_axes([0.600, 0.655, 0.255, 0.285])
+    ax_c = fig.add_axes([0.085, 0.165, 0.865, 0.290])
 
-    # (a) The effect of the calling rule. The left bar is what the gate returns
-    # when a single-locus candidate is allowed to set the status, which makes
-    # "clear" unreachable; the right bar is the rule the tool ships with.
-    strict = {"clear": 0, "caution": 49, "blocked": 964}
-    shipped = {"clear": gate["clear"], "caution": gate["caution"],
-               "blocked": gate["blocked"]}
-    labels = ["candidates\ndecide", "candidates\nreported"]
-    bottom = np.zeros(2)
-    for key in ("clear", "caution", "blocked"):
-        heights = np.array([strict[key], shipped[key]], dtype=float)
-        ax_a.bar(labels, heights, 0.46, bottom=bottom, color=SOLID[key],
-                 label=key, edgecolor="white", lw=0.8)
-        bottom += heights
-    ax_a.text(0, 500, str(strict["blocked"]), ha="center", va="center",
-              fontsize=7, color="white")
-    ax_a.text(1, 560, str(shipped["blocked"]), ha="center", va="center",
-              fontsize=7, color="white")
-    ax_a.text(0, 1055, f"{strict['clear'] + strict['caution']} passed",
-              ha="center", va="bottom", fontsize=7)
-    ax_a.text(1, 1055, f"{passed} passed\n{gate['clear']} clear",
-              ha="center", va="bottom", fontsize=7)
-    ax_a.set_ylabel(f"combinations (of {total:,})")
-    ax_a.set_ylim(0, 1330)
-    ax_a.set_xlim(-0.62, 1.62)
-    ax_a.set_title("Gate outcome")
-    ax_a.legend(loc="upper center", bbox_to_anchor=(0.5, -0.23), ncol=3,
-                handlelength=1.0, columnspacing=0.8)
-    panel_letter(ax_a, "a", -0.27, 1.07)
+    def stacked(ax, left, right, labels, title, notes):
+        bottom = np.zeros(2)
+        for key in ("clear", "caution", "blocked"):
+            heights = np.array([left[key], right[key]], dtype=float)
+            ax.bar(labels, heights, 0.46, bottom=bottom, color=SOLID[key],
+                   label=key, edgecolor="white", lw=0.8)
+            bottom += heights
+        for i, col in enumerate((left, right)):
+            ax.text(i, col["blocked"] / 2 + (total - col["blocked"]),
+                    str(col["blocked"]), ha="center", va="center",
+                    fontsize=7, color="white")
+            ax.text(i, 1055, notes[i], ha="center", va="bottom", fontsize=7)
+        ax.set_ylabel(f"combinations (of {total:,})")
+        ax.set_ylim(0, 1330)
+        ax.set_xlim(-0.62, 1.62)
+        ax.set_title(title)
 
-    # (b) The ceiling. Grey is every combination of that size; blue is those
+    # (a) The calling rule: how much of the result rests on not letting a
+    # candidate decide.
+    stacked(ax_a, CANDIDATES_DECIDE, shipped,
+            ["candidates\ndecide", "candidates\nreported"],
+            "Gate outcome",
+            [f"{CANDIDATES_DECIDE['clear'] + CANDIDATES_DECIDE['caution']}"
+             " passed",
+             f"{passed} passed\n{gate['clear']} clear"])
+    panel_letter(ax_a, "a", -0.30, 1.07)
+
+    # (b) The sequence-level check: what annotation alone would have missed.
+    stacked(ax_b, ANNOTATION_ONLY, shipped,
+            ["annotation\nonly", "with sequence\ncross-check"],
+            f"The sequence check recovers {recovered} combinations",
+            [f"{ANNOTATION_ONLY['clear'] + ANNOTATION_ONLY['caution']} passed"
+             f"\n{ANNOTATION_ONLY['clear']} clear",
+             f"{passed} passed\n{gate['clear']} clear"])
+    panel_letter(ax_b, "b", -0.30, 1.07)
+
+    fig.legend(*ax_a.get_legend_handles_labels(), loc="upper center",
+               bbox_to_anchor=(0.5, 0.585), ncol=3, handlelength=1.0,
+               columnspacing=0.8)
+
+    # (c) The ceiling. Grey is every combination of that size; blue is those
     # that pass. The gap is what compatibility costs.
     x = np.arange(len(sizes))
-    ax_b.bar(x - 0.19, [enumerated[s] for s in sizes], 0.36,
+    ax_c.bar(x - 0.19, [enumerated[s] for s in sizes], 0.36,
              color="#C9C9C9", label="all possible combinations", lw=0)
-    ax_b.bar(x + 0.19, [survived[s] for s in sizes], 0.36,
+    ax_c.bar(x + 0.19, [survived[s] for s in sizes], 0.36,
              color=IMMUNITY, label="no blocked pair inside", lw=0)
     for i, size in enumerate(sizes):
         if survived[size]:
-            ax_b.text(i + 0.19, survived[size] + 6, str(survived[size]),
+            ax_c.text(i + 0.19, survived[size] + 6, str(survived[size]),
                       ha="center", va="bottom", fontsize=7, color=IMMUNITY)
     # Headroom so the callout clears the tallest bar.
     top = max(enumerated.values()) * 1.85
-    ax_b.set_ylim(0, top)
+    ax_c.set_ylim(0, top)
     cut = sizes.index(biggest) + 0.5
-    ax_b.axvline(cut, ls=(0, (3, 2)), lw=0.9, color=TRAIT)
-    ax_b.annotate(
+    ax_c.axvline(cut, ls=(0, (3, 2)), lw=0.9, color=TRAIT)
+    ax_c.annotate(
         f"{len(innocent)} strains block no one, and are\n"
         f"the largest set with no blocked pair;\n"
         f"a {biggest + 1}th member has to be one of\n"
@@ -263,18 +294,18 @@ def figure_outcome(ranking, pairs, out):
         (cut + 0.08, top * 0.22), xytext=(-0.45, top * 0.99),
         fontsize=7, color=TRAIT, ha="left", va="top",
         arrowprops=dict(arrowstyle="->", lw=0.7, color=TRAIT, shrinkB=3))
-    ax_b.set_xticks(x)
-    ax_b.set_xticklabels(sizes)
-    ax_b.set_xlabel("members in the combination")
-    ax_b.set_ylabel("combinations")
-    ax_b.set_title("Compatibility sets the ceiling on size")
-    ax_b.legend(loc="upper center", bbox_to_anchor=(0.5, -0.23), ncol=2,
+    ax_c.set_xticks(x)
+    ax_c.set_xticklabels(sizes)
+    ax_c.set_xlabel("members in the combination")
+    ax_c.set_ylabel("combinations")
+    ax_c.set_title("Compatibility sets the ceiling on size")
+    ax_c.legend(loc="upper center", bbox_to_anchor=(0.5, -0.30), ncol=2,
                 handlelength=1.0, columnspacing=1.0)
-    panel_letter(ax_b, "b", -0.135, 1.07)
+    panel_letter(ax_c, "c", -0.071, 1.07)
 
     fig.savefig(out)
     plt.close(fig)
-    return gate, survived, biggest
+    return gate, survived, biggest, recovered
 
 
 # --------------------------------------------------------------------------
@@ -476,7 +507,7 @@ def main(argv=None):
                              args.out / "Fig2_gate.png")
         ranking = read_tsv(args.data / needed[2])
         pairs = read_tsv(args.data / needed[0])
-        gate, survived, biggest = figure_outcome(
+        gate, survived, biggest, recovered = figure_outcome(
             ranking, pairs, args.out / "FigS1_outcome.png")
         shown = figure_ranking(ranking, pairs,
                                args.out / "Fig3_ranking.png")
@@ -488,6 +519,8 @@ def main(argv=None):
           f"{gate['clear'] + gate['caution']} passed "
           f"({gate['clear']} clear, {gate['caution']} caution), "
           f"{gate['blocked']} blocked")
+    print(f"                   sequence cross-check recovered {recovered} "
+          f"of the {gate['clear'] + gate['caution']} passing combinations")
     print(f"                   passing by size: "
           + ", ".join(f"{s}->{survived[s]}" for s in sorted(survived))
           + f"; ceiling {biggest}")
