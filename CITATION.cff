@@ -12,7 +12,10 @@ type: software
 authors:
   - family-names: Chentouf
     given-names: Said
-    affiliation: "Mohammed VI Polytechnic University"
+    affiliation: "Centre for Sustainable Soil Science, Mohammed VI Polytechnic University"
+  - family-names: Whalen
+    given-names: Joann K.
+    affiliation: "Department of Natural Resource Sciences, McGill University"
 repository-code: "https://github.com/saidchentouf33-tech/cogate"
 identifiers:
   - type: doi

@@ -1,0 +1,22 @@
+{
+  "title": "CoGate: compatibility gating for genome-guided design of bacterial consortia",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Chentouf, Said",
+      "affiliation": "Centre for Sustainable Soil Science, Mohammed VI Polytechnic University, Ben Guerir, Morocco"
+    },
+    {
+      "name": "Whalen, Joann K.",
+      "affiliation": "Department of Natural Resource Sciences, McGill University, Ste-Anne-de-Bellevue, QC, Canada"
+    }
+  ],
+  "keywords": [
+    "microbial consortium",
+    "strain compatibility",
+    "bacteriocin immunity",
+    "comparative genomics",
+    "bioinoculant"
+  ]
+}
